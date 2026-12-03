@@ -6,14 +6,14 @@ title: DDD_-_Dynamic_Binding
 
 The dynamic binding capability is accomplished through two NetLinx APIs:
 
-```c linenums="1"
+```netlinx linenums="1"
 DYNAMIC_APPLICATION_DEVICE (DEV duetDevice, char[] deviceType, char[]
 friendlyName)
 ```
 
 and
 
-```c linenums="1"
+```netlinx linenums="1"
 DYNAMIC_POLLED_PORT (DEV netlinxDevice)
 ```
 

@@ -11,7 +11,7 @@ a level change occurs on the specified device-channel.
   program.
 - The level object is available to the level event handler as a local variable.
 
-```c linenums="1"
+```netlinx linenums="1"
 LEVEL_EVENT[DEVICE,LEVEL] or LEVEL_EVENT[([DEVLEV[])]
 
 {

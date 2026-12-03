@@ -6,7 +6,7 @@ title: Constants
 
 Constants are defined in the [DEFINE_CONSTANT](../../NetLinx-Keywords/Define-Keywords/DEFINE_CONSTANT.md) section.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_CONSTANT
 
 <constant name> = <constant expression>
@@ -18,7 +18,7 @@ DEFINE_CONSTANT
 -   Constants may be assigned expressions that consist only of other constants and Operators.
 -   Variables are not allowed in constant expressions.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_CONSTANT
 
 VALUE_OFFSET = 500

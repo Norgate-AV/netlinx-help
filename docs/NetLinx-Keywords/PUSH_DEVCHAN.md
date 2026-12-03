@@ -10,7 +10,7 @@ This system variable contains the device-channel (in the way of a
 Individual fields of this DEVCHAN structure can be accessed using dot-operator
 syntax, as shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 PUSH_DEVCHAN.Device
 
 PUSH_DEVCHAN.Device.Number

@@ -9,7 +9,7 @@ higher.
 
 Returns the common (base-10) logarithm of x.
 
-```c linenums="1"
+```netlinx linenums="1"
 LOG10_VALUE(CONSTANT VARIANT X)
 ```
 

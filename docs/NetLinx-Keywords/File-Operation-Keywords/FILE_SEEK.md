@@ -8,7 +8,7 @@ Sets the file pointer to the specified position.
 
 ## Syntax
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG FILE_SEEK (LONG HFile, LONG Pos)
 ```
 
@@ -37,7 +37,7 @@ SLONG FILE_SEEK (LONG HFile, LONG Pos)
 
 ## Example
 
-```c linenums="1"
+```netlinx linenums="1"
 // Sets the file pointer to byte number 1000. Subsequent
 // read or write operations will begin at byte number 1000.
 Result = FILE_SEEK (HFile, 1000)

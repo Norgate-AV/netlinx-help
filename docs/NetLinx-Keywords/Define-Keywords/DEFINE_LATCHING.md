@@ -20,7 +20,7 @@ as latching. The next statement uses the double periods (..) to define a range
 of VCR channels as latching. In the last statement, the variable VAR1 is defined
 as latching.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_LATCHING
 
 

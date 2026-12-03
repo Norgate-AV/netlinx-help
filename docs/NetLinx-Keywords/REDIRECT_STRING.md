@@ -10,7 +10,7 @@ assign up to eight of them at one time.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 REDIRECT_STRING (Number, Device1, Device2)
 ```
 

@@ -8,7 +8,7 @@ Returns an integer representing the minute portion of a time string.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SINTEGER TIME_TO_MINUTE (CHAR TimeStr[])
 ```
 
@@ -25,7 +25,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR TimeStr[] = '9:30:08'
 
 SINTEGER nMinute

@@ -12,7 +12,7 @@ plugged into it.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 DYNAMIC_POLLED_PORT (DEV netlinxDevice)
 ```
 

@@ -11,7 +11,7 @@ generating an asynchronous [STANDBY](STANDBY.md) [DATA_EVENT](DATA_EVENT.md).
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEVICE_STANDBY(DEVICE, NORMAL_STANDBY)
 ```
 

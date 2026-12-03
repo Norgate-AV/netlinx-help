@@ -14,7 +14,7 @@ the way `IF` nesting is resolved by pairing up `IF…ELSE` keywords.
 
 For example:
 
-```c linenums="1"
+```netlinx linenums="1"
 (* The section to follow contains
 all variable declarations. *)
 ```
@@ -25,7 +25,7 @@ except the `*)` end comment sequence, is considered a comment and is ignored by 
 
 For example,
 
-```c linenums="1"
+```netlinx linenums="1"
 (*
 INTEGER Vol1 // volume for room 1 *)
 ```

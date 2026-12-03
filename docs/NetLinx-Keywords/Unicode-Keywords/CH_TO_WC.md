@@ -9,7 +9,7 @@ array.
 
 Syntax:
 
-```
+```netlinx
 WIDECHAR[] CH_TO_WC(CHAR STRING[])
 
 ```
@@ -22,7 +22,7 @@ Result:
 
 A WIDECHAR array containing the values from the CHAR array.
 
-```c linenums="1"
+```netlinx linenums="1"
 WIDECHAR wcData[] = CH_TO_WC('ASCII')
 ```
 

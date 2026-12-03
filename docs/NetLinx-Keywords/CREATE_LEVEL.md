@@ -14,7 +14,7 @@ variable that will contain the value of the level.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 CREATE_LEVEL Device, Level, Value
 ```
 

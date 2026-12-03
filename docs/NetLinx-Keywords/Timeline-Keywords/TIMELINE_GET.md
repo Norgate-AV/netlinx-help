@@ -14,7 +14,7 @@ This function returns the value of the specified timeline’s timer.
 
 Syntax:
 
-```
+```netlinx
 LONG TIMELINE_GET (LONG Id)
 
 ```
@@ -32,7 +32,7 @@ Returns:
 
 Example:
 
-```
+```netlinx
 TIMELINE_SET (TL1,TIMELINE_GET (TL1)+1000)
 
    // jump ahead 1 second

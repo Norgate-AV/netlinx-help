@@ -38,7 +38,7 @@ The following code will delete the \CDLIST\TEMP directory, assuming that there a
 
 ```
 
-```c linenums="1"
+```netlinx linenums="1"
 FILE_REMOVEDIR('\CDLIST\TEMP')
 ```
 

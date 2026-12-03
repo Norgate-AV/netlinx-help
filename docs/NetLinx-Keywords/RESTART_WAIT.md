@@ -9,7 +9,7 @@ a [PAUSE_WAIT](PAUSE_WAIT.md) command.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 RESTART_WAIT <'name'>
 ```
 

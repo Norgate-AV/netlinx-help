@@ -43,7 +43,7 @@ in the include statement.
 
 To include the Unicode Library to your program add these lines to your program:
 
-```c linenums="1"
+```netlinx linenums="1"
 (***********************************************************)
 (*                   INCLUDE FILES GO BELOW                *)
 (***********************************************************)
@@ -58,7 +58,7 @@ would any other string, and wrap the string literal in the Unicode macro `_WC`.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 _WC('Your string goes here')
 ```
 
@@ -73,7 +73,7 @@ Unicode strings are stored in `WIDECHAR` arrays, similar to the way ASCII string
 To define a `WIDECHAR` constant or variable and initialize it using a Unicode string literal, use
 the following syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 WIDECHAR wcMyString[] = _WC('My String')
 ```
 
@@ -100,7 +100,7 @@ In NetLinx, string expressions are enclosed in double quotes and can only contai
 
 To concatenate Unicode strings and `WIDECHAR` arrays, you must use the WC_CONCAT_STRING function:
 
-```c linenums="1"
+```netlinx linenums="1"
 wcMyString = WC_CONCAT_STRING(_WC('First name'),_WC('SurName'))
 ```
 
@@ -114,7 +114,7 @@ first memory position of an array contains the first Logical character.
 
 You can access the right-most character of a Right-to-Left Unicode string using this notation:
 
-```c linenums="1"
+```netlinx linenums="1"
 wchChar = wcString[1]
 ```
 
@@ -135,7 +135,7 @@ Sending a `WIDECHAR` array to a user interface is  accomplished using `WC_TP_EN
 `WC_TP_ENCODE` takes a `WIDECHAR` array and returns a `CHAR` array formatted for a user interface
 `UNI` or `BAU` command.
 
-```c linenums="1"
+```netlinx linenums="1"
 cMyString = WC_TP_ENCODE(wcMyString)
 SEND_COMMAND dvTP,"'^UNI-1,0,',cMyString"
 ```

@@ -8,7 +8,7 @@ Creates a specified directory path.
 
 Syntax:
 
-```
+```netlinx
 SLONG FILE_CREATEDIR (CHAR DirPath[ ])
 
 ```
@@ -38,7 +38,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 FILE_CREATEDIR('\CDLIST\')
 FILE_CREATEDIR('\CDLIST\TEMP\')
 ```

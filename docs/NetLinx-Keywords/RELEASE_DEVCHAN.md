@@ -11,7 +11,7 @@ change.
 Individual fields of this DEVCHAN structure can be accessed using dot-operator
 syntax, as shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 RELEASE_DEVCHAN.Device
 
 RELEASE_DEVCHAN.Device.Number

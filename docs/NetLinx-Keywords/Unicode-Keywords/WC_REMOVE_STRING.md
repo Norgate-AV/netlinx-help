@@ -11,7 +11,7 @@ sequence are removed.
 
 Syntax:
 
-```
+```netlinx
 WIDECHAR[ ] WC_REMOVE_STRING (WIDECHAR STRING[], WIDECHAR Seq[], LONG Start)
 
 ```
@@ -31,7 +31,7 @@ sequence was not found, an empty string is returned.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 wcSTRING = _WC('ABCDEF')
 
 

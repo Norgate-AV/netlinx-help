@@ -6,7 +6,7 @@ title: GET_LOG_LEVEL
 
 Retrieves the current log level for the program.  
 
-```c linenums="1"
+```netlinx linenums="1"
 INTEGER GET_LOG_LEVEL()
 ```
 

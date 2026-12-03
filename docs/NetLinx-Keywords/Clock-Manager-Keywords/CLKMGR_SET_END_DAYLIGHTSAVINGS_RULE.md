@@ -9,7 +9,7 @@ either the Fixed-Date format or the occurrence-of-day format.
 
 Syntax:
 
-```
+```netlinx
 CLKMGR_SET_END_DAYLIGHTSAVINGS_RULE (CONSTANT CHAR RECORD[])
 
 ```
@@ -18,7 +18,7 @@ The function returns a negative SLONG value if it encounters an error.
 
 The fixed-date rules have the form:
 
-```c linenums="1"
+```netlinx linenums="1"
 "fixed:DAY,MONTH,HH:MM:SS"
 ```
 
@@ -27,7 +27,7 @@ with all fields as numeric except for the word "fixed" (e.g.:
 
 The occurrence-of-day rules have the form:
 
-```c linenums="1"
+```netlinx linenums="1"
 "occurrence:OCCURRENCE,DAY-OF-WEEK,MONTH,HH:MM:SS"
 ```
 

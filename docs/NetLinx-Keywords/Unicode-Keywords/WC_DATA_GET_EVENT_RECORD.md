@@ -13,7 +13,7 @@ record values from a data feed custom event.
 
 Syntax:
 
-```
+```netlinx
 SINTEGER _WC_DATA_GET_EVENT_RECORD (DEV device, LONG payloadID, WIDECHAR fields[][], WC_DATA_RECORD rec)
 
 ```

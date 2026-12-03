@@ -10,7 +10,7 @@ Any further references to the specified timeline ID are invalid.
 
 Syntax:
 
-```
+```netlinx
 INTEGER TIMELINE_KILL(LONG Id)
 
 ```
@@ -28,7 +28,7 @@ Returns:
 
 Example:
 
-```
+```netlinx
 TIMELINE_KILL(TL1) // permanently destroy the timeline
 
 ```

@@ -11,7 +11,7 @@ discretion.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 sinteger authenticate(DEV deviceHandler, LONG id, LONG eventType, LONG transactionId, LONG authType, CHAR username[], CHAR password[], CHAR facility[])
 ```
 

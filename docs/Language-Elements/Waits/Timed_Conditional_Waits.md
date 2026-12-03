@@ -8,7 +8,7 @@ title: Timed Conditional Waits
 
 ## Syntax
 
-```c linenums="1"
+```netlinx linenums="1"
 TIMED_WAIT_UNTIL <condition> timeout ['<name>']
 {
     (* wait statements *)

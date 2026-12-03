@@ -9,7 +9,7 @@ specified condition is met.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 WAIT_UNTIL <condition> ['<name>']
 
 {

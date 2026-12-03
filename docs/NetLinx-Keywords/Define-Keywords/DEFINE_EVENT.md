@@ -31,7 +31,7 @@ There are five different types of events:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_EVENT
 
 

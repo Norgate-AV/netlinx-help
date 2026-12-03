@@ -8,7 +8,7 @@ Returns a list of files located at the specified path.
 
 ## Syntax
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG FILE_DIR (CHAR DirPath[], CHAR Buffer[ ], LONG Entry)
 ```
 
@@ -32,7 +32,7 @@ This function returns the number of remaining files in the directory, or:
 
 ## Example
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR Buffer[1024]
 LONG NumFiles = 1
 LONG Entry = 1

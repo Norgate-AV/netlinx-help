@@ -8,7 +8,7 @@ Returns the length of a [CHAR](CHAR.md) or [WIDECHAR](WIDECHAR.md) string. This
 function is retained for compatibility with previous versions of Axcess. It
 provides the same information as [LENGTH_ARRAY](Array-Keywords/LENGTH_ARRAY.md). The syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 LONG LENGTH_STRING (CHAR STRING[])
 
 LONG LENGTH_STRING (WIDECHAR STRING[])
@@ -26,7 +26,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 IF (LENGTH_STRING(STRING) > 0)
 
 {

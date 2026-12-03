@@ -14,7 +14,7 @@ changes from the message buffer.
 
 ## Syntax
 
-```c linenums="1"
+```netlinx linenums="1"
 FOR (<INITIAL>; <condition>; <after pass>)
 {
     (* loop statements *)
@@ -38,7 +38,7 @@ The number of loop executions is usually stated at the beginning of the loop, un
 
 In Axcess, a typical loop may look something like this:
 
-```c linenums="1"
+```netlinx linenums="1"
 COUNT = 0
 
 WHILE (COUNT<10)
@@ -50,7 +50,7 @@ WHILE (COUNT<10)
 
 In NetLinx you can write the same loop with a `FOR` statement and clarify how the loop operates:
 
-```c linenums="1"
+```netlinx linenums="1"
 FOR (COUNT=0 ; COUNT<10 ; COUNT++)
 {
     (* loop statements *)

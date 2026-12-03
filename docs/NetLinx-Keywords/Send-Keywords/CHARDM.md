@@ -11,14 +11,14 @@ A millisecond ( mS) represents one one-thousandth of a second.
 
 Syntax:
 
-```
+```netlinx
 CHARDM-<time in 1 millisecond increments>
 
 ```
 
 Example:
 
-```
+```netlinx
 SEND_COMMAND device,'CHARDM-10'
 
 ```

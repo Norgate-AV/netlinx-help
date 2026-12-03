@@ -10,7 +10,7 @@ the subroutine in single quotes.
 For example, to execute the subroutine "Lights Off", type the following where
 you want the CALL to occur:
 
-```c linenums="1"
+```netlinx linenums="1"
 CALL 'Lights Off'
 ```
 

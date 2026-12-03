@@ -10,7 +10,7 @@ The value of a constant cannot be changed within the program.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_CONSTANT
 
 
@@ -26,7 +26,7 @@ variables.
 
 The standard format for DEFINE_CONSTANT is:
 
-```c
+```netlinx
 <constant name> = <constant expression>
 ```
 

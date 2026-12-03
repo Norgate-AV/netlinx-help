@@ -9,7 +9,7 @@ representation of the number.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR[] ITOHEX (LONG Num)
 ```
 
@@ -24,7 +24,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRING = ITOHEX(1000) // STRING = '3E8'
 ```
 

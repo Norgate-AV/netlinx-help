@@ -10,7 +10,7 @@ higher.
 Returns the base-e exponential function of x, which is the e number raised to
 the power of x
 
-```c linenums="1"
+```netlinx linenums="1"
 EXP_VALUE(CONSTANT VARIANT X)
 ```
 

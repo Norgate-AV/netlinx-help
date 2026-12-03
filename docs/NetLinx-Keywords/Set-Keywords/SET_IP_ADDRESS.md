@@ -10,7 +10,7 @@ device.
 
 Syntax:
 
-```
+```netlinx
 SLONG SET_IP_ADDRESS(DEV Device,IP_ADDRESS_STRUCT IPAddress)
 
 ```
@@ -37,7 +37,7 @@ Remarks:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_ADDRESS_STRUCT IPAddress
 
 

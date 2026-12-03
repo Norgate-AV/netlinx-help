@@ -7,7 +7,7 @@ title: UPPER_STRING
 Changes all alphabetic characters in the specified string to upper case. The
 syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR[] UPPER_STRING (CHAR STRING[])
 
 WIDECHAR[] UPPER_STRING (WIDECHAR STRING[])
@@ -23,7 +23,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 UCString = UPPER_STRING(STRING)
 ```
 

@@ -14,7 +14,7 @@ This keyword is used to define a [FOR loop](../Language-Elements/Loops/FOR_loops
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 FOR (<INITIAL>; <condition>; <after pass>)
 
 {

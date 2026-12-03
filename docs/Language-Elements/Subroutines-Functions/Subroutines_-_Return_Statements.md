@@ -12,7 +12,7 @@ serves two purposes:
 
 The format of the return statement is:
 
-```c linenums="1"
+```netlinx linenums="1"
 RETURN [<return value>]
 ```
 
@@ -28,14 +28,14 @@ arrays, structures, classes and other user-defined types may not be returned.
 When using [DEFINE_FUNCTION](../../NetLinx-Keywords/Define-Keywords/DEFINE_FUNCTION.md) with a return type [CHAR](../../NetLinx-Keywords/CHAR.md), it is necessary
 to specify the length of the return value. For example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_FUNCTION CHAR[2] GetBufferSize()
 ```
 
 In the example below, `GetBufferSize` returns an unsigned 16-bit integer, `BufSize`. The return type
 is indicated before the [DEFINE_FUNCTION](../../NetLinx-Keywords/Define-Keywords/DEFINE_FUNCTION.md) keyword.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_FUNCTION INTEGER GetBufferSize()
 LOCAL_VAR INTEGER BufSize = 0;
 {
@@ -48,7 +48,7 @@ LOCAL_VAR INTEGER BufSize = 0;
 
 To call this function and to retrieve the [RETURN](../../NetLinx-Keywords/RETURN.md) value, use the following syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 BufSize = GetBufferSize()
 ```
 
@@ -57,7 +57,7 @@ where `BufSize` is declared to be of type [INTEGER](../../NetLinx-Keywords/INTEG
 Even if a function returns a value, it is not necessary to assign the return value to a variable.
 Both forms of the following call are valid:
 
-```c linenums="1"
+```netlinx linenums="1"
 Count = ReadBuffer(Buffer,BufSize)
 ReadBuffer(Buffer,BufSize) // return value is ignored
 ```

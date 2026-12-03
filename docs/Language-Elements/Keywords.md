@@ -7,7 +7,7 @@ title: Keywords
 A keyword defines the operation to perform in a NetLinx command, such as the word [CALL](../NetLinx-Keywords/CALL.md) in
 the statement:
 
-```c linenums="1"
+```netlinx linenums="1"
 CALL 'Read Data' (Buffer)
 ```
 
@@ -27,7 +27,7 @@ CALL 'Read Data' (Buffer)
 
 ## Example
 
-```c linenums="1"
+```netlinx linenums="1"
 GET_SYSTEM_NUMBER()
 ```
 

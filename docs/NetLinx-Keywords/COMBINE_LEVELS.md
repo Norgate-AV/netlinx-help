@@ -13,7 +13,7 @@ to all elements in the group.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 COMBINE_LEVELS (DEVLEV VDLSET, DEVLEV[] DLSETS)
 ```
 

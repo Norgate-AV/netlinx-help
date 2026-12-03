@@ -24,7 +24,7 @@ The [UNCOMBINE_DEVICES](../NetLinx-Keywords/UNCOMBINE_DEVICES.md) statement requ
 The format for [COMBINE_DEVICES](../NetLinx-Keywords/COMBINE_DEVICES.md) and [UNCOMBINE_DEVICES](../NetLinx-Keywords/UNCOMBINE_DEVICES.md)
 is:
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG COMBINE_DEVICES (<virtual device>, <device1>, <device2>…)
 SLONG UNCOMBINE_DEVICES (<virtual device>)
 ```
@@ -36,7 +36,7 @@ devices in the combine list as the first device in the list.
 The following code illustrates combining and uncombining panels, utilizing the
 [COMBINE_DEVICES](../NetLinx-Keywords/COMBINE_DEVICES.md) and [UNCOMBINE_DEVICES](../NetLinx-Keywords/UNCOMBINE_DEVICES.md) keywords.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_DEVICE
 VIRTUAL1 = 33000
 TP1 = 128

@@ -10,7 +10,7 @@ restarted from where it left off with the
 
 Syntax:
 
-```
+```netlinx
 INTEGER TIMELINE_PAUSE(LONG Id)
 
 ```
@@ -29,7 +29,7 @@ Returns:
 
 Example:
 
-```
+```netlinx
 TIMELINE_PAUSE(TL1) // momentarily suspend the timeline
 
 ```

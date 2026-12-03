@@ -14,7 +14,7 @@ zero.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 CLEAR_BUFFER Buffer
 ```
 

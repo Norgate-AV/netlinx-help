@@ -9,7 +9,7 @@ higher.
 
 Returns BASE raised to the power EXPONENT.
 
-```c linenums="1"
+```netlinx linenums="1"
 POWER_VALUE(CONSTANT VARIANT BASE, CONSTANT VARIANT EXPONENT)
 ```
 

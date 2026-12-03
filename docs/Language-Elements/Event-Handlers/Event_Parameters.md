@@ -22,7 +22,7 @@ In the following example, the device, `dvTp`, was defined in the [DEFINE_DEVICE]
 section, which has the effect of making it an initialized variable of type [DEV](../../NetLinx-Keywords/DEV.md), and the
 channel number was a hard-coded value of `1`:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_DEVICE
 dvTp  = 128:1:0
 
@@ -42,7 +42,7 @@ compiled, the event parameters are `dvTp`, which is already assigned, and `nMyCh
 value of `0`. `nMyChannel` does not get assigned a value of `1` until
 [DEFINE_START](../../NetLinx-Keywords/Define-Keywords/DEFINE_START.md), at which time the event has already been added to the event table.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_DEVICE
 dvTp  = 128:1:0
 
@@ -76,7 +76,7 @@ To make the example 2 behave like the example 1, we simply need to make sure the
 `nMyChannel` contains a value of `1` at compile time. This is simply done by initializing
 `nMyChannel` a value of `1` in the [DEFINE_VARIABLE](../../NetLinx-Keywords/Define-Keywords/DEFINE_VARIABLE.md) section, as shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_DEVICE
 dvTp  = 128:1:0
 
@@ -99,7 +99,7 @@ values are defined and contain a value of `0`.
 So, the following code will have the effect you expect but probably for a different reason than you
 expect.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_EVENT
 BUTTON_EVENT[dvTp,PUSH_CHANNEL]
 {
@@ -114,7 +114,7 @@ Although the event will run for both the push and release of all buttons for `dv
 tempted to think that you need to make sure the event runs for [RELEASE_CHANNEL](../../NetLinx-Keywords/RELEASE_CHANNEL.md)
 by adding the following:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_EVENT
 BUTTON_EVENT[dvTp,PUSH_CHANNEL]
 BUTTON_EVENT[dvTp,RELEASE_CHANNEL]
@@ -147,7 +147,7 @@ There are some additional parameter "shortcuts" available.  In all cases, the f
 The above rules can let you write some interesting event handler. Let's say you wanted to handle 4
 buttons from 6 panels all with one button event. You could write:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_DEVICE
 dvPanel1  = 128:1:0
 dvPanel2  = 129:1:0

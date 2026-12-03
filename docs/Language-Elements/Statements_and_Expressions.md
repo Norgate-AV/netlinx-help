@@ -6,7 +6,7 @@ title: Statements and Expressions
 
 A _statement_ refers to a complete programming instruction such as:
 
-```c linenums="1"
+```netlinx linenums="1"
 Y = X                 (* Variable Assignment Statement *)
 X = X + 1             (* Arithmetic Assignment Statement *)
 IF (Y < 10) Y = Y + 1 (* IF Statement *)
@@ -19,7 +19,7 @@ _Expressions_, on the other hand, are sub-components of statements.
 
 The following expressions are used in the above example:
 
-```c linenums="1"
+```netlinx linenums="1"
 X + 1                 (* Arithmetic Expression *)
 Y < 10                (* Logical Expression *)
 Y + 1                 (* Arithmetic Expression *)

@@ -9,7 +9,7 @@ event is received for the associated device and channel.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 PUSH [DEVICE,CHANNEL]
 
 PUSH [DEVCHAN[]]

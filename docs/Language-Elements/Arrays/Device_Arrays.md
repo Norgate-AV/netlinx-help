@@ -13,14 +13,14 @@ a range of targets for the command or instruction where it is used.
 Device arrays are declared in the [DEFINE_VARIABLE](../../NetLinx-Keywords/Define-Keywords/DEFINE_VARIABLE.md) section of the program in
 one of two ways:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEV DSName[] = {Dev1, Dev2, ..., Devn}
 ```
 
 The first statement above declares a device array whose maximum length is determined by the number
 of elements in the initialization array on the right-hand side.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEV DSName[MaxLen] = {Dev1, Dev2, ..., Devn}
 ```
 
@@ -36,7 +36,7 @@ device in the [DEFINE_DEVICE](../../NetLinx-Keywords/Define-Keywords/DEFINE_DEVI
 
 The following program fragment illustrates device array initialization:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_DEVICE
 panel3 = 130
 
@@ -64,20 +64,20 @@ device in an array is referenced to in a particular notification message.
 
 The command below sends `CHARD-10` to all devices in the array, `DeviceSetA`.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEV DeviceSetA[] = {Device1, Device2, Device3}
 SEND_COMMAND DeviceSetA, 'CHARD-10'
 ```
 
 This command below sends `CHARD-10` to the third device in the array, `DeviceSetA`,
 
-```c linenums="1"
+```netlinx linenums="1"
 SEND_COMMAND DeviceSetA[3], 'CHARD-10'
 ```
 
 and is equivalent to:
 
-```c linenums="1"
+```netlinx linenums="1"
 SEND_COMMAND Device3, 'CHARD-10'
 ```
 
@@ -90,7 +90,7 @@ assumed.
 
 To avoid this warning specify a particular device in the array. Here's an example:
 
-```c linenums="1"
+```netlinx linenums="1"
 [DeviceSetA, 1] = [DeviceSetB[1], 2] (* Correct *)
 ```
 

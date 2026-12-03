@@ -20,7 +20,7 @@ control ramping.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DO_PUSH(DEVICE, CHANNEL)
 ```
 

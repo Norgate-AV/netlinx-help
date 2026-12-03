@@ -12,7 +12,7 @@ inclusive.
 
 Syntax:
 
-```
+```netlinx
 SET_VIRTUAL_LEVEL_COUNT(DEV Device,INTEGER Count)
 
 ```
@@ -28,7 +28,7 @@ Returns: None
 
 Example:
 
-```
+```netlinx
 SET_VIRTUAL_LEVEL_COUNT (dvVirtual,10) // make it have 10 levels
 
 ```

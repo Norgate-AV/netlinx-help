@@ -9,7 +9,7 @@ called when all reading or writing to the file is completed.
 
 Syntax:
 
-```
+```netlinx
 SLONG FILE_CLOSE (LONG HFile)
 
 ```
@@ -34,7 +34,7 @@ Result:
 
 Example:
 
-```
+```netlinx
 Result = File_Close(hFile)
 
 ```

@@ -6,7 +6,7 @@ title: Timed Waits
 
 The syntax for Timed Waits is shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 WAIT time ['<name>']
 {
     (* wait statements *)
@@ -26,7 +26,7 @@ The NetLinx interpreter accepts any type of number (including Floats and Doubles
 
 So the max wait time `2^32` or `4294967295` 100th's of a second, as written in code:
 
-```c linenums="1"
+```netlinx linenums="1"
 WAIT 42949672l9.5 // wait ~1.36 years
 {
     // do something a long time from now
@@ -35,7 +35,7 @@ WAIT 42949672l9.5 // wait ~1.36 years
 
 ## Example
 
-```c linenums="1"
+```netlinx linenums="1"
 WAIT 50 'FIRST WAIT'
 {
     (* wait statements *)

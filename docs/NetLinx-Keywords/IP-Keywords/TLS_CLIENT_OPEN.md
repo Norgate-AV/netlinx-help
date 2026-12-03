@@ -8,7 +8,7 @@ Opens a port for TLS communication with a remote device.
 
 Syntax:
 
-```
+```netlinx
 integer TLS_CLIENT_OPEN(LocalPort, hostname, port, mode)
 
 ```
@@ -36,7 +36,7 @@ indicating the offending parameter if there is an error.
 
 Example:
 
-```
+```netlinx
 TLS_CLIENT_OPEN(5000, '192.168.0.1', 443, 0)
 
 ```

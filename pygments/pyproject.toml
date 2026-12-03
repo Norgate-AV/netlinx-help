@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netlinx-pygments"
+version = "0.1.0"
+description = "Pygments lexer for NetLinx"
+requires-python = ">=3.10"
+dependencies = ["pygments>=2.12"]
+
+[project.entry-points."pygments.lexers"]
+netlinx = "netlinx_pygments:NetLinxLexer"
+
+[tool.setuptools]
+py-modules = ["netlinx_pygments"]

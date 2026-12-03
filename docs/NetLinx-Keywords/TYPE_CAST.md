@@ -9,7 +9,7 @@ intrinsic variable type to the type assigned by the return value.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 IntrinsicVariableNewType TYPE_CAST (IntrinsicVariableType)
 ```
 

@@ -6,7 +6,7 @@ title: DATE_TO_YEAR
 
 Returns an integer representing the year portion of a date string. The syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SINTEGER DATE_TO_YEAR (CHAR LDATE[])
 ```
 
@@ -23,7 +23,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 SINTEGER nYear
 
 nYear = DATE_TO_YEAR ('2/9/1999') // nYear = 1999

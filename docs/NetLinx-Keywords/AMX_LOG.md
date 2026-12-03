@@ -14,7 +14,7 @@ will cause a log, while AMX_INFO would not.
 
 The AMX_LOG function is meant to replace the `SEND_STRING 0,…` log method.
 
-```c linenums="1"
+```netlinx linenums="1"
 AMX_LOG(CONSTANT INTEGER LEVEL, CHAR MSG[])
 ```
 
@@ -27,7 +27,7 @@ Where level is one of the following values:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 AMX_LOG(AMX_ERROR,"'FAILURE OCCURRED, VALUE=',ITOA(ERR_VAL)")
 ```
 

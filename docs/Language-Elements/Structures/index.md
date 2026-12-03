@@ -9,7 +9,7 @@ in a specified order.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_TYPE
 
 STRUCTURE NEWSTRUCT
@@ -30,7 +30,7 @@ number and a 20-character array.
 Once declared, a structure may be used in the same way as any other data type. Here is a syntax
 sample:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_VARIABLE
 
 NEWSTRUCT MyNewStruct
@@ -40,7 +40,7 @@ NEWSTRUCT MyNewStructArray[3]
 Structures can be initialized using set notation as in the two examples below. Notice that the
 members of each structure as well as the entire array are enclosed in braces.
 
-```c linenums="1"
+```netlinx linenums="1"
 MyNewStruct.Number = 0
 MyNewStruct.Text= 'Copyright by Company X'
 
@@ -54,7 +54,7 @@ MyNewStructArray[3].Text = 'Line 3'
 
 Structure members are referenced using dot-operator syntax as shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 MyNewStruct.Number = 0
 MyNewStructArray[1].Number = 20
 SET_LENGTH_STRING (MyNewStruct.Text, 16)
@@ -62,7 +62,7 @@ SET_LENGTH_STRING (MyNewStruct.Text, 16)
 
 A syntax sample for a structure definition is shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRUCTURE <name>
 {
     [<type>] <Data1>

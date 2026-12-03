@@ -9,7 +9,7 @@ string.
 
 Syntax:
 
-```
+```netlinx
 WIDECHAR[ ] WC_LEFT_STRING (WIDECHAR STRING[ ], LONG Count)
 
 ```
@@ -26,7 +26,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 wcSTRING = _WC('ABCDEFG')
 
 

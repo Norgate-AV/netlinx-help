@@ -21,7 +21,7 @@ as mutually exclusive.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_MUTUALLY_EXCLUSIVE
 
 ([RELAY,SCREEN_UP], [RELAY,SCREEN_DOWN])

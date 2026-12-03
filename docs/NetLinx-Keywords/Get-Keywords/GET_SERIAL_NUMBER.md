@@ -10,7 +10,7 @@ The serial number of every device is established when it is manufactured.
 
 Example:
 
-```
+```netlinx
 SLONG GET_SERIAL_NUMBER(DEV Device,CHAR SerialNumber[ ] )
 
 ```
@@ -36,7 +36,7 @@ Result:
 
 Example:
 
-```
+```netlinx
 result = GET_SERIAL_NUMBER(128:1:0,serialNum)
 
 ```

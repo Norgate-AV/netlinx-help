@@ -8,7 +8,7 @@ This function closes an open SSH communication port with a server.
 
 Syntax:
 
-```
+```netlinx
 slong SSH_CLIENT_CLOSE(INTEGER LocalPort)
 
 ```
@@ -44,7 +44,7 @@ may be returned from the call:
 
 Example:
 
-```
+```netlinx
 SSH_CLIENT_CLOSE(5000)
 
 ```

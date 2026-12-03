@@ -10,7 +10,7 @@ _n_-dimensions. A 2-dimensional array is simply a collection of 1-dimensional ar
 
 ## Example
 
-```c linenums="1"
+```netlinx linenums="1"
 INTEGER Num1D[10]  // [Column]
 INTEGER Num2D[5][10]  // [Row][Column]
 INTEGER Num3D[2][5][10] // [Table][Row][Column]
@@ -21,7 +21,7 @@ One way to view these arrays is to think of `Num2D` as being a collection of fiv
 
 When referencing elements of the above arrays…
 
-```c linenums="1"
+```netlinx linenums="1"
 Num1D[1]    // refers to the 1st element
 Num2D[1]    // refers to the 1st row
 Num2D[1][1] // refers to the 1st element of the 1st row
@@ -32,7 +32,7 @@ Num3D[1][1][1]  // refers to the 1st element of the 1st row of the 1st table
 
 The following operations are legal:
 
-```c linenums="1"
+```netlinx linenums="1"
 Num2D[2] = Num1D
 Num2D[5][5] = Num1D[5]
 Num3D[2] = Num2D
@@ -45,7 +45,7 @@ the effective and maximum lengths of multidimensional arrays as shown in the fol
 
 ## Example 1
 
-```c linenums="1"
+```netlinx linenums="1"
 INTEGER Len INTEGER My3DArray[5][3][4]
 
 Len = MAX_LENGTH_ARRAY(My3Darray) // Len = 5
@@ -55,7 +55,7 @@ Len = MAX_LENGTH_ARRAY(My3Darray[1][1]) // Len = 4
 
 ## Example 2
 
-```c linenums="1"
+```netlinx linenums="1"
 INTEGER Len INTEGER My3DArray[5][3][4] =
 {
     {

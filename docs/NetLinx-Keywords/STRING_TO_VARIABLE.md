@@ -15,7 +15,7 @@ members.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SINTEGER STRING_TO_VARIABLE (DECODE, CHAR BUFFER[], LONG POSITION
 ```
 
@@ -40,7 +40,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_TYPE
 
 STRUCTURE _AlbumStruct

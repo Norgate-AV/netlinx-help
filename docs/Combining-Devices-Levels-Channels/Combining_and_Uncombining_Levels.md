@@ -13,7 +13,7 @@ set in the [COMBINE_LEVELS](../NetLinx-Keywords/COMBINE_LEVELS.md) function.
 
 The format for [COMBINE_LEVELS](../NetLinx-Keywords/COMBINE_LEVELS.md) and [UNCOMBINE_LEVELS](../NetLinx-Keywords/UNCOMBINE_LEVELS.md) is:
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG COMBINE_LEVELS (<virtual DEVLEV>, <DEVLEV1>, <DEVLEV2> …)
 SLONG UNCOMBINE_LEVELS (<virtual DEVLEV>)
 ```
@@ -25,7 +25,7 @@ reference to the levels is handled through the first device in the list.
 The following example code illustrates how to dynamically combine and uncombine levels utilizing
  the [COMBINE_LEVELS](../NetLinx-Keywords/COMBINE_LEVELS.md) and [UNCOMBINE_LEVELS](../NetLinx-Keywords/UNCOMBINE_LEVELS.md) keywords.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_DEVICE
 VIRTUAL1 = 33000
 TP1 = 128

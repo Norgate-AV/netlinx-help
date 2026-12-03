@@ -4,7 +4,7 @@ title: LENGTH_VARIABLE_TO_XML
 
 # LENGTH_VARIABLE_TO_XML
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR LENGTH_VARIABLE_TO_XML(CONSTANT VARIANTARRAY A, LONG B)
 ```
 

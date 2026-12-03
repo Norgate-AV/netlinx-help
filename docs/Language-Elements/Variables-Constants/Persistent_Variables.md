@@ -8,7 +8,7 @@ Persistent variables are NetLinx program variables that maintain their value bet
 NetLinx program. The user can define a variable to be persistent using the
 [PERSISTENT](../../NetLinx-Keywords/PERSISTENT.md) storage modifier as show below:
 
-```c linenums="1"
+```netlinx linenums="1"
 PERSISTENT CHAR cMyString[100]
 ```
 

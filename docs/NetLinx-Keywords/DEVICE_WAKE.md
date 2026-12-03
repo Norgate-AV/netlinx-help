@@ -11,7 +11,7 @@ awake, generating an asynchronous [AWAKE](AWAKE.md) [DATA_EVENT](DATA_EVENT.md).
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEVICE_WAKE (DEVICE, NORMAL_WAKE)
 ```
 

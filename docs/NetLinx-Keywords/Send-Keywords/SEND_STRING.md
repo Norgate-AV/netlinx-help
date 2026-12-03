@@ -8,21 +8,21 @@ This keyword sends a string to a NetLinx device/port.
 
 Syntax:
 
-```
+```netlinx
 SEND_STRING DEV, '<string>'
 
 ```
 
 -or-
 
-```c linenums="1"
+```netlinx linenums="1"
 SEND_STRING DEV[ ], '<string>'
 ```
 
 When sending to an IP socket, you may receive the following error (via
 [ONERROR](../ONERROR.md) event):
 
-```c linenums="1"
+```netlinx linenums="1"
 17 Local Port Not Open
 ```
 

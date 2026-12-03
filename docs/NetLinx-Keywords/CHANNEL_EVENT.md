@@ -13,7 +13,7 @@ This keyword defines a channel event handler.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHANNEL_EVENT[DEVICE,CHANNEL] or
 
 CHANNEL_EVENT[DEVCHAN[]]

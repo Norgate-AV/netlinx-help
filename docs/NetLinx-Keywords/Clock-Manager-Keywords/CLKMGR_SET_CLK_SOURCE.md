@@ -8,20 +8,20 @@ Sets the source of the clock manager.
 
 Syntax:
 
-```
+```netlinx
 CLKMGR_SET_CLK_SOURCE (CONSTANT INTEGER MODE)
 
 ```
 
 Can be set to:
 
-```c linenums="1"
+```netlinx linenums="1"
  CLKMGR_MODE_NETWORK
 ```
 
 or
 
-```c linenums="1"
+```netlinx linenums="1"
  CLKMGR_MODE_STANDALONE
 ```
 

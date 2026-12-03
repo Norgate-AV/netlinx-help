@@ -8,7 +8,7 @@ Writes a line of data to the specified file.
 
 ## Syntax
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG FILE_WRITE_LINE (LONG HFile, CHAR Line[], LONG LineLen)
 ```
 
@@ -32,7 +32,7 @@ SLONG FILE_WRITE_LINE (LONG HFile, CHAR Line[], LONG LineLen)
 
 ## Example
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR Line[80]
 Result = FILE_WRITE_LINE (HFile, Line, 80)
 ```

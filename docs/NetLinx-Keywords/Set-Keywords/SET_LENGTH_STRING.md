@@ -11,7 +11,7 @@ It provides the same functionality as [SET_LENGTH_ARRAY](../Array-Keywords/SET_L
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SET_LENGTH_STRING (CHAR STRING[ ], LONG Len)
 
 
@@ -28,7 +28,7 @@ Returns:  None
 
 Example:
 
-```
+```netlinx
 SET_LENGTH_STRING(STRING, 10)
 
 ```

@@ -12,7 +12,7 @@ executed; otherwise statements are not executed.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 IF (<conditional expression 1>)
 
 {
@@ -47,7 +47,7 @@ Regarding IF statements:
 
 For example, the following syntax is correct:
 
-```c linenums="1"
+```netlinx linenums="1"
 IF (X > 0)
 
  X = X - 1

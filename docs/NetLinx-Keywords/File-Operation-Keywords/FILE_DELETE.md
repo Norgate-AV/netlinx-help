@@ -8,7 +8,7 @@ Deletes a specified file.
 
 Syntax:
 
-```
+```netlinx
 SLONG FILE_DELETE (CHAR FilePath[ ])
 
 ```
@@ -30,7 +30,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 // delete 'myFile.txt' in the directory \CDLIST\TEMP\
 
 

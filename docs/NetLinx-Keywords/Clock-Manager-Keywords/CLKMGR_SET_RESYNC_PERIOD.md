@@ -8,7 +8,7 @@ Sets the re-sync period to the specified minute value.
 
 Syntax:
 
-```
+```netlinx
 CLKMGR_SET_RESYNC_PERIOD (CONSTANT INTEGER PERIOD)
 
 ```

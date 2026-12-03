@@ -12,7 +12,7 @@ ranges of all intrinsic data types, with the exception of [CHAR](CHAR.md).
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 FLOAT ATOF (CHAR STRING[])
 ```
 
@@ -35,7 +35,7 @@ to ±1.79769E+308.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 Num = ATOF('-1.25e-3')// Num = -0.00125
 ```
 

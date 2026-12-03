@@ -12,13 +12,13 @@ This keyword compares two character strings.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_LIBRARY_FUNCTION LONG COMPARE_STRING(CHAR A[], CHAR B[])
 ```
 
 Here is some useful debugging code:
 
-```c linenums="1"
+```netlinx linenums="1"
 tstStr = 'ALEXERICRYAN'
 
 ulError = COMPARE_STRING ( tstStr, 'ALEX' )

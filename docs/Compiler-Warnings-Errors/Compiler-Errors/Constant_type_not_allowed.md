@@ -7,7 +7,7 @@ title: Constant_type_not_allowed
 A constant value was declared as latching, toggling, or mutually exclusive, as
 shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_CONSTANT
 
 PLAY = 1

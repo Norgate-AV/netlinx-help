@@ -8,7 +8,7 @@ Returns the system number of the NetLinx Master.
 
 Syntax:
 
-```
+```netlinx
 INTEGER GET_SYSTEM_NUMBER( )
 
 ```
@@ -26,7 +26,7 @@ An integer representing the system number of the NetLinx Master.
 
 Example:
 
-```
+```netlinx
 SystemNum = GET_SYSTEM_NUMBER() // get local system num
 
 ```

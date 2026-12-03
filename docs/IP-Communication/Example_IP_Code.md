@@ -4,7 +4,7 @@ title: Example IP Code
 
 # Example IP Code
 
-```c linenums="1"
+```netlinx linenums="1"
 PROGRAM_NAME='IPExample'
 (***********************************************************)
 (* DEVICE NUMBER DEFINITIONS GO BELOW *)

@@ -16,7 +16,7 @@ is directed to all elements in the DEVCHAN[] set.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 COMBINE_CHANNELS (DEVCHAN VDC, DEVCHAN[] DCSets)
 ```
 

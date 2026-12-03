@@ -8,7 +8,7 @@ Writes a block of data to the specified file.
 
 Syntax:
 
-```
+```netlinx
 SLONG FILE_WRITE (LONG HFile, CHAR Buffer[ ], LONG BufLen)
 
 ```
@@ -39,7 +39,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR Buffer[1024]
 
 

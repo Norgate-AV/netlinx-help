@@ -11,7 +11,7 @@ account must have been set up with ICSP Authorization.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 sinteger VALIDATE_NETLINX_ACCOUNT(CHAR USERNAME[], CHAR PASSWORD[],CHAR TYPE[], CHAR PERMISSION[], LAST_LOGIN_INFO INFO)
 ```
 
@@ -26,7 +26,7 @@ Parameters:
 - info - A return structure of type LAST_LOGIN_INFO which contains the following
   values:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRUCTURE LAST_LOGIN_INFO
 
 {

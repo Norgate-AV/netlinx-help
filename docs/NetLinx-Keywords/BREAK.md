@@ -10,7 +10,7 @@ execution at the first instruction following that loop.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 WHILE (<condition>)
 {
     // statements

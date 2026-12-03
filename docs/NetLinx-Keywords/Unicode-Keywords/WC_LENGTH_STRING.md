@@ -11,7 +11,7 @@ Note: This function is provides the same information as
 
 Syntax:
 
-```
+```netlinx
 LONG WC_LENGTH_STRING (WIDECHAR STRING[ ])
 
 ```
@@ -28,7 +28,7 @@ through a literal or variable string assignment or explicitly by calling
 
 Example:
 
-```
+```netlinx
 IF (WC_LENGTH_STRING(wcSTRING) > 0)
 
 {

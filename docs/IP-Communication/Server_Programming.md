@@ -23,7 +23,7 @@ A local port number may not be used in another call to [IP_SERVER_OPEN](../NetLi
 
 **Syntax**
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_SERVER_OPEN(LocalPort, ServerPort, Protocol)
 ```
 
@@ -42,7 +42,7 @@ With connection-oriented I/O (TCP), more than one client could request a connect
 at the same time. To support concurrent requests, the server must call
 [IP_SERVER_OPEN](../NetLinx-Keywords/IP-Keywords/IP_SERVER_OPEN.md) once for each simultaneous connection allowed. For example,
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_SERVER_OPEN (PORT_80, 10510, PROTOCOL_TCP)
 IP_SERVER_OPEN (PORT_80 + 1, 10510, PROTOCOL_TCP)
 IP_SERVER_OPEN (PORT_80 + 2, 10510, PROTOCOL_TCP)
@@ -60,7 +60,7 @@ port.
 
 **Syntax**
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_SERVER_CLOSE(LocalPort)
 ```
 
@@ -78,7 +78,7 @@ case, any additional open commands will fail.
 To support concurrent requests, the server must call [IP_SERVER_OPEN](../NetLinx-Keywords/IP-Keywords/IP_SERVER_OPEN.md) once for
 each simultaneous connection allowed. For example:
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_SERVER_OPEN (FIRST_LOCAL_PORT, 10510, IP_TCP)
 IP_SERVER_OPEN (FIRST_LOCAL_PORT + 1, 10510, IP_TCP)
 IP_SERVER_OPEN (FIRST_LOCAL_PORT + 2, 10510, IP_TCP)
@@ -98,7 +98,7 @@ that is called, no I/O can be handled using the specified local port.
 
 **Syntax**
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_SERVER_CLOSE(LocalPort)
 ```
 
@@ -115,7 +115,7 @@ The following notifications are received by the server when a client connects or
     <!--markdownlint-disable-line-->
     The protocol in this case must be TCP.
 
-```c linenums="1"
+```netlinx linenums="1"
 DATA_EVENT[Device]
 {
     ONLINE:
@@ -141,7 +141,7 @@ If an event handler is used, the data is located in the `Text` field of the `DAT
 
 **Syntax**
 
-```c linenums="1"
+```netlinx linenums="1"
 DATA_EVENT[0:LocalPort:0]
 {
     STRING:
@@ -161,7 +161,7 @@ The device specification (`0:LocalPort:0`) is interpreted as follows:
 
 To send data to the client, use the [SEND_STRING](../NetLinx-Keywords/Send-Keywords/SEND_STRING.md) command.
 
-```c linenums="1"
+```netlinx linenums="1"
 SEND_STRING 0:LocalPort:0, '<string>'
 ```
 

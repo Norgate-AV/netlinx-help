@@ -12,7 +12,7 @@ inclusive.
 
 Syntax:
 
-```
+```netlinx
 SET_VIRTUAL_CHANNEL_COUNT(DEV Device, INTEGER Count)
 
 ```
@@ -28,7 +28,7 @@ Returns: None
 
 Example:
 
-```
+```netlinx
 SET_VIRTUAL_CHANNEL_COUNT (dvVirtual,1024) // 1024 channels
 
 ```

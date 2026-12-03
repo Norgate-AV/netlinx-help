@@ -12,7 +12,7 @@ arrays of structures.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SINTEGER VARIABLE_TO_STRING(ENCODE, CHAR BUFFER[], LONG POSITION
 ```
 
@@ -35,7 +35,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_TYPE
 
 STRUCTURE _AlbumStruct

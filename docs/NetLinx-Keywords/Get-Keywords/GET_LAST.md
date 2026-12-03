@@ -9,7 +9,7 @@ an [Event Handler](../../Language-Elements/Event-Handlers/index.md) to be trigge
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_VARIABLE
 
 

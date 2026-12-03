@@ -9,7 +9,7 @@ memory heap size), measured in MB.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 DUET_MEM_SIZE_GET
 ```
 

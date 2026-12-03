@@ -9,7 +9,7 @@ and have those instructions inserted at any point in the program.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 INCLUDE '<filename>'
 ```
 

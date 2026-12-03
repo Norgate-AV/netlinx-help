@@ -8,7 +8,7 @@ Returns a list of URLs that the specified device is programmed to actively
 attempt to connect to.  The function requires an array of URL_STRUCT structures
 that will get filled in with the device’s URL list.
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG GET_URL_LIST(DEV Device,URL_STRUCT UrlList[ ],INTEGER Type)
 ```
 
@@ -52,7 +52,7 @@ This function requires an array of URL_STRUCTs.
 
 The URL_STRUCT is predefined as follows:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRUCTURE URL_STRUCT
 
 {
@@ -73,7 +73,7 @@ STRUCTURE URL_STRUCT
 The following definitions exist for the Flags member of the URL_STRUCT
 structure.
 
-```c linenums="1"
+```netlinx linenums="1"
 CONSTANT CHAR URL_Flg_TCP = 1 // TCP connection
 
 CONSTANT CHAR URL_Flg_Stat_PrgNetLinx = $20 // URL set by
@@ -169,26 +169,26 @@ The Flags member is a bit field that is used for several different purposes.
 
 Example:
 
-```
+```netlinx
 URL_STRUCT UrlList [10]
 
 ```
 
 Result =
 
-```c linenums="1"
+```netlinx linenums="1"
 GET_URL_LIST(0:0:0,UrlList,0) (* Get ALL URLs *)
 ```
 
 -or-
 
-```c linenums="1"
+```netlinx linenums="1"
 GET_URL_LIST(0:0:0,UrlList,1) (* Get NetLinx- programmed URLs *)
 ```
 
 -or-
 
-```c linenums="1"
+```netlinx linenums="1"
 GET_URL_LIST(0:0:0,UrlList,2) (* Get IDE-programmed URLs *)
 ```
 

@@ -9,7 +9,7 @@ containing the decimal representation of the number.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR[] FTOA (DOUBLE Num)
 ```
 

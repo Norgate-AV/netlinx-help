@@ -12,7 +12,7 @@ of the program.
 
 Syntax:
 
-```
+```netlinx
 TIMELINE_EVENT[timelineID]
 
 ```

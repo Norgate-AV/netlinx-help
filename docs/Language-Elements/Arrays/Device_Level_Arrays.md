@@ -12,7 +12,7 @@ representing the level number.
 
 ## Syntax
 
-```c linenums="1"
+```netlinx linenums="1"
 STRUCTURE DEVLEV
 {
     DEV Device
@@ -34,13 +34,13 @@ A [DEVLEV](../../NetLinx-Keywords/DEVLEV.md) array is declared in the [DEFINE_VA
 1.  Declare a [DEVLEV](../../NetLinx-Keywords/DEVLEV.md) array whose maximum length is determined by the number of elements
     in the initialization array on the right-hand side.
 
-    ```c linenums="1"
+    ```netlinx linenums="1"
     DEVLEV DLName[] = {{Dev1,Level1}, {Dev2,Level2}, .}
     ```
 
 2.  Use `MAXLEN` to specify the maximum length of the array.
 
-    ```c linenums="1"
+    ```netlinx linenums="1"
     DEVLEV DLName[MAXLEN] = {{Dev1,Level1}, {Dev2,Level2}, ...}
     ```
 

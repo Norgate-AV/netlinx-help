@@ -8,7 +8,7 @@ title: Conditional Waits
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 WAIT_UNTIL <condition> ['<name>']
 {
     (* wait statements *)

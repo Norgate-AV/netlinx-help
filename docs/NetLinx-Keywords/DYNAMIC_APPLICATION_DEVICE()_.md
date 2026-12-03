@@ -11,7 +11,7 @@ to the duetDevice from anywhere in the system.
 
 Syntax:
 
-```
+```netlinx
 DYNAMIC_APPLICATION_DEVICE (DEV duetDevice,  char[] deviceType,  char[] friendlyName)
 
 ```

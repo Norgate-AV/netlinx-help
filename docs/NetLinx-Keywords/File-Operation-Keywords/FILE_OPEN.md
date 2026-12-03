@@ -6,7 +6,7 @@ title: FILE_OPEN
 
 Opens a file for reading or writing. The syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG FILE_OPEN (CHAR FilePath[ ], LONG IOFlag)
 ```
 
@@ -59,7 +59,7 @@ available.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 // Open MYFILE.TXT for reading
 
 

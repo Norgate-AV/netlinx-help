@@ -9,7 +9,7 @@ specified period of time.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 WAIT time ['<name>']
 
 {
@@ -27,7 +27,7 @@ So the max wait time 2^32 or 4294967295 100th's of a second.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 WAIT 42949672l9.5 // wait ~1.36 years
 
 {

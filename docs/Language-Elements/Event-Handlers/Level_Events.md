@@ -13,7 +13,7 @@ eliminates the need to create a level for the TEMP device.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 LEVEL_EVENT[DEVICE,LEVEL] or LEVEL_EVENT[(DEVLEV[])]
 {
     // level event handler
@@ -43,7 +43,7 @@ value can be assigned to a variable of any numeric type.
 
 ## Example
 
-```c linenums="1"
+```netlinx linenums="1"
 LEVEL_EVENT[TEMP, 1]
 {
     IF (LEVEL.VALUE >= COOL_POINT)

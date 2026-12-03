@@ -17,7 +17,7 @@ well as arrays of user-defined structures and classes.
 
 ## Example
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR        STRING[] = 'character string'
 WIDECHAR    WideString[] = 'wide character string'
 INTEGER     IntegerNum[] = {1, 2, 3, 4, 5}
@@ -38,21 +38,21 @@ CHAR StringTable_3[3][5]=
 
 String expressions can be used initialization statements only if each byte is separated by a comma:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR sProjOn[] = {$02,'P','O','N',$03}
 ```
 
 For multi-dimensional array types, the data pertaining to each dimension is delimited using braces,
 as shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 INTEGER Num2D[][] = {{1, 3}, {2, 4}, {7, 8}}
 (* This sets the dimensions to Num2D[3][2] *)
 ```
 
 The `=` Operator can be used to assign a one dimensional array to another:
 
-```c linenums="1"
+```netlinx linenums="1"
 Array1 = Array2
 ```
 
@@ -74,7 +74,7 @@ Changing an element in array does not change its length. [SET_LENGTH_ARRAY](../.
 used to change the effective length of an array when necessary, such as when you've added elements
 via a [FOR](../Loops/FOR_loops.md) loop:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_VARIABLE
 INTEGER Len
 INTEGER Len1
@@ -102,7 +102,7 @@ SET_LENGTH_ARRAY(Array2,Len2 + Len1) // Set Array2 length to new length
 Multi-dimension arrays cannot be copied directly to another. Use [FOR](../../NetLinx-Keywords/FOR.md) or [WHILE](../../NetLinx-Keywords/WHILE.md)
 loops to copy them at the lowest dimension:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_VARIABLE
 CHAR ARRAY1[2][10] = {{'hello '},{'goodbye'}}
 CHAR ARRAY2[2][10] = {{'i am the '},{'walrus'}}

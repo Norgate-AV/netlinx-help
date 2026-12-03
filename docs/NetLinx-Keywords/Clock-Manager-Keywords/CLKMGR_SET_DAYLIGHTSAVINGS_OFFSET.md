@@ -8,7 +8,7 @@ Sets the Daylight Savings Offset to the specified value.
 
 Syntax:
 
-```
+```netlinx
 CLKMGR_SET_DAYLIGHTSAVINGS_OFFSET (CONSTANT CLKMGR_TIMEOFFSET_STRUCT T)
 
 ```

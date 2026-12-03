@@ -15,7 +15,7 @@ characters by one to fill the gap.
 
 Syntax:
 
-```
+```netlinx
 WIDECHAR WC_GET_BUFFER_CHAR (WIDECHAR A[])
 
 ```
@@ -26,7 +26,7 @@ The result is a WIDECHAR value.
 
 Example:
 
-```
+```netlinx
 wchChar = GET_BUFFER_STRING(wcString)
 
 // wchChar contains first character of wcString

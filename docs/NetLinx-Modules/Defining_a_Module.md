@@ -13,7 +13,7 @@ program and all modules declared using the `MODULE` statement.
 The example below demonstrates how a NetLinx module is incorporated into a main program. In this
 example the main program has no event table or mainline code.
 
-```c linenums="1"
+```netlinx linenums="1"
 PROGRAM_NAME = 'Switcher Program'
 
 DEFINE_DEVICE
@@ -39,7 +39,7 @@ A module is defined by the [MODULE_NAME](../NetLinx-Keywords/MODULE_NAME.md) ent
 
 **Syntax**
 
-```c linenums="1"
+```netlinx linenums="1"
 MODULE_NAME = '<module name>' [(<parameter list>)]
 ```
 
@@ -65,7 +65,7 @@ The example below defines a module named `ModuleExample`.
 Aside from the [MODULE_NAME](../NetLinx-Keywords/MODULE_NAME.md) entry, the code looks like any standard NetLinx source
 code file:
 
-```c linenums="1"
+```netlinx linenums="1"
 MODULE_NAME = 'Switcher' (INTEGER nInputs,
                             INTEGER nOutputs,
                             INTEGER nLevels,

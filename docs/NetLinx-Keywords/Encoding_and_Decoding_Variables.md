@@ -53,7 +53,7 @@ and decoding side.
 
 Below are some examples of how to use these encoding routines:
 
-```c linenums="1"
+```netlinx linenums="1"
 PROGRAM_NAME='ConversionExample'
 
 (*{{PS_SOURCE_INFO(PROGRAM STATS) *)

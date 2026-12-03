@@ -8,7 +8,7 @@ Copies the specified file.
 
 Syntax:
 
-```
+```netlinx
 SLONG FILE_COPY (CHAR SrcFilePath[ ], CHAR DstFilePath[ ])
 
 ```
@@ -35,7 +35,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 // copy OLDFILE.TXT in the current directory to NEWFILE.TXT
 
 

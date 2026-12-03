@@ -9,7 +9,7 @@ specified location in the source string.
 
 Syntax:
 
-```
+```netlinx
 WIDECHAR[ ] WC_MID_STRING (WIDECHAR STRING[], LONG Start, LONG Count)
 
 ```
@@ -28,7 +28,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
  wcSTRING = _WC('ABCDEFGHIJK')
 
 

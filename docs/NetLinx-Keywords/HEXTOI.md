@@ -9,7 +9,7 @@ to an unsigned 32-bit integer.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 LONG HEXTOI (CHAR STRING[])
 ```
 
@@ -28,7 +28,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 Num = HEXTOI('126EC') // Num = 75500
 ```
 

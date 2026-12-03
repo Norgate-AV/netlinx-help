@@ -11,7 +11,7 @@ Note: This function provides the same functionality as
 
 Syntax:
 
-```
+```netlinx
 LONG WC_SET_LENGTH_STRING (WIDECHAR STRING[ ], LONG Len)
 
 ```
@@ -24,7 +24,7 @@ Parameters:
 
 Example:
 
-```
+```netlinx
 WC_SET_LENGTH_STRING(wcSTRING, 10)
 
 ```

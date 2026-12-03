@@ -9,7 +9,7 @@ of numbers.
 
 This function is similar to [ITOA](ITOA.md) but infinitely more powerful.
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR[] FORMAT(CHAR FormatLine[],CHAR Value)
 
 CHAR[] FORMAT(CHAR FormatLine[],WIDECHAR Value)
@@ -36,7 +36,7 @@ Parameters:
 
 Conversion characters conform to the following format:
 
-```c linenums="1"
+```netlinx linenums="1"
 %[flags][width][.prec]type
 ```
 
@@ -79,7 +79,7 @@ Returns:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 fTemperature = 98.652
 STR = FORMAT('The current temperature is %3.2f',fTemperature)
 // Displays "The current temperature is 98.65"

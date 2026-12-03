@@ -8,7 +8,7 @@ This function sets the [PULSE](../PULSE.md) time in .10 second units.
 
 Syntax:
 
-```
+```netlinx
 SET_PULSE_TIME (TIME)
 
 ```

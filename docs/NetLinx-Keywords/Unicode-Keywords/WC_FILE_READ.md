@@ -16,7 +16,7 @@ reached).
 
 Syntax:
 
-```
+```netlinx
 SLONG WC_FILE_READ (LONG HFile, WIDECHAR Buffer[ ], LONG BufLen)
 
 ```
@@ -43,7 +43,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 WIDECHAR wcBuffer[1024]
 
 

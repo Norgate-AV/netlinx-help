@@ -12,7 +12,7 @@ incoming ICSP/ICSPS connections.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 sinteger AUTHENTICATE_CERTIFICATE(DEV handler, LONG id, LONG eventType, LONG transactionId, LONG authType, CHAR certificate[], CHAR ca[])
 ```
 

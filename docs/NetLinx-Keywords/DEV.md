@@ -11,7 +11,7 @@ NetLinx device.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRUCTURE DEV
 
 {

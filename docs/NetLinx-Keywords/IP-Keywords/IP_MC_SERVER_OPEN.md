@@ -8,7 +8,7 @@ This function opens a server port to listen for UDP multicast messages.
 
 Syntax:
 
-```
+```netlinx
 SINTEGER IP_MC_SERVER_OPEN(INTEGER LocalPort, CHAR MultiCastIP[], LONG ServerPort)
 
 ```
@@ -42,7 +42,7 @@ The following error may be returned:
 
 Example:
 
-```
+```netlinx
 IP_MC_SERVER_OPEN (PORT1,'239.255.255.250',1900)
 
 ```

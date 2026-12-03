@@ -20,7 +20,7 @@ A device specification in NetLinx can be expressed in one of two ways:
 
     **Syntax:**
 
-    ```c linenums="1"
+    ```netlinx linenums="1"
     NUMBER:PORT:SYSTEM
     ```
 

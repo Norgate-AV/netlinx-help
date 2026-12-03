@@ -18,7 +18,7 @@ that for a mutually exclusive latching button.
 In order to make a channel toggling, it must be defined as both mutually
 exclusive and toggling, as shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_MUTUALLY_EXCLUSIVE
 
 ([RELAY, SCREEN_UP], [RELAY, SCREEN_DOWN])

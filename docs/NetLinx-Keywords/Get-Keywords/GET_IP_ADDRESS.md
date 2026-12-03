@@ -8,7 +8,7 @@ Returns the TCP/IP configuration of the specified device. The configuration
 information includes DHCP/Static configuration, IP address, subnet mask,
 gateway, and host name.
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG GET_IP_ADDRESS(DEV Device,IP_ADDRESS_STRUCT IPAddress )
 ```
 
@@ -38,7 +38,7 @@ Remarks:
 - The function requires an IP_ADDRESS_STRUCT. The IP_ADDRESS_STRUCT is
   predefined as follows:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRUCTURE IP_ADDRESS_STRUCT
 
 {
@@ -59,7 +59,7 @@ STRUCTURE IP_ADDRESS_STRUCT
 The following definitions exist for the Flags member of the IP_ADDRESS_STRUCT
 structure.
 
-```c linenums="1"
+```netlinx linenums="1"
 CONSTANT CHAR IP_Addr_Flg_DHCP = 1  // Use DHCP
 ```
 
@@ -95,7 +95,7 @@ supply the IP address and subnet mask.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_ADDRESS_STRUCT IPAddress
 
 

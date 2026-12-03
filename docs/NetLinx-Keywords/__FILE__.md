@@ -9,7 +9,7 @@ filename of the currently executing program file.
 
 ## Example
 
-```c linenums="1"
+```netlinx linenums="1"
 SEND_COMMAND TP, "'!T',1,__FILE__"
 ```
 

@@ -12,7 +12,7 @@ function [SET_PULSE_TIME](Set-Keywords/SET_PULSE_TIME.md).
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 PULSE [DEVICE,CHANNEL]
 
 PULSE [DEVCHAN[]]

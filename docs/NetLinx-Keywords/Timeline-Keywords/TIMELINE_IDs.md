@@ -15,7 +15,7 @@ user defined long constant.
 
 Example:   
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_VARIABLE
 
 CONSTANT LONG TimelineID_1 = 1

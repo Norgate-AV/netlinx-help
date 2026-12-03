@@ -6,7 +6,7 @@ title: FILE_RENAME
 
 Renames the specified file. The syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG FILE_RENAME (CHAR FilePath[ ], CHAR NewFileName[ ])
 ```
 
@@ -32,7 +32,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 // renames \CDLIST\OLDFILE.TXT to \CDLIST\NEWFILE.TXT
 
 

@@ -30,7 +30,7 @@ that identifies the source of events for which that handler was created. This de
 must be constant; that is, it cannot change at run-time. Using a local port number, a _constant_ IP
 device specification can be defined. For example:
 
-```c linenums="1"
+```netlinx linenums="1"
 Device Number = 0 The master
 Port = LocalPort The local port number
 System = 0  This system (where the application is running)
@@ -40,7 +40,7 @@ To make sure that this IP device naming convention does not interfere with futur
 range of numbers are reserved for local port numbers. The program must only assign local port
 numbers at or above the value of the keyword, `FIRST_LOCAL_PORT`. For example,
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_CONSTANT
 PORT_REMOTE_MASTER1 = FIRST_LOCAL_PORT
 PORT_REMOTE_MASTER2 = FIRST_LOCAL_PORT + 1

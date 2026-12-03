@@ -11,14 +11,14 @@ A microsecond (mU) represents one one-millionth of a second.
 
 Syntax:
 
-```
+```netlinx
 CHARD-<time in 100 microsecond increments>
 
 ```
 
 Example:
 
-```
+```netlinx
 SEND_COMMAND device,'CHARD-100'
 
 ```

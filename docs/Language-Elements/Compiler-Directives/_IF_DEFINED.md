@@ -14,7 +14,7 @@ This [Compiler Directive](index.md)  is used to define conditional compilation:
 
 ## Syntax
 
-```c linenums="1"
+```netlinx linenums="1"
 #IF_DEFINED symbol
     // code block
 #ELSE

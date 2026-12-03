@@ -8,7 +8,7 @@ This command sends a value to a specific level on a NetLinx device/port.
 
 The syntax follows any one of the four following examples:
 
-```c linenums="1"
+```netlinx linenums="1"
 SEND_LEVEL DEV, Level, Value
 
 SEND_LEVEL DEV[ ], Level, Value

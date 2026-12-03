@@ -13,7 +13,7 @@ feed matching the specified data feed name.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR[] DATA_GET_PUBLISHED_FEED (CHAR FEED[])
 ```
 
@@ -28,7 +28,7 @@ message indicating an error
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_VARIABLE
 
 STACKVAR CHAR publishedURL[DATA_MAX_VALUE_LENGTH]

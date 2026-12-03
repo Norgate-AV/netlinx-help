@@ -9,7 +9,7 @@ to the specified virtual device-level are disabled.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG UNCOMBINE_LEVELS (VDL)
 ```
 
@@ -24,7 +24,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 Result = COMBINE_LEVELS (VDL, DLSet)
 
 .

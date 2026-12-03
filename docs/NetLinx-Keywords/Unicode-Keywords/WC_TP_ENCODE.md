@@ -9,7 +9,7 @@ and BAU user interface commands.
 
 Syntax:
 
-```
+```netlinx
 CHAR[ ] WC_TP_ENCODE (WIDECHAR STRING[ ])
 
 ```
@@ -24,7 +24,7 @@ The result is an encoded character string.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 cString = WC_TP_ENCODE(wcSTRING)
 
 

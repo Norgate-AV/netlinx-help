@@ -12,7 +12,7 @@ ranges of the data types: [INTEGER](INTEGER.md), [SINTEGER](SINTEGER.md), and
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG ATOI (CHAR STRING[])
 ```
 
@@ -35,7 +35,7 @@ the range -2147483648 to 2147483647 to the value -2147483648 (if negative) or
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 Vol = ATOI('Volume=100%') // Vol = 100
 Num = ATOI('-3758')       // Num =-3758
 ```

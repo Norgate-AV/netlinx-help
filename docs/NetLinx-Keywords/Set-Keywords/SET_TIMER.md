@@ -14,7 +14,7 @@ units.
 
 Syntax:
 
-```
+```netlinx
 SET_TIMER (TIME)
 
 ```

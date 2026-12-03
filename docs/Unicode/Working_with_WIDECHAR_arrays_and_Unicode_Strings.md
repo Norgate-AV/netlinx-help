@@ -10,7 +10,7 @@ similar to working with [CHAR](../NetLinx-Keywords/CHAR.md) arrays and ASCII str
 Most operations that can be performed on a CHAR array can be performed on a WIDECHAR array.  For
 instance, to assign a string to a variable use this syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 wcMyString = _WC('My String')
 ```
 
@@ -21,7 +21,7 @@ These functions allow you to operate on strings similar to the way you would wit
 instance, to remove the first 3 characters from a WIDECHAR array and return those characters as a
 WIDECHAR array, use [WC_GET_BUFFER_STRING](../NetLinx-Keywords/Unicode-Keywords/WC_GET_BUFFER_STRING.md):
 
-```c linenums="1"
+```netlinx linenums="1"
 WCRemoved = WC_GET_BUFFER_STRING(wcMyString,3)
 ```
 

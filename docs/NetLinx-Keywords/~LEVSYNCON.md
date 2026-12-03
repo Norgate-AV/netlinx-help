@@ -33,7 +33,7 @@ Using the "dueling levels" example above, the following send commands will turn
 on the synchronization algorithm for level \#1 of Touch Panel 1, level \#4 of
 touch panel \#2, and level \#2 of the volume control.
 
-```c linenums="1"
+```netlinx linenums="1"
 SEND_COMMAND dvTouchPanel1,'~LEVSYNCON 1'
 
 SEND_COMMAND dvTouchPanel2,'~LEVSYNCON 4'

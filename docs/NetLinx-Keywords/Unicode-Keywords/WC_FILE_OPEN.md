@@ -8,7 +8,7 @@ This function opens a file for reading or writing.
 
 Syntax:
 
-```
+```netlinx
 SLONG FILE_OPEN (CHAR FilePath[ ], LONG IOFlag, LONG Format)
 
 ```
@@ -72,7 +72,7 @@ handles available.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 // Open MYFILE.TXT for reading
 
 

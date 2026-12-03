@@ -6,7 +6,7 @@ title: DEFINE_FUNCTION
 
 This keyword defines the implementation of a NetLinx function.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_FUNCTION [<return type>] FnName(P1,P2,...)
 
 {
@@ -30,7 +30,7 @@ DEFINE_CALL must be used as a standalone statement.
 
 The basic structure is:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_FUNCTION [<return type>]<name>[(<param1>,<param2>, … <
 parameN>)]
 
@@ -44,7 +44,7 @@ parameN>)]
 The following DEFINE_FUNCTION creates a subroutine to cube a number and returns
 a LONG integer value:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_FUNCTION LONG CUBEIT (LONG VALUE)
 
 {

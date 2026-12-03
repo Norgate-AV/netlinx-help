@@ -12,7 +12,7 @@ It provides the same information as [MAX_LENGTH_ARRAY](Array-Keywords/MAX_LENGTH
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 LONG MAX_LENGTH_STRING (CHAR STRING[])
 
 LONG MAX_LENGTH_STRING (WIDECHAR STRING[])
@@ -28,7 +28,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 MAXLEN = MAX_LENGTH_STRING(STRING)
 
 Len = LENGTH_STRING(STRING)

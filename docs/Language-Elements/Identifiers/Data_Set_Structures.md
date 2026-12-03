@@ -16,7 +16,7 @@ You have already seen the structure DEV structure in the [DEFINE_DEVICE](../../N
 If we were to define the structure [DEV](../../NetLinx-Keywords/DEV.md) in the [DEFINE_TYPE](../../NetLinx-Keywords/Define-Keywords/DEFINE_TYPE.md) section, it
 would look like this:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRUCTURE DEV
 {
     INTEGER DEVICE
@@ -29,7 +29,7 @@ The actual instancing of the structure is unique to the [DEV](../../NetLinx-Keyw
 the individual structure's elements with colons (`:`) instead of enclosing the structure with braces
 `{}` and separating the elements with commas (`,`). For example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEV PANEL_A = 128:1:0  (* correct *)
 DEV PANEL_B = {128, 1, 0} (* wrong *)
 ```
@@ -37,7 +37,7 @@ DEV PANEL_B = {128, 1, 0} (* wrong *)
 Using the [DEV](../../NetLinx-Keywords/DEV.md) structure, you create the structures [DEVCHAN](../../NetLinx-Keywords/DEVCHAN.md) and
 [DEVLEV](../../NetLinx-Keywords/DEVLEV.md) like this:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRUCTURE DEVCHAN
 {
     DEV DEVICE
@@ -54,7 +54,7 @@ STRUCTURE DEVLEV
 [DEVCHAN](../../NetLinx-Keywords/DEVCHAN.md) and [DEVLEV](../../NetLinx-Keywords/DEVLEV.md) instance and initialize similarly to other NetLinx
 structures:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEV PANEL_A = 192:1:0
 DEV PANEL_B = 129:1:0
 DEVCHAN BUTTON_A = { PANEL_A, 1 }
@@ -67,7 +67,7 @@ DEVLEV LEVEL_2 = { 128:1:0, 2 }
 language. You can do more with [DEV](../../NetLinx-Keywords/DEV.md), [DEVCHAN](../../NetLinx-Keywords/DEVCHAN.md), and [DEVLEV](../../NetLinx-Keywords/DEVLEV.md) than
 you could with structures you create within the code.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEV PANEL_GROUP1[] = { 128:1:0, 129:1:0, 130:1:0 }
 DEV MSP_GROUP[5] = { MSP1, MSP2, MSP3 }
 DEVCHAN PRESET1_BUTTONS[5] = { {TP1, 21}, {MSP1, 1}, {134:1:0, 1} }
@@ -84,7 +84,7 @@ configuration.
 
 Instead of writing the following statements:
 
-```c linenums="1"
+```netlinx linenums="1"
 PUSH[MSP1, 1]
 PUSH[MSP2, 1]
 PUSH[MSP3, 1]
@@ -96,7 +96,7 @@ PUSH[MSP3, 1]
 
 You can use device sets or channel sets to accomplish the same functionality:
 
-```c linenums="1"
+```netlinx linenums="1"
 PUSH[MSP_GROUP,1]  (* MSP_GROUP IS A DEV SET *)
 [RELAY, 1] = ![RELAY, 1]
 [MSP_GROUP, 1] = [RELAY, 1]
@@ -104,7 +104,7 @@ PUSH[MSP_GROUP,1]  (* MSP_GROUP IS A DEV SET *)
 
 or
 
-```c linenums="1"
+```netlinx linenums="1"
 PUSH[MSP_PRESET1]  (* MSP_PRESET1 IS A DEVCHAN SET *)
 [RELAY,1] = ![RELAY, 1]
 [MSP_PRESET1] = [RELAY, 1]

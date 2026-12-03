@@ -12,7 +12,7 @@ to execute and the next matching time from the new array triggers an event.
 
 Syntax:
 
-```
+```netlinx
 INTEGER TIMELINE_RELOAD(LONG Id, LONG Times[],LONG Length)
 
 ```
@@ -45,7 +45,7 @@ Returns:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 TimeArray[1] = 1000
 
 

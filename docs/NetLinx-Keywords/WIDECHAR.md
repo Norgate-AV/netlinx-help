@@ -22,7 +22,7 @@ conversion.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 cMyString = WC_TO_CH(_WC('Any Unicode string'))
 cMyString = WC_TO_CH (wcMyString)
 ```

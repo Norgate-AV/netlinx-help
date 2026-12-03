@@ -15,7 +15,7 @@ Otherwise, the message is lost.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 LONG_WHILE (<conditional expression>)
 
 {

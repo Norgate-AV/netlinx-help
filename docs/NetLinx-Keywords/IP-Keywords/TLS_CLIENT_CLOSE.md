@@ -9,7 +9,7 @@ remote host closes the connection and you do not need to send this command.
 
 Syntax:
 
-```
+```netlinx
 integer TLS_CLIENT_CLOSE(LocalPort)
 
 ```
@@ -29,7 +29,7 @@ Returns:
 
 Example:
 
-```
+```netlinx
 TLS_CLIENT_CLOSE(443)
 
 ```

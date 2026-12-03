@@ -6,7 +6,7 @@ title: CLKMGR_SET_DAYLIGHTSAVINGS_MODE
 
 Syntax:
 
-```
+```netlinx
 CLKMGR_SET_DAYLIGHTSAVINGS_MODE (CONSTANT INTEGER ONOFF)
 
 ```
@@ -17,7 +17,7 @@ ON/TRUE
 
  or
 
-```c linenums="1"
+```netlinx linenums="1"
 OFF/FALSE
 ```
 

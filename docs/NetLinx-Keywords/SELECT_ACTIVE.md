@@ -13,7 +13,7 @@ execution of code blocks based on the evaluation of a series of conditions.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 SELECT
 
 {

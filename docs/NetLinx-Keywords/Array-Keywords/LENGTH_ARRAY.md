@@ -27,7 +27,7 @@ LONG LENGTH_ARRAY (<type> Array[ ])
 
 **Example:**
 
-```
+```netlinx
 INTEGER Len
 INTEGER Array1[ ] = {3, 4, 5, 6, 7}
 INTEGER Array2[ ] = {1, 2}

@@ -9,7 +9,7 @@ configured.
 
 Syntax:
 
-```
+```netlinx
 CLKMGR_GET_DAYLIGHTSAVINGS_OFFSET ( CLKMGR_TIMEOFFSET_STRUCT T)
 
 ```

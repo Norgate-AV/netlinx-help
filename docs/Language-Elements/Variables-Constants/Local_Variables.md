@@ -13,7 +13,7 @@ executable statement. To provide compatibility with the Axcess language, local v
 declared right before the opening brace for [DEFINE_CALL](../../NetLinx-Keywords/Define-Keywords/DEFINE_CALL.md) declarations only. For
 example, both formats shown below are legal in the NetLinx language:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_CALL 'My Subroutine' (INTEGER INT1)
 LOCAL_VAR INTEGER INT2
 {
@@ -41,7 +41,7 @@ variable is either static or non-static, depending on whether it is declared as
 
 _Example:_
 
-```c linenums="1"
+```netlinx linenums="1"
 IF (X > 10)
 {
     LOCAL_VAR INTEGER INT2  // static (permanent)
@@ -56,7 +56,7 @@ block.
 
 _Example:_
 
-```c linenums="1"
+```netlinx linenums="1"
 WAIT 10, 'My Wait Name'
 {
     LOCAL_VAR CHAR TempBuf[80]
@@ -70,7 +70,7 @@ define the same local variable name without conflict.
 
 _Example:_
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_FUNCTION integer MyFunc(INTEGER nFlag)
 {
     LOCAL_VAR INTEGER n
@@ -105,14 +105,14 @@ precedence.
 
 The general form of a _static_ local variable declaration is:
 
-```c linenums="1"
+```netlinx linenums="1"
 [LOCAL_VAR] [VOLATILE | PERSISTENT] [CONSTANT]
 [<type>] name [= <value>]
 ```
 
 The general form of the _non-static_ local variable declaration is:
 
-```c linenums="1"
+```netlinx linenums="1"
 [STACK_VAR] [<type>] name [= <value>]
 ```
 

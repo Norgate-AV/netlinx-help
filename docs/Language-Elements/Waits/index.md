@@ -35,7 +35,7 @@ seconds after `FIRST WAIT` is added to the wait list.
 
 ## Example
 
-```c linenums="1"
+```netlinx linenums="1"
 WAIT 10 'FIRST WAIT'
 {
     (* FIRST WAIT statements *)
@@ -50,7 +50,7 @@ WAIT 10 'FIRST WAIT'
 To execute the inner wait of a nested conditional wait, the conditions must be met in the order
 specified (condition 1, then condition 2) but not necessarily at the same time. Here’s an example:
 
-```c linenums="1"
+```netlinx linenums="1"
 WAIT_UNTIL <condition 1> 'FIRST WAIT'
 {
     (* FIRST WAIT statements *)

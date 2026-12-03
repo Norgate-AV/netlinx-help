@@ -17,6 +17,9 @@ Open the address printed by MkDocs. To check the site without publishing:
 uv run mkdocs build --strict
 ```
 
+The local NetLinx Pygments lexer is installed by `uv sync`. Use `netlinx` as
+the language on NetLinx code fences to enable syntax highlighting.
+
 The navigation follows the table of contents in `assets/NetLinx-Keywords.chm`.
 The original help reference identifies its last update as 25 October 2016.
 `assets/Standard_NetLinx_API.chm` is a separate reference and is not included in

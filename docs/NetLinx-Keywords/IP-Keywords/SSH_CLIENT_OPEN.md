@@ -8,7 +8,7 @@ This function opens a port for SSH communication with a server.
 
 Syntax:
 
-```
+```netlinx
 slong SSH_CLIENT_OPEN(INTEGER LocalPort, CHAR ServerAddress[], INTEGER remotePort, CHAR username[], char password[], char privateKeyPathname[], char privateKeyPassphrase[])
 
 ```
@@ -59,7 +59,7 @@ may be returned from the call:
 
 Example:
 
-```
+```netlinx
 SSH_CLIENT_OPEN(5000, '192.168.0.1', 22, 'user1', 'password', '/certs/id_rsa', '')
 
 ```

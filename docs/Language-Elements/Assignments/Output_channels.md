@@ -9,7 +9,7 @@ channel on the given device.
 
 ## Syntax
 
-```c linenums="1"
+```netlinx linenums="1"
 [Device, Channel] = <expression>
 ```
 

@@ -8,14 +8,14 @@ This command sends device-specific commands to a NetLinx device.
 
 Syntax:
 
-```
+```netlinx
 SEND_COMMAND DEV, '<command string>'
 
 ```
 
 or
 
-```c linenums="1"
+```netlinx linenums="1"
 SEND_COMMAND DEV[ ], '<command string>'
 ```
 

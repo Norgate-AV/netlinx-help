@@ -13,7 +13,7 @@ a data feed custom event.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SINTEGER DATA_GET_EVENT_RECORD (DEV device, LONG payloadID, char fields[][], DATA_RECORD rec)
 ```
 
@@ -33,7 +33,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 CUSTOM_EVENT[dvTP,btnListview,LISTVIEW_ON_ROW_SELECT_EVENT]
 
 {

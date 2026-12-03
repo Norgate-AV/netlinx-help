@@ -11,7 +11,7 @@ The compiler accepts the statement but converts it internally to a
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 MEDIUM_WHILE (<conditional expression>)
 
 {

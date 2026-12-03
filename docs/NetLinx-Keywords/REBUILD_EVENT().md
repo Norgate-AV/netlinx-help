@@ -22,7 +22,7 @@ modified.
 
 The code below demonstrates how to use the NetLinx REBUILD_EVENT() function:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_DEVICE
 
 dvApoc1 = 128:1:0

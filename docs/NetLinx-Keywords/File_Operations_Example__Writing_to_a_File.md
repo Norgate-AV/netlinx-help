@@ -6,7 +6,7 @@ title: File_Operations_Example__Writing_to_a_File
 
 The following example code demonstrates writing to a file (typical usage):
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_FUNCTION appendToFile (CHAR cFileName[],CHAR cLogString[])
 {
    STACK_VAR SLONG slFileHandle    // stores the tag that represents the file (or and error code)
@@ -26,7 +26,7 @@ DEFINE_FUNCTION appendToFile (CHAR cFileName[],CHAR cLogString[])
 
 Which would be called like this:
 
-```c
+```netlinx
 appendToFile('log.txt','Something happened...')
 ```
 

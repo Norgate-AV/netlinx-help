@@ -18,7 +18,7 @@ since a virtual device is not an actual physical device, the primary device
 cannot be taken off-line or be removed from the system. An example of virtual
 devices is shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 COMBINE_DEVICES (VIRTUAL1, TP1, TP2, TP3)
 ```
 
@@ -40,7 +40,7 @@ Any input events for any device in the array will appear to the program as
 coming from the virtual device. Output changes directed to the virtual device or
 any device in the array is sent to all devices in the array.
 
-```c linenums="1"
+```netlinx linenums="1"
 COMBINE_DEVICES
 
 (VIRTUAL1, DEV [])

@@ -8,7 +8,7 @@ Returns the current working directory.
 
 Syntax:
 
-```
+```netlinx
 SLONG FILE_GETDIR (CHAR DirPath[ ])
 
 ```
@@ -29,7 +29,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR Buffer[256]
 
 

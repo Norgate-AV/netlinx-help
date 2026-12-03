@@ -13,13 +13,13 @@ statement.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 RETURN // DEFINE_CALL or function with no return value
 ```
 
 -or-
 
-```c linenums="1"
+```netlinx linenums="1"
 RETURN Value // function with return value
 ```
 

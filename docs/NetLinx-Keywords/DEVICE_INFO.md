@@ -12,7 +12,7 @@ determine the firmware version of a device in the system.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEVICE_INFO(DEV Device, DEV_INFO_STRUCT Info)
 ```
 
@@ -66,7 +66,7 @@ The DEV_INFO_STRUCT contains the following information:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_DEVICE
 
 dvNL = 0:1:0
@@ -114,7 +114,7 @@ DATA_EVENT[dvNL]
 
 Telnet displays this information:
 
-```c linenums="1"
+```netlinx linenums="1"
 MANUFACTURER_STRING=AMX Corp.
 
 MANUFACTURER=1

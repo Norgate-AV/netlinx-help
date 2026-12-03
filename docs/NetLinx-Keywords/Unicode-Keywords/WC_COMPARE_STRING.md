@@ -13,7 +13,7 @@ Note: The '?' is equivalent to a wildcard.
 
 Syntax::
 
-```c linenums="1"
+```netlinx linenums="1"
 INTEGER WC_COMPARE_STRING(WIDECHAR STR1[], WIDECHAR STR2[])
 ```
 

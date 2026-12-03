@@ -9,7 +9,7 @@ displayed after the program is compiled.
 
 ## Syntax
 
-```c linenums="1"
+```netlinx linenums="1"
 #DISABLE_WARNING warning#
 ```
 
@@ -17,14 +17,14 @@ displayed after the program is compiled.
 
 To disable the following warning:
 
-```c linenums="1"
+```text linenums="1"
 WARNING: C:\Temp\AMXLoader\AMX home Autopatch Switcher.axi(1191): C10571: Converting type
 [INTEGER] to [SINTEGER]
 ```
 
 Add the following to the AXS file to disable the `C10571` warning:
 
-```c linenums="1"
+```netlinx linenums="1"
 #DISABLE_WARNING 10571
 ```
 

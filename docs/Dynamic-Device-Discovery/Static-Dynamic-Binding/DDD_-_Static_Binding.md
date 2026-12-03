@@ -10,7 +10,7 @@ bound to.  
 
 The complete API is:
 
-```c linenums="1"
+```netlinx linenums="1"
 STATIC_PORT_BINDING (DEV duetDevice, DEV netlinxDevice, char[] deviceType,
 char[] friendlyName, integer polled)
 ```

@@ -19,7 +19,7 @@ carriage return or to the end-of-file (EOF), whichever comes first.
 
 Syntax:
 
-```
+```netlinx
 SLONG WC_FILE_READ_LINE (LONG HFile, WIDECHAR Buffer[ ], LONG BufLen)
 
 ```
@@ -46,7 +46,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 WIDECHAR wcBuffer[80]
 
 

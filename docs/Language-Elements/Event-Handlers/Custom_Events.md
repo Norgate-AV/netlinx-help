@@ -10,7 +10,7 @@ mouse clicks.
 
 An example channel event is shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 CUSTOM_EVENT[DEVICE,ID,TYPE] or CUSTOM_EVENT[DEVCHAN,EVENTID]
 {
 

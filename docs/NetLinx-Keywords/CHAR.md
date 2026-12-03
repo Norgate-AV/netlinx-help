@@ -21,7 +21,7 @@ conversion.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 wcMyString = CH_TO_WC('Any ASCII string')
 
 wcMyString = CH_TO_WC(cMyString)

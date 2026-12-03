@@ -9,14 +9,14 @@ NetLinx can send and receive multi-cast UDP messages.
 To send a multi-cast UDP message, specify a multi-cast address and port in the
 [IP_CLIENT_OPEN](../NetLinx-Keywords/IP-Keywords/IP_CLIENT_OPEN.md) function such as the following:
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_CLIENT_OPEN (dvIPClient.Port,'239.255.255.250',1900,IP_UDP)
 ```
 
 To receive multi-cast UDP messages, you must call the [IP_MC_SERVER_OPEN](../NetLinx-Keywords/IP-Keywords/IP_MC_SERVER_OPEN.md)
 function:
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_MC_SERVER_OPEN ( dvIPServer,'239.255.255.250',1900)
 ```
 

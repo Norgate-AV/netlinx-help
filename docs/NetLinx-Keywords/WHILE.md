@@ -13,7 +13,7 @@ statements will never be executed.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 WHILE (<conditional expression>)
 {
     (* conditional statements *)

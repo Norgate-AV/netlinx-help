@@ -9,7 +9,7 @@ case using the case mapping specified by Unicode.org.
 
 Syntax:
 
-```
+```netlinx
 WIDECHAR[ ] WC_UPPER_STRING (WIDECHAR wcSTRING[ ])
 
 ```
@@ -24,7 +24,7 @@ The result is the converted widechar string.
 
 Example:
 
-```
+```netlinx
 wcUCString = WC_UPPER_STRING(wcSTRING)
 
 ```

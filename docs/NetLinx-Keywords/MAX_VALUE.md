@@ -11,7 +11,7 @@ highest variable.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 MaxVal MAX_VALUE(Var1,Var2)
 
 DEFINE_VARIABLE

@@ -13,7 +13,7 @@ The function returns the current duration of [PULSE](../PULSE.md) and
 
 Example:
 
-```
+```netlinx
 PulseTime = GET_PULSE_TIME
 
 ```

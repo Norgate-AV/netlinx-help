@@ -9,7 +9,7 @@ the source string.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR[] MID_STRING (CHAR STRING, LONG Start, LONG Count)
 
 WIDECHAR[] MID_STRING (WIDECHAR STRING, LONG Start, LONG Count)
@@ -27,7 +27,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRING = 'ABCDEFGHIJK'
 
 Substr = MID_STRING(STRING, 5, 4)

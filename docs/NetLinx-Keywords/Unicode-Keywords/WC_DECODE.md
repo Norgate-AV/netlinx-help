@@ -9,7 +9,7 @@ formats.
 
 Syntax:
 
-```
+```netlinx
 WIDECHAR[ ] WC_DECODE(CHAR cData[], INTEGER Format, LONG Start)
 
 ```
@@ -41,7 +41,7 @@ A WIDECHAR array containing the Unicode data.
 
 Example:
 
-```
+```netlinx
 wcMyString = WC_DECODE(cData, WC_FORMAT_UNICODE,1)
 
 ```

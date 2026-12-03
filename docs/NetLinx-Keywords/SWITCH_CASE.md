@@ -15,7 +15,7 @@ CASE value (a numeric constant or a string literal).
 
 Structure:
 
-```c linenums="1"
+```netlinx linenums="1"
 SWITCH (x)
 
 {
@@ -43,7 +43,7 @@ default : // do stuff when x is not 1 or 2
 
 This is programmatically the same as:
 
-```c linenums="1"
+```netlinx linenums="1"
 If (x = 1) //do stuff when x = 1
 
 {
@@ -80,7 +80,7 @@ Rules:
 
 For example:
 
-```c linenums="1"
+```netlinx linenums="1"
 SWITCH (var)
 
 {

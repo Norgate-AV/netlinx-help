@@ -9,7 +9,7 @@ as the active time server entry.
 
 Syntax:
 
-```
+```netlinx
 CLKMGR_SET_ACTIVE_TIMESERVER (CONSTANT CHAR IP[])
 
 ```

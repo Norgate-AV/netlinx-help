@@ -10,7 +10,7 @@ virtual device-channel are disabled.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 UNCOMBINE_CHANNELS (DEVCHAN VDC)
 ```
 

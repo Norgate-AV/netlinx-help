@@ -12,13 +12,13 @@ If you forget to wrap a Unicode string in \_WC, expect to see the following comp
 
 On the line where the string is defined:
 
-```c linenums="1"
+```text linenums="1"
 C10571: Converting type [string] to [WIDECHAR]
 ```
 
 On the line where the constant or variable is used:
 
-```c linenums="1"
+```text linenums="1"
 C10585: Dimension mismatch: [1] vs. [0] and C10533: Illegal assignment statement
 ```
 
@@ -27,7 +27,7 @@ following compiler error:
 
 On the line where the function call is made
 
-```c linenums="1"
+```text linenums="1"
 C10585: Dimension mismatch: [1] vs. [0]  and Type mismatch in call for parameter [WCDATA]
 ```
 
@@ -36,7 +36,7 @@ following compiler error:
 
 On the line where the function call is made
 
-```c linenums="1"
+```text linenums="1"
 C10585: Dimension mismatch: [1] vs. [0]  and Type mismatch in call for parameter [A]
 ```
 

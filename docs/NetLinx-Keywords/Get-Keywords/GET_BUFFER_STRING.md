@@ -15,7 +15,7 @@ GET_BUFFER_STRING has a two-part operation:
 
 Syntax:
 
-```
+```netlinx
 Result = GET_BUFFER_STRING (Array, Length)
 
 ```

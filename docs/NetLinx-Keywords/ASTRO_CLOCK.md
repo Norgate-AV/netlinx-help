@@ -9,7 +9,7 @@ This routine calculates the time of sunset and sunrise at a specified location
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SINTEGER ASTRO_CLOCK(DOUBLE Longitude,DOUBLE Latitude,DOUBLE HoursFromGMT,CHAR[] Date,CHAR[] Sunrise,CHAR[] Sunset)
 ```
 

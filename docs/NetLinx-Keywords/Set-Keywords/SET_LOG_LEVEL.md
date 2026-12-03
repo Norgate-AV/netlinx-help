@@ -8,7 +8,7 @@ Sets the current log level for the program.  All subsequent logs at the
 specified level or lower will cause a log message out the NetLinx master’s
 logging facilities.  
 
-```c linenums="1"
+```netlinx linenums="1"
 SET_LOG_LEVEL(CONSTANT INTEGER LEVEL)
 ```
 

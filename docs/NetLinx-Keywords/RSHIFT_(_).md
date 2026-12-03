@@ -12,13 +12,13 @@ Note: The symbol \>\> is equivalent to RSHIFT.
 
 For example,
 
-```c linenums="1"
+```netlinx linenums="1"
 INT2 = INT1 RSHIFT 2
 ```
 
 is equivalent to
 
-```c linenums="1"
+```netlinx linenums="1"
 INT2 = INT1 >> 2
 ```
 
@@ -26,7 +26,7 @@ Both statements shift INT1 right two positions.
 
 Either statement could be replaced with
 
-```c linenums="1"
+```netlinx linenums="1"
 INT2 = INT1 / 4
 ```
 

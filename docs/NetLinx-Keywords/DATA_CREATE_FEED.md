@@ -13,7 +13,7 @@ values.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SINTEGER DATA_CREATE_FEED (DATA_FEED FEED)
 ```
 
@@ -30,7 +30,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 STACK_VAR DATA_FEED datafeed
 
 // --------------------------------------------------

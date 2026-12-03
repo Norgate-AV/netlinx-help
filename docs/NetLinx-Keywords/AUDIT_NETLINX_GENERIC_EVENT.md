@@ -10,7 +10,7 @@ record and a text message to include in the audit record.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 sinteger AUDIT_NETLINX_GENERIC_EVENT(DEV device, char username[], char msg[])
 ```
 

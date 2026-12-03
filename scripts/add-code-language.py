@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Add language specifier and line numbers to code blocks in markdown files.
-Converts bare ``` to ```c linenums="1"
+Converts bare ``` to ```netlinx linenums="1"
 """
 
 import re
@@ -26,7 +26,7 @@ def process_file(file_path):
             if not in_code_block:
                 # Opening fence - check if it has a language specifier
                 if line.strip() == "```":
-                    lines[i] = '```c linenums="1"'
+                    lines[i] = '```netlinx linenums="1"'
                     modified = True
                 in_code_block = True
             else:

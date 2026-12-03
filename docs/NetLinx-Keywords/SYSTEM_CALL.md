@@ -15,7 +15,7 @@ To invoke a System Call, use the SYSTEM_CALL keyword followed by the Program
 Name defined in the LIB file, in single quotes and any calling parameters, as
 shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 SYSTEM_CALL 'COSX' (45)
 ```
 
@@ -24,7 +24,7 @@ number can be specified in the call. The compiler will compile a separate copy
 of the subroutine for each System Call instance number. For example, the
 following commands force the compiler to include two separate copies of COSX:
 
-```c linenums="1"
+```netlinx linenums="1"
 SYSTEM_CALL[1] 'COSX' (45)
 
 SYSTEM_CALL[2] 'COSX' (60)

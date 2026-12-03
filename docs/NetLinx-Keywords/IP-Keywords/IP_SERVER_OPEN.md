@@ -8,7 +8,7 @@ Opens a server port to listen for client requests.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG IP_SERVER_OPEN (INTEGER LocalPort,
 
 
@@ -49,7 +49,7 @@ Result:
 
 Example:
 
-```
+```netlinx
 IP_SERVER_OPEN (PORT1, SvPort, IP_TCP)
 
 ```

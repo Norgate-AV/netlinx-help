@@ -8,7 +8,7 @@ A wide character string data type is provided for dealing with Unicode fonts, wh
 character codes (used for many Far-Eastern fonts) instead of the standard 8-bit codes (used with
 most Western fonts). Here’s a syntax sample for a wide character string:
 
-```c linenums="1"
+```netlinx linenums="1"
 WIDECHAR WChar[40]
 ```
 
@@ -19,7 +19,7 @@ retrieved using [LENGTH_STRING](../../NetLinx-Keywords/LENGTH_STRING.md).
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 WIDECHAR StrExp[6]
 INTEGER StrLen
 
@@ -36,7 +36,7 @@ A [CHAR](../../NetLinx-Keywords/CHAR.md) string may be assigned or compared to a
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 WChar = 'FFWD'
 
 or

@@ -9,7 +9,7 @@ This function removes characters from the specified string.
 All characters up to and including the first occurrence of the specified
 sequence are removed. The syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR[] REMOVE_STRING (CHAR STRING, CHAR Seq[], LONG Start)
 
 WIDECHAR[] REMOVE_STRING (WIDECHAR STRING, WIDECHAR Seq[], LONG Start)
@@ -28,7 +28,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRING = 'ABCDEF'
 
 Substr = REMOVE_STRING(STRING, 'BC', 1)

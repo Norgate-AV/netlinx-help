@@ -8,7 +8,7 @@ Data Events provide the ability to receive strings of data from a device.
 
 The structure for a `DATA_EVENT` is:
 
-```c linenums="1"
+```netlinx linenums="1"
 DATA_EVENT[DEVICE]
 {
     COMMAND:
@@ -127,7 +127,7 @@ The following example shows basic code for tracking a touch panel page.
 -   The [DEFINE_START](../../NetLinx-Keywords/Define-Keywords/DEFINE_START.md) section contains the creation of the buffer and the
     [DEFINE_PROGRAM](../../NetLinx-Keywords/Define-Keywords/DEFINE_PROGRAM.md) section contains the string evaluation.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_START
 
 CREATE_BUFFER TP1, TP1_BUFFER

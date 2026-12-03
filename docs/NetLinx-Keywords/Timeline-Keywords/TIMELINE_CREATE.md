@@ -10,7 +10,7 @@ Time is measured in millisecond (1/1000 of a second) increments.
 
 Syntax:
 
-```
+```netlinx
 INTEGER TIMELINE_CREATE
 
 (LONG Id, LONG Times[ ],LONG Length, LONG Relative, LONG Repeat)

@@ -9,7 +9,7 @@ pre-initialized URL_STRUCT  that will be sent to the specified device.
 
 Syntax:
 
-```
+```netlinx
 ADD_URL_ENTRY (DEV Device, URL_STRUCT URL)
 
 ```
@@ -26,7 +26,7 @@ number of remote master\>.
 
 The URL_STRUCT is predefined as follows:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRUCTURE URL_STRUCT
 
 {
@@ -47,7 +47,7 @@ STRUCTURE URL_STRUCT
 The following definitions exist for the Flags member of the URL_STRUCT
 structure.
 
-```c linenums="1"
+```netlinx linenums="1"
 CONSTANT CHAR URL_Flg_TCP = 1 // TCP connection
 
 CONSTANT CHAR URL_Flg_Stat_PrgNetLinx = $20 // URL set by

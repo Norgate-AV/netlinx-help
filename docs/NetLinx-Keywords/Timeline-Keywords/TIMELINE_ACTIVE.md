@@ -10,7 +10,7 @@ called) this function returns zero.
 
 Syntax:
 
-```
+```netlinx
 INTEGER TIMELINE_ACTIVE(LONG Id)
 
 ```
@@ -29,7 +29,7 @@ Returns:
 
 Example:
 
-```
+```netlinx
 IF(TIMELINE_ACTIVE(TL1))  // if timeline 1 is running
 
 {

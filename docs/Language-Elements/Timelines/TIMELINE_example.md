@@ -6,7 +6,7 @@ title: TIMELINE xample
 
 The following code is an example of using [TIMELINE functions](Timeline_Functions.md).
 
-```c linenums="1"
+```netlinx linenums="1"
 PROGRAM_NAME='TimelineExample'
 (*{{PS_SOURCE_INFO(PROGRAM STATS)                          *)
 (***********************************************************)

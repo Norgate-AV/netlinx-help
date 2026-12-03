@@ -11,7 +11,7 @@ By default every virtual device maintains the state of a single port (port 1).
 
 Syntax:
 
-```
+```netlinx
 SET_VIRTUAL_PORT_COUNT(DEV Device, INTEGER Count)
 
 ```
@@ -26,7 +26,7 @@ Returns: None
 
 Example:
 
-```
+```netlinx
 SET_VIRTUAL_PORT_COUNT (dvVirtual,2) // 2 ports
 
 ```

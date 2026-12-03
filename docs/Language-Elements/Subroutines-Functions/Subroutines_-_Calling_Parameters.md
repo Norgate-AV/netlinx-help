@@ -30,7 +30,7 @@ the function or subroutine finishes.
 -   If the function has no calling parameters a set of parentheses must still be included. For
     example,
 
-    ```c linenums="1"
+    ```netlinx linenums="1"
     MyFunc() // calling a function with no parameters
     ```
 
@@ -44,7 +44,7 @@ the function or subroutine finishes.
     To specify an array as a function or subroutine parameter, one set of brackets for each array
     dimension must follow the variable name, as shown in the following example:
 
-    ```c linenums="1"
+    ```netlinx linenums="1"
     DEFINE_CALL 'Process Array' (CHAR Array[][])
     {
         (* body of subroutine *)
@@ -60,7 +60,7 @@ the function or subroutine finishes.
     When calling a subroutine that takes an array as one of its parameters, pass only the name of
     the array as the calling parameter, as shown below:
 
-    ```c linenums="1"
+    ```netlinx linenums="1"
     CHAR Buffer[10][20]
     CALL 'Process Array' (Array)
     ```
@@ -69,7 +69,7 @@ the function or subroutine finishes.
     specifying a subset of the array. For example, suppose `Array` were defined as a 3-dimensional
     array. The third table of that dimensional array could be passed to `Process Array` as follows:
 
-    ```c linenums="1"
+    ```netlinx linenums="1"
     CHAR Buffer[5][5][10]
     CALL 'Process Array' (Array [3])
     ```

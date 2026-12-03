@@ -12,7 +12,7 @@ to the specified device.
 
 Syntax:
 
-```
+```netlinx
 SLONG SET_DNS_LIST(DEV Device,DNS_STRUCT DnsList )
 
 ```
@@ -37,7 +37,7 @@ DNS_STRUCT structure.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DNS_STRUCT DnsList
 
 

@@ -11,7 +11,7 @@ strings:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 IF (DAY = 'SUN')
 
 {

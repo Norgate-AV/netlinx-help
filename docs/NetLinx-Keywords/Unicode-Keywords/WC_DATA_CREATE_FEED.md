@@ -13,7 +13,7 @@ supplied values.
 
 Syntax:
 
-```
+```netlinx
 SINTEGER _WC_DATA_CREATE_FEED (WC_DATA_FEED FEED)
 
 ```

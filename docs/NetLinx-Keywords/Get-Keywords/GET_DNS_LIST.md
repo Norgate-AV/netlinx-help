@@ -8,7 +8,7 @@ Returns the domain name and list of DNS server IP addresses that the specified
 device is programmed to utilize. The order of the returned list is the preferred
 server order.
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG GET_DNS_LIST(DEV Device,DNS_STRUCT DnsList )
 ```
 
@@ -34,7 +34,7 @@ Remarks:
 
 - The function requires a DNS_STRUCT. The DNS_STRUCT is predefined as follows:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRUCTURE DNS_STRUCT
 
 {
@@ -52,7 +52,7 @@ STRUCTURE DNS_STRUCT
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DNS_STRUCT DnsList
 
 

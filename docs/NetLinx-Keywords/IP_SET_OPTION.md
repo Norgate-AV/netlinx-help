@@ -8,7 +8,7 @@ Allows for specific option settings on IP client or server connections.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_SET_OPTION
 
     (INTEGER LocalPort,
@@ -55,7 +55,7 @@ buffered, and transmission is determined by the operating system.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_SET_OPTION(PORT1, IP_MULTICAST_TTL_OPTION,IP_TTL_REGION)
 ```
 

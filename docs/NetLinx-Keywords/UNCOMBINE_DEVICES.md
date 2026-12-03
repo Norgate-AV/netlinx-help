@@ -9,7 +9,7 @@ to the specified virtual device-channel are disabled.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG UNCOMBINE_DEVICES (VDC)
 ```
 
@@ -24,7 +24,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 Result = COMBINE_DEVICES (VDC, DCSet)
 
 .

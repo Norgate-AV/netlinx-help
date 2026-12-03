@@ -17,7 +17,7 @@ set to the string representation of the email identifier.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SINTEGER SMTP_SEND(DEV DPS, CONSTANT CHAR TO_ADDRESS[], CONSTANT CHAR SUBJECT[], CONSTANT CHAR BODY[], CONSTANT CHAR TEXT_ATTACHMENT[]
 ```
 
@@ -38,7 +38,7 @@ Can be specified as NULL_STR when no attachment is desired.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 MAIL_IDX1 = SMTP_SEND (0:3:0, 'john.doe@acme.com','Mail Subject','This is the mail text','attachment.txt')
 
 MAIL_IDX2 = SMTP_SEND(0:3:0,'jane.doe@acme.com','Mail Alert','This is an email

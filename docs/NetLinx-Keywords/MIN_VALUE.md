@@ -11,13 +11,13 @@ variable.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
  MINVAL MIN_VALUE(Var1,Var2)
 ```
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_VARIABLE
 
 SLONG Var1, Var2, VarMin

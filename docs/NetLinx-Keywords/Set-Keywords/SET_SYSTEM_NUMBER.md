@@ -9,7 +9,7 @@ effect after the system has been rebooted.
 
 Syntax:
 
-```
+```netlinx
 SLONG SET_SYSTEM_NUMBER(INTEGER newSystemNum)
 
 ```
@@ -38,7 +38,7 @@ will no longer communicate with this master.
 
 Example:
 
-```
+```netlinx
 SET_SYSTEM_NUMBER(3) // set new system number
 
 ```

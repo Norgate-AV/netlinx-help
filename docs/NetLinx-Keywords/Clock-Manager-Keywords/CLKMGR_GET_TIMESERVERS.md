@@ -9,7 +9,7 @@ into the specified TIMESERVER array.
 
 Syntax:
 
-```
+```netlinx
 CLKMGR_GET_TIMESERVERS ( CLKMGR_TIMESERVER_STRUCT T[])
 
 ```

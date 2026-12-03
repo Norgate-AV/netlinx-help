@@ -9,7 +9,7 @@ the time of compilation.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 SEND_COMMAND TP, "'!T',1,__TIME__"
 ```
 

@@ -10,7 +10,7 @@ higher.
 Returns the natural logarithm of x.  The natural logarithm is the base-e
 logarithm, the inverse of the natural exponential function (EXP_VALUE) .
 
-```c linenums="1"
+```netlinx linenums="1"
 LOG_VALUE(CONSTANT VARIANT X)
 ```
 

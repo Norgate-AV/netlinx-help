@@ -13,7 +13,7 @@ to specify the local IP port number.  
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG IP_BOUND_CLIENT_OPEN
 
     (INTEGER LocalPort,
@@ -80,7 +80,7 @@ The following errors may be returned:
 
 Example:
 
-```
+```netlinx
 IP_BOUND_CLIENT_OPEN(PORT1, 3000, SvAddr, SvPort, IP_TCP)
 
 ```

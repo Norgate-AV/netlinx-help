@@ -11,7 +11,7 @@ Note: This function provides the same information as
 
 Syntax:
 
-```
+```netlinx
 LONG WC_MAX_LENGTH_STRING (WIDECHAR STRING[ ])
 
 ```
@@ -26,7 +26,7 @@ The result is the dimensioned length of STRING.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 MAXLEN = WC_MAX_LENGTH_STRING(wcSTRING)
 
 

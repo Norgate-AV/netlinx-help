@@ -13,7 +13,7 @@ held by the system timer.
 
 Example:
 
-```
+```netlinx
 SystemTime = GET_TIMER
 
 ```

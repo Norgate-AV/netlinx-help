@@ -11,7 +11,7 @@ change what levels are connected to each other.
 The 6 examples in the program below demonstrate the use of [COMBINE_CHANNELS](../NetLinx-Keywords/COMBINE_CHANNELS.md)
 and [UNCOMBINE_CHANNELS](../NetLinx-Keywords/UNCOMBINE_CHANNELS.md):
 
-```c linenums="1"
+```netlinx linenums="1"
 PROGRAM_NAME='CombineChannelsExample'
 
 DEFINE_DEVICE // common devices for all examples below

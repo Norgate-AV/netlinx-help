@@ -11,7 +11,7 @@ actual date is needed.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 IF (DATE = '12/25/00')
 
 {

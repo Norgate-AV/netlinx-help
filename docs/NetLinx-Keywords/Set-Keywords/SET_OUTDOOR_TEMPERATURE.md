@@ -12,7 +12,7 @@ Establishes the value for the outdoor temperature.
 
 Syntax:
 
-```
+```netlinx
 SET_OUTDOOR_TEMPERATURE(INTEGER Temp)
 
 ```
@@ -26,7 +26,7 @@ Returns:  None
 
 Example:
 
-```
+```netlinx
 SET_OUTDOOR_TEMPERATURE (32) // show 32 degrees
 
 ```

@@ -11,7 +11,7 @@ specified device.
 
 Syntax:
 
-```
+```netlinx
 DELETE_URL_ENTRY (DEV Device, URL_STRUCT Url)
 
 ```

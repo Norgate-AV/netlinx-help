@@ -12,7 +12,7 @@ representing the channel number.
 
 ## Syntax
 
-```c linenums="1"
+```netlinx linenums="1"
 STRUCTURE DEVCHAN
 {
     DEV Device
@@ -34,7 +34,7 @@ of device-channel pairs.
 A [DEVCHAN](../../NetLinx-Keywords/DEVCHAN.md) enclosed within square brackets implies an evaluation, whereas a
 [DEVCHAN](../../NetLinx-Keywords/DEVCHAN.md) enclosed within curly braces does not, as illustrated below:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_VARIABLE
 DEVCHAN dc1 = {128:1:0, 1}
 DEVCHAN dcset[] = { {128:1:0, 1}, {128:1:0, 2}, {128:1:0, 3} }
@@ -55,13 +55,13 @@ ways:
 1.  Declare a [DEVCHAN](../../NetLinx-Keywords/DEVCHAN.md) array whose maximum length is determined by the number of
     elements in the initialization array on the right-hand side, as shown below:
 
-    ```c linenums="1"
+    ```netlinx linenums="1"
     DEVCHAN DCSName[]= {{Dev1,Chan1}, {Dev2,Chan2}, ...}
     ```
 
 2.  Use `MAXLEN` to specify the maximum length of the array, as shown below:
 
-    ```c linenums="1"
+    ```netlinx linenums="1"
     DEVCHAN DCSName[MAXLEN] = {{Dev1,Chan1}, {Dev2,Chan2}, ...}
     ```
 

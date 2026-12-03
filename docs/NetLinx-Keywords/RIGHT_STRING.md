@@ -8,7 +8,7 @@ Returns the specified number of characters from the end of a string.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR[] RIGHT_STRING (CHAR STRING[], LONG Count)
 
 WIDECHAR[] RIGHT_STRING (WIDECHAR STRING[], LONG Count)
@@ -25,7 +25,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRING = 'ABCDEFG'
 
 Substr = RIGHT_STRING(STRING, 3) // Substr = 'EFG'

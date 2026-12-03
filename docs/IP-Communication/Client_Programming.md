@@ -33,7 +33,7 @@ of the local port used for the conversation.
 
 ### Syntax
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_Client_Close(LocalPort)
 ```
 
@@ -46,7 +46,7 @@ To send data to the server, use the [SEND_STRING](../NetLinx-Keywords/Send-Keywo
 
 ### Syntax
 
-```c linenums="1"
+```netlinx linenums="1"
 SEND_STRING 0:LocalPort:0, '<string>'
 ```
 
@@ -64,7 +64,7 @@ handler is used, the data is located in the Text field of the DATA object.
 
 ### Syntax
 
-```c linenums="1"
+```netlinx linenums="1"
 DATA_EVENT[0:LocalPort:0]
 {
     STRING:
@@ -115,7 +115,7 @@ incoming string and the offline event.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DATA_EVENT[dvIP]
 {
     OFFLINE:

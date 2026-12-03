@@ -11,7 +11,7 @@ This structure is used to implement an array DEVLEV[].
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRUCTURE DEVLEV
 
 {

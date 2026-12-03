@@ -8,7 +8,7 @@ Opens a port for IP communication with a server.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG IP_CLIENT_OPEN
 
     (INTEGER LocalPort,
@@ -74,7 +74,7 @@ The following errors may be returned:
 
 Example:
 
-```
+```netlinx
 IP_CLIENT_OPEN(PORT1, SvAddr, SvPort, IP_TCP)
 
 ```

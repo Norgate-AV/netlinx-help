@@ -9,7 +9,7 @@ whether or not they are named.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 PAUSE_ALL_WAIT
 ```
 

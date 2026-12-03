@@ -13,7 +13,7 @@ distribute the information to multiple devices on other masters.
 
 Code Example: Tracking Online/Offline State In a Remote Master
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_DEVICE
 
 SYSTEM4 = 0:1:4

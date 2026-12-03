@@ -15,7 +15,7 @@ GET_BUFFER_CHAR has a two-part operation:
 
 Syntax:
 
-```
+```netlinx
 Result = GET_BUFFER_CHAR (Array)
 
 ```

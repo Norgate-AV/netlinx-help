@@ -9,7 +9,7 @@ number, port, system and channel.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRUCTURE DEVCHAN
 
 {

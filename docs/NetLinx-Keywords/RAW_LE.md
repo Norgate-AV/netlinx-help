@@ -9,7 +9,7 @@ Character Array in Little Endian Format that represents the variable.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR[] RAW_LE(IntrinsicVariable)
 ```
 

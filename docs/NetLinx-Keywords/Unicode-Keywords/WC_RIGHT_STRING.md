@@ -8,7 +8,7 @@ Returns the specified number of characters from the end of a string.
 
 Syntax:
 
-```
+```netlinx
 WIDECHAR[ ] WC_RIGHT_STRING (WIDECHAR STRING[ ], LONG Count)
 
 ```
@@ -26,7 +26,7 @@ STRING.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
  WCSTRING = _WC('ABCDEFG')
 
 

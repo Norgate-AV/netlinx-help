@@ -21,7 +21,7 @@ The following code example illustrates how the LISTVIEW_ON_ROW_SELECT_EVENT
 Custom Event is used to retrieve two data fields ('name' and 'number') when a
 listview item is selected.
 
-```c linenums="1"
+```netlinx linenums="1"
 // The custom event that is raised whenever a listview item is selected on the
 panel
 

@@ -10,7 +10,7 @@ If you have a set of variables that are mutually exclusive and you set one of th
 non-zero value by assignment, e.g. `Var1 = 1` or the Studio Debug window, then the other variables
 in the set stay `on` i.e. non-zero.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_VARIABLE
 
 INTEGER var[4]
@@ -42,7 +42,7 @@ This has always worked this way, even in Axcess.
 
 Use **`ON`** to set variables if they are members of a mutually exclusive set:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_VARIABLE
 
 INTEGER var[4]
@@ -62,7 +62,7 @@ WAIT 20
 This issue does not occur with [DEVCHAN](../../NetLinx-Keywords/DEVCHAN.md)'s. Using `ON` or assigning them a non-zero
 value will work as expected:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_DEVICE
 
 dvRelay = 305:1:0

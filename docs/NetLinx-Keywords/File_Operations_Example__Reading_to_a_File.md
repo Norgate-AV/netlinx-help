@@ -16,7 +16,7 @@ Note: This example assumes that the data in the file is text that is broken up
 in to a number of lines (such as a CSV file).  For files that are not separated
 in to lines, [FILE_READ](File-Operation-Keywords/FILE_READ.md) is a better candidate.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_FUNCTION readStuffFromFile(CHAR cFileName[])
 {
    STACK_VAR SLONG slFileHandle    // stores the tag that represents the file (or and error code)

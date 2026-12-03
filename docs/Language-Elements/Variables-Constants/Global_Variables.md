@@ -7,7 +7,7 @@ title: Global Variables
 Global variables are defined in the [DEFINE_VARIABLE](../../NetLinx-Keywords/Define-Keywords/DEFINE_VARIABLE.md) section of any program
 module. For example,
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_VARIABLE
 
 CONSTANT INTEGER MAXLEN = 64
@@ -22,7 +22,7 @@ and [PERSISTENT](../../NetLinx-Keywords/PERSISTENT.md)).
 
 The general form of a global variable definition is:
 
-```c linenums="1"
+```netlinx linenums="1"
 [NON_VOLATILE | VOLATILE | PERSISTENT] [CONSTANT] [<type>] name [= <value>]
 ```
 

@@ -7,7 +7,7 @@ title: Combining and Uncombining Device/Channel Sets
 Combining [DEVCHAN](../NetLinx-Keywords/DEVCHAN.md) sets is unique to NetLinx. The format for
 [COMBINE_CHANNELS](../NetLinx-Keywords/COMBINE_CHANNELS.md) and [UNCOMBINE_CHANNELS](../NetLinx-Keywords/UNCOMBINE_CHANNELS.md) is:
 
-```c linenums="1"
+```netlinx linenums="1"
 SLONG COMBINE_CHANNELS (<virtual DEVCHAN[]>, <DEVCHAN1[]>, <DEVCHAN2[]>…)
 SLONG UNCOMBINE_CHANNELS (<virtual DEVCHAN[]>)
 ```
@@ -18,7 +18,7 @@ of like functions, such as a set of volume mute buttons across different devices
 [DEVCHAN](../NetLinx-Keywords/DEVCHAN.md) set should be a group of different functions on the same device, such as 5
 lighting presets on an AXU-MSP16. For example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEVCHAN dcMSP1 =
 {{MSP1,PRESET1},{MSP1,PRESET2},{MSP1,PRESET3},{MSP1,PRESET4},{MSP1,PRESET5}}
 
@@ -33,7 +33,7 @@ Similar to [COMBINE_DEVICES](../NetLinx-Keywords/COMBINE_DEVICES.md) and [COMBIN
 [DEVCHAN](../NetLinx-Keywords/DEVCHAN.md) set in a `COMBINE_CHANNEL` function needs to be
 referenced to a Virtual Device, as shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEVCHAN dcVDEV =
 {{VDEV,PRESET1},{VDEV,PRESET2},{VDEV,PRESET3},{VDEV,PRESET4},{VDEV,PRESET5}}
 ```
@@ -42,7 +42,7 @@ All of the [DEVCHAN](../NetLinx-Keywords/DEVCHAN.md) sets in the [COMBINE_CHANNE
 have the same number of array elements. The actual [COMBINE_CHANNELS](../NetLinx-Keywords/COMBINE_CHANNELS.md) statement
 is:
 
-```c linenums="1"
+```netlinx linenums="1"
 COMBINE_CHANNELS (dcVDEV, dcMSP1, dcMSP2, dcMSP3)
 ```
 

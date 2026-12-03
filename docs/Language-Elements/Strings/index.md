@@ -9,7 +9,7 @@ length.
 
 **Example**
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_VARIABLE
 CHAR MyString[32]
 INTEGER StrLen
@@ -32,7 +32,7 @@ string to any arbitrary length between 0 and the dimension of the character arra
 
 **Example**
 
-```c linenums="1"
+```netlinx linenums="1"
 SET_LENGTH_STRING(MyString, 3)
 ```
 
@@ -45,7 +45,7 @@ characters consisting of string literals, variables, arrays, and ASCII values be
 
 **Example**
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR StrExp[6]
 StrExp = "STOP, 25, 'OFF', X"
 ```
@@ -65,13 +65,13 @@ For example,
 
 In Axcess, you could use:
 
-```c linenums="1"
+```netlinx linenums="1"
 ATOI(STRING)
 ```
 
 Where NetLinx requires:
 
-```c linenums="1"
+```netlinx linenums="1"
 ATOI("STRING")
 ```
 

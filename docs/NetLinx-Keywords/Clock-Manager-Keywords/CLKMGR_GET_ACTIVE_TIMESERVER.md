@@ -8,7 +8,7 @@ Populates the TIMESERVER structure with the currently active time server's data.
 
 Syntax:
 
-```
+```netlinx
 CLKMGR_GET_ACTIVE_TIMESERVER ( CLKMGR_TIMESERVER_STRUCT T)
 
 ```

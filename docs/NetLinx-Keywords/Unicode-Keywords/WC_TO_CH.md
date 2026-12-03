@@ -9,7 +9,7 @@ array.
 
 Syntax:
 
-```
+```netlinx
 CHAR[ ] WC_TO_CH (WIDECHAR WCSTRING[ ])
 
 ```
@@ -25,7 +25,7 @@ Result:
 - All characters that require more than 8 bits of storage are converted to the
   ‘?’ character.
 
-```c linenums="1"
+```netlinx linenums="1"
  cData= WC_TO_CH (_WC('Unicode'))
 ```
 

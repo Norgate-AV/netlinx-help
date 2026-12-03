@@ -9,7 +9,7 @@ This [Compiler Directive](index.md) defines a symbol to be used only by
 
 The form of the directive is:
 
-```c linenums="1"
+```netlinx linenums="1"
 #DEFINE <symbol> [<constant expression>]
 ```
 
@@ -19,7 +19,7 @@ The form of the directive is:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 #DEFINE STRING_1 'Hello World'
 #DEFINE STRING_2 "'Hello Letter',65"
 #DEFINE STRING_3 "65,66,67,68,69,70"

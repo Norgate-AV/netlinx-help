@@ -11,7 +11,7 @@ is issued.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 PAUSE_WAIT <'name'>
 ```
 

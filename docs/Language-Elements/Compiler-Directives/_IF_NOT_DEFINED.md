@@ -15,7 +15,7 @@ to [\#IF_DEFINED](_IF_DEFINED.md).
 
 # Syntax
 
-```c linenums="1"
+```netlinx linenums="1"
 #IF_NOT_DEFINED symbol
     // code block
 #ELSE

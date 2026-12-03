@@ -8,7 +8,7 @@ Closes a port opened with [IP_CLIENT_OPEN](IP_CLIENT_OPEN.md).
 
 Syntax:
 
-```
+```netlinx
 IP_CLIENT_CLOSE (INTEGER LocalPort)
 
 ```
@@ -27,7 +27,7 @@ The following error may be returned:
 
 Example:
 
-```
+```netlinx
 IP_CLIENT_CLOSE (PORT1)
 
 ```

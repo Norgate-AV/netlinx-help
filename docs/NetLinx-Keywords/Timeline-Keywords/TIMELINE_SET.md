@@ -10,7 +10,7 @@ timeline is executing or not.
 
 Syntax:
 
-```
+```netlinx
 INTEGER TIMELINE_SET (LONG Id, LONG Timer)
 
 ```
@@ -33,7 +33,7 @@ Returns:
 
 Example:
 
-```
+```netlinx
 TIMELINE_SET (TL1,0) // start it over again
 
 ```

@@ -7,7 +7,7 @@ title: RELEASE
 The RELEASE keyword is used to declare a block of code to be executed when a
 release event is received for the associated device and channel.
 
-```c linenums="1"
+```netlinx linenums="1"
 RELEASE [DEVICE,CHANNEL]
 
 RELEASE [DEVCHAN[]]

@@ -9,7 +9,7 @@ higher.
 
 Returns the square root of x.
 
-```c linenums="1"
+```netlinx linenums="1"
 SQRT_VALUE(CONSTANT VARIANT X)
 ```
 

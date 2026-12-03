@@ -8,7 +8,7 @@ Adds a user-defined time server entry.
 
 Syntax:
 
-```
+```netlinx
 CLKMGR_ADD_USERDEFINED_TIMESERVER (CONSTANT CHAR IP[], CONSTANT CHAR URL[], CONSTANT CHAR LOCATION[])
 
 ```

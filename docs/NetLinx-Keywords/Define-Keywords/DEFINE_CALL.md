@@ -6,7 +6,7 @@ title: DEFINE_CALL
 
 This keyword defines the implementation of a NetLinx subroutine.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_CALL '<name>' [(P1,P2,...)]
 
 {
@@ -27,7 +27,7 @@ a macro to lower a screen, turn on the projector, and set the lights to
 Preset 1. The subroutine executes three commands and no values are returned to
 the program.
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_CALL 'PRESENTATION MACRO'
 
 {
@@ -57,7 +57,7 @@ To specify an array as a function or subroutine parameter, one set of brackets
 for each array dimension must follow the variable name, as shown in the
 following example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_CALL 'READ INPUT' (CHAR BUFFER[][])
 
 {

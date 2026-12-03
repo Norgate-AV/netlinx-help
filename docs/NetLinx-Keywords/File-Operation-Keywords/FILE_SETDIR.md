@@ -8,7 +8,7 @@ Sets the current working directory to the specified path.
 
 Syntax:
 
-```
+```netlinx
 SLONG FILE_SETDIR (CHAR DirPath[ ])
 
 ```
@@ -31,7 +31,7 @@ Result:
 
 Example:
 
-```
+```netlinx
 Result = FILE_SETDIR ('\CDLIST\TEMP\\)
 
 ```

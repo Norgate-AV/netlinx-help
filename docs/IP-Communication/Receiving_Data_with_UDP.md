@@ -26,14 +26,14 @@ It may seem like UDP (2) is not needed; however, it still serves and important p
 wanted to send a UDP message and expect a response. The proper way to open this type of socket,
 assuming you want to send a UDP message to 192.168.0.1 on UDP/IP port 6000, is:
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_CLIENT_OPEN(dvUDPClient,'192.168.0.1',6000, IP_UDP_2WAY)
 ```
 
 Now, if you were also writing the code for 192.168.0.1, you would need to have opened a UDP server
 using the following:
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_SERVER_OPEN(dvUDPServer,6000,IP_UDP)
 ```
 
@@ -44,7 +44,7 @@ socket would be used in this case to send a response to the client. Since we wil
 listen after sending the response, since there would be no response to the response, we would open
 the socket using the following:
 
-```c linenums="1"
+```netlinx linenums="1"
 IP_CLIENT_OPEN(dvUDPClient,DATA.SOURCEIP,DATA.SOURCEPORT,IP_UDP)
 ```
 

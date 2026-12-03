@@ -11,7 +11,7 @@ completed.
 
 Syntax:
 
-```
+```netlinx
 SLONG WC_FILE_CLOSE (LONG HFile)
 
 ```
@@ -35,7 +35,7 @@ If files are not closed, it may not be possible to open a file.
 
 Result:
 
-```c linenums="1"
+```netlinx linenums="1"
 WC_FILE_CLOSE (HFile)
 ```
 

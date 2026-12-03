@@ -8,7 +8,7 @@ A [SYSTEM_CALL](../../NetLinx-Keywords/SYSTEM_CALL.md) is a special type of [sub
 a separate program file called a _LIB_ (library) file with a [PROGRAM_NAME](../../NetLinx-Keywords/PROGRAM_NAME.md) entry
 matching the subroutine name, as shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 PROGRAM_NAME = 'COSX'
 
 DEFINE_CALL 'COSX' (FLOAT X)
@@ -24,7 +24,7 @@ requiring an [INCLUDE](../../NetLinx-Keywords/INCLUDE.md) instruction to include
 To invoke a System Call, use the [SYSTEM_CALL](../../NetLinx-Keywords/SYSTEM_CALL.md) keyword followed by the Program Name
 defined in the LIB file, in single quotes and any calling parameters, as shown below:
 
-```c linenums="1"
+```netlinx linenums="1"
 SYSTEM_CALL 'COSX' (45)
 ```
 

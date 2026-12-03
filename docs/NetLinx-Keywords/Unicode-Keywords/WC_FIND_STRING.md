@@ -8,7 +8,7 @@ This function searches through a string for a specified sequence of characters.
 
 Syntax:
 
-```
+```netlinx
 INTEGER WC_FIND_STRING (WIDECHAR STRING[ ], WIDECHAR Seq[ ], INTEGER Start)
 
 ```
@@ -27,7 +27,7 @@ function returns 1; any error condition returns 0.
 
 Example:
 
-```
+```netlinx
 POS = WC_FIND_STRING(STRING, _WC('ABC'), 1)
 
 ```

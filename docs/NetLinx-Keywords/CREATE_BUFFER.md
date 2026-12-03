@@ -17,7 +17,7 @@ device into the specified buffer (character array).
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 CREATE_BUFFER DEV, Buffer
 ```
 

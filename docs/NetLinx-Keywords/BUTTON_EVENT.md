@@ -13,7 +13,7 @@ This keyword defines a button event handler.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 BUTTON_EVENT[DEVICE,CHANNEL] or
 
 BUTTON_EVENT [DEVCHAN[]]

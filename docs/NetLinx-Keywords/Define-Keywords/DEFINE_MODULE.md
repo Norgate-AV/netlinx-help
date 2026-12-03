@@ -10,7 +10,7 @@ that appears as part of the implementation of the module.
 
 Syntax:
 
-```
+```netlinx
 DEFINE_MODULE '<module name>' InstanceName(<parameter list>)
 
 ```

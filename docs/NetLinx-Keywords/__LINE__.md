@@ -9,7 +9,7 @@ number the keyword is on.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 SEND_STRING 0,"ITOA(__LINE__)"
 ```
 

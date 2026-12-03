@@ -13,7 +13,7 @@ returns a string containing the URL reference to the file.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR[] DATA_PUBLISH_FEED (CHAR FEED[])
 ```
 
@@ -28,7 +28,7 @@ message indicating a publish failure
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_VARIABLE
 
 STACKVAR CHAR publishedURL[DATA_MAX_VALUE_LENGTH]

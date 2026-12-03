@@ -11,7 +11,7 @@ macro.
 
 Example:
 
-```
+```netlinx
 WIDECHAR wcData[] = WC('Unicode String')
 
 ```

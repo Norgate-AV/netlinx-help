@@ -9,7 +9,7 @@ GET_MULTI_BUFFER_STRING to transfer these characters into another array.
 
 Example:
 
-```
+```netlinx
 Device = GET_MULTI_BUFFER_STRING (Buffer, Array)
 
 ```

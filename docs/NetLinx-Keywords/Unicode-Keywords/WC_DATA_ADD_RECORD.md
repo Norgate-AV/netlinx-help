@@ -12,7 +12,7 @@ The WC_DATA_ADD_RECORD function adds a new record to a WIDECHAR data feed.
 
 Syntax:
 
-```
+```netlinx
 SINTEGER _WC_DATA_ADD_RECORD (CHAR FEED[], WIDECHAR [] RECORDSET_ID, WC_DATA_RECORD REC)
 
 ```

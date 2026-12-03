@@ -22,7 +22,7 @@ to \$8FFF
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_DEVICE
 
 

@@ -8,7 +8,7 @@ Reads a line of data from the specified file.
 
 Syntax:
 
-```
+```netlinx
 SLONG FILE_READ_LINE (LONG HFile, CHAR Buffer[ ], LONG BufLen)
 
 ```
@@ -50,7 +50,7 @@ last line was read.
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 CHAR Buffer[80]
 
 

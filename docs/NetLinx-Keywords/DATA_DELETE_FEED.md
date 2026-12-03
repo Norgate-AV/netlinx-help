@@ -13,7 +13,7 @@ name.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 SINTEGER DATA_CREATE_FEED (CHAR FEED[])
 ```
 
@@ -29,7 +29,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 DATA_DELETE_FEED('phonelist')
 ```
 

@@ -8,14 +8,14 @@ Sets the Timezone.
 
 Syntax:
 
-```
+```netlinx
 CLKMGR_SET_TIMEZONE (CONSTANT CHAR TIMEZONE[])
 
 ```
 
 Input string must have the correct format:
 
-```c linenums="1"
+```netlinx linenums="1"
  UTC[+|-]HH:MM
 ```
 

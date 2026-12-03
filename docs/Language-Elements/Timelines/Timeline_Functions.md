@@ -25,7 +25,7 @@ Timelines are represented by the illustration below:
 
 The TIMELINE structure contains the following members:
 
-```c linenums="1"
+```netlinx linenums="1"
 STRUCTURE TIMELINE
 {
     INTEGER       ID             //user supplied ID
@@ -58,7 +58,7 @@ Each TIMELINE data member is defined as follows:
 
 ## Example
 
-```c linenums="1"
+```netlinx linenums="1"
 DEFINE_VARIABLE
 LONG TimeArray[100]
 

@@ -13,7 +13,7 @@ ASCII, and non-printable characters appear as escaped decimal or hex code, &#<de
 
 Example:
 
-```c linenums="1"
+```text linenums="1"
 <data>My Name is Jimmy Buffet&#x0D;</data>
 
 

@@ -11,7 +11,7 @@ in any single program or include file.
 
 Syntax:
 
-```c linenums="1"
+```netlinx linenums="1"
 PROGRAM_NAME = '<program name>'
 ```
 

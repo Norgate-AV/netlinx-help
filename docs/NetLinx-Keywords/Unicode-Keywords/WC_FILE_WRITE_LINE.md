@@ -10,7 +10,7 @@ A \<CR\>\<LF\> character pair is automatically appended to the end of the line.
 
 Syntax:
 
-```
+```netlinx
 SLONG FILE_WRITE_LINE (LONG HFile, WIDECHAR Line[ ], LONG LineLen)
 
 ```
@@ -37,7 +37,7 @@ Result:
 
 Example:
 
-```c linenums="1"
+```netlinx linenums="1"
 WIDECHAR wcLine[80]
 
 
