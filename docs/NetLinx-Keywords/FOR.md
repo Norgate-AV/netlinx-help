@@ -4,7 +4,7 @@ title: FOR
 
 # FOR
 
-This keyword is used to define a [FOR loop](FOR_loops.md).
+This keyword is used to define a [FOR loop](../Language-Elements/Loops/FOR_loops.md).
 
 - The looping structure allows you to define initialization statements,
   statements to execute after each pass through the loop and a condition to test
@@ -19,14 +19,14 @@ FOR (<INITIAL>; <condition>; <after pass>)
 
 {
 
-  (\* for loop statements \*)
+  (* for loop statements *)
 
 }
 ```
 
 See Also
 
-- [Loops](Loops.md)
-- [FOR Loops](FOR_loops.md)
+- [Loops](../Language-Elements/Loops/index.md)
+- [FOR Loops](../Language-Elements/Loops/FOR_loops.md)
 - [BREAK](BREAK.md)
-- [Conditional Keywords](Conditional_Keywords.md)
+- [Conditional Keywords](../Language-Elements/Loops/Conditional_Keywords.md)

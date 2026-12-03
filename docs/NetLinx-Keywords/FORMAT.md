@@ -9,6 +9,7 @@ of numbers.
 
 This function is similar to [ITOA](ITOA.md) but infinitely more powerful.
 
+```c linenums="1"
 CHAR[] FORMAT(CHAR FormatLine[],CHAR Value)
 
 CHAR[] FORMAT(CHAR FormatLine[],WIDECHAR Value)
@@ -24,6 +25,7 @@ CHAR[] FORMAT(CHAR FormatLine[],SLONG Value)
 CHAR[] FORMAT(CHAR FormatLine[],FLOAT Value)
 
 CHAR[] FORMAT(CHAR FormatLine[],DOUBLE Value)
+```
 
 Parameters:
 
@@ -34,7 +36,9 @@ Parameters:
 
 Conversion characters conform to the following format:
 
-%\[flags\]\[width\]\[.prec\]type
+```c linenums="1"
+%[flags][width][.prec]type
+```
 
 Where:
 
@@ -76,21 +80,18 @@ Returns:
 Example:
 
 ```c linenums="1"
-1.  fTemperature = 98.652
+fTemperature = 98.652
+STR = FORMAT('The current temperature is %3.2f',fTemperature)
+// Displays "The current temperature is 98.65"
 ```
 
-    STR = FORMAT('The current temperature is %3.2f',fTemperature)
+The table below shows some examples of the output of FORMAT for several different format lines and values:
 
-    // Displays "The current temperature is 98.65"
-
-    The table below shows some examples of the output of FORMAT for several different format lines and values:
-
-    |                          |                           |
-    |--------------------------|---------------------------|
-    | FORMAT Statement         | Result of FORMAT function |
-    | FORMAT('%-5.2f',123.234) | '123.23'                  |
-    | FORMAT('%5.2f',3.234)    | ' 3.23'                   |
-    | FORMAT('%+4d',6)         | '+6'                      |
+| FORMAT Statement         | Result of FORMAT function |
+|--------------------------|---------------------------|
+| FORMAT('%-5.2f',123.234) | '123.23'                  |
+| FORMAT('%5.2f',3.234)    | ' 3.23'                   |
+| FORMAT('%+4d',6)         | '+6'                      |
 
 See Also
 
@@ -101,8 +102,8 @@ See Also
 - [FTOA](FTOA.md)
 - [ITOHEX](ITOHEX.md)
 - [HEXTOI](HEXTOI.md)
-- [CH_TO_WC](CH_TO_WC.md)
-- [WC_TO_CH](WC_TO_CH.md)
+- [CH_TO_WC](Unicode-Keywords/CH_TO_WC.md)
+- [WC_TO_CH](Unicode-Keywords/WC_TO_CH.md)
 - [RAW_BE](RAW_BE.md)
 - [RAW_LE](RAW_LE.md)
 - [STRING_TO_VARIABLE](STRING_TO_VARIABLE.md)
@@ -111,4 +112,4 @@ See Also
 - [LENGTH_VARIABLE_TO_XML](LENGTH_VARIABLE_TO_XML.md)
 - [XML_TO_VARIABLE](XML_TO_VARIABLE.md)
 - [VARIABLE_TO_XML](VARIABLE_TO_XML.md)
-- [Intrinsic Data Types](Intrinsic_Data_Types.md)
+- [Intrinsic Data Types](../Language-Elements/Data-Types/Intrinsic_Data_Types.md)

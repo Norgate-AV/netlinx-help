@@ -4,7 +4,7 @@ title: SET_PULSE_TIME
 
 # SET_PULSE_TIME
 
-This function sets the [PULSE](PULSE.md) time in .10 second units.
+This function sets the [PULSE](../PULSE.md) time in .10 second units.
 
 Syntax:
 
@@ -19,6 +19,6 @@ See Also
 
 - [SET Keywords](SET_Keywords.md)
 
-- [GET_PULSE_TIME](GET_PULSE_TIME.md)
+- [GET_PULSE_TIME](../Get-Keywords/GET_PULSE_TIME.md)
 
-- [GET Keywords](GET_Keywords.md)
+- [GET Keywords](../Get-Keywords/GET_Keywords.md)

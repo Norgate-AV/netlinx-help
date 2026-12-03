@@ -9,7 +9,7 @@ each pass through the loop and a condition to test after each pass. If the condi
 `true`, another pass is made. Otherwise, the loop is terminated.
 
 `FOR` loops can be used as an alternative to traditional loops. Functionally they do the same thing,
-but `FOR` loops are more readable. `FOR` loops, like [WHILE](WHILE.md) loops, do not process input
+but `FOR` loops are more readable. `FOR` loops, like [WHILE](../../NetLinx-Keywords/WHILE.md) loops, do not process input
 changes from the message buffer.
 
 ## Syntax
@@ -34,7 +34,7 @@ FOR (<INITIAL>; <condition>; <after pass>)
     increments the `FOR`-loop index.
 
 The number of loop executions is usually stated at the beginning of the loop, unlike
-[WHILE](WHILE.md) and [LONG_WHILE](LONG_WHILE.md) loops.
+[WHILE](../../NetLinx-Keywords/WHILE.md) and [LONG_WHILE](../../NetLinx-Keywords/LONG_WHILE.md) loops.
 
 In Axcess, a typical loop may look something like this:
 
@@ -58,10 +58,10 @@ FOR (COUNT=0 ; COUNT<10 ; COUNT++)
 ```
 
 -   By defining the loop like this, you clearly see how it is initialized and incremented.
--   No errors appear if you forget to initialize the [WHILE](WHILE.md) loop or counter.
+-   No errors appear if you forget to initialize the [WHILE](../../NetLinx-Keywords/WHILE.md) loop or counter.
 -   The `FOR` loop helps to insure proper structure.
 
 ## See Also
 
 -   [Conditional Keywords](Conditional_Keywords.md)
--   [FOR](FOR.md)
+-   [FOR](../../NetLinx-Keywords/FOR.md)

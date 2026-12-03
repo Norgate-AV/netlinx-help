@@ -9,7 +9,7 @@ Deletes a specified file.
 Syntax:
 
 ```
-SLONG FILE_DELETE (CHAR FilePath\[ \])
+SLONG FILE_DELETE (CHAR FilePath[ ])
 
 ```
 
@@ -30,15 +30,15 @@ Result:
 
 Example:
 
-```
-// delete 'myFile.txt' in the directory \CDLIST\TEMP\\
+```c linenums="1"
+// delete 'myFile.txt' in the directory \CDLIST\TEMP\
 
-```
 
 Result = FILE_DELETE('\CDLIST\TEMP\myFile.txt')
+```
 
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 See Also

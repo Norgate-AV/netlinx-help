@@ -4,8 +4,8 @@ title: GET_PULSE_TIME
 
 # GET_PULSE_TIME
 
-The function returns the current duration of [PULSE](PULSE.md) and
-[MIN_TO](MIN_TO.md) commands, as set by [SET_PULSE_TIME](SET_PULSE_TIME.md).
+The function returns the current duration of [PULSE](../PULSE.md) and
+[MIN_TO](../MIN_TO.md) commands, as set by [SET_PULSE_TIME](../Set-Keywords/SET_PULSE_TIME.md).
 
 - Time is measured in tenths of a second
 
@@ -22,6 +22,6 @@ See Also
 
 - [GET Keywords](GET_Keywords.md)
 
-- [SET_PULSE_TIME](SET_PULSE_TIME.md)
+- [SET_PULSE_TIME](../Set-Keywords/SET_PULSE_TIME.md)
 
-- [SET Keywords](SET_Keywords.md)
+- [SET Keywords](../Set-Keywords/SET_Keywords.md)

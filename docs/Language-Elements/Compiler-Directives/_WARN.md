@@ -4,7 +4,7 @@ title: "#WARN"
 
 # \#WARN
 
-This [Compiler Directive](Compiler_Directives.md) forces a warning message to be displayed after the
+This [Compiler Directive](index.md) forces a warning message to be displayed after the
 program is compiled.
 
 Its primary purpose is to remind you of certain conditions related to the program.
@@ -24,5 +24,5 @@ See Also
 -   [\#IF_DEFINED](_IF_DEFINED.md)
 -   [\#IF_NOT_DEFINED](_IF_NOT_DEFINED.md)
 -   [\#INCLUDE](_INCLUDE.md)
--   [Compiler Keywords](Compiler_Keywords.md)
--   [Compilation Warnings](Compiler_Warnings.md)
+-   [Compiler Keywords](../../NetLinx-Keywords/Compiler_Keywords.md)
+-   [Compilation Warnings](../../Compiler-Warnings-Errors/Compiler-Warnings/Compiler_Warnings.md)

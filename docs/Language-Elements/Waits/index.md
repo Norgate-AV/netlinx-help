@@ -14,7 +14,7 @@ Types of Wait statements include:
     indicates that amount of time that must elapse before the associated wait instruction(s) are to
     be executed.
 -   [**Conditional Wait**](Conditional_Waits.md): Conditional waits require that a specified
-    condition be met before the instructions are executed. [WAIT_UNTIL](WAIT_UNTIL.md) is a
+    condition be met before the instructions are executed. [WAIT_UNTIL](../../NetLinx-Keywords/WAIT_UNTIL.md) is a
     conditional Wait request.
 -   [**Timed Conditional Wait**](Timed_Conditional_Waits.md): Timed conditional waits are
     conditional waits with a timeout parameter; if the condition is not met before the specified
@@ -64,15 +64,15 @@ WAIT_UNTIL <condition 1> 'FIRST WAIT'
 
 ## Using Waits - Limitations
 
--   References to [STACK_VAR](STACK_VAR.md) variables are not allowed within waits.
-    [STACK_VAR](STACK_VAR.md)s are temporary variables that cease to exist when the block in which
+-   References to [STACK_VAR](../../NetLinx-Keywords/STACK_VAR.md) variables are not allowed within waits.
+    [STACK_VAR](../../NetLinx-Keywords/STACK_VAR.md)s are temporary variables that cease to exist when the block in which
     they are declared is exited.
 -   Variable copies are made of functions and subroutine parameters. This can have speed/execute
     penalties.
--   Within functions and subroutines, a [RETURN](RETURN.md) is not allowed within a [WAIT](WAIT.md).
--   A [BREAK](BREAK.md) or [CONTINUE](CONTINUE.md) cannot appear within a [WAIT](WAIT.md) if it
-    takes execution out of the scope of the [WAIT](WAIT.md).
--   The code within a [WAIT](WAIT.md) cannot reference a function or subroutine array parameter
+-   Within functions and subroutines, a [RETURN](../../NetLinx-Keywords/RETURN.md) is not allowed within a [WAIT](../../NetLinx-Keywords/WAIT.md).
+-   A [BREAK](../../NetLinx-Keywords/BREAK.md) or `CONTINUE` cannot appear within a [WAIT](../../NetLinx-Keywords/WAIT.md) if it
+    takes execution out of the scope of the [WAIT](../../NetLinx-Keywords/WAIT.md).
+-   The code within a [WAIT](../../NetLinx-Keywords/WAIT.md) cannot reference a function or subroutine array parameter
     whose bounds are unspecified.
 
 ## See Also

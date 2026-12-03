@@ -29,5 +29,5 @@ Note:" DUET_MEM_SIZE_SET(int)" should call REBOOT() following a set.
 See Also
 
 - [DUET_MEM_SIZE_GET](DUET_MEM_SIZE_GET.md)
-- [NetLinx Modules](NetLinx_Modules_Advanced_Programmers_.md)
-- [Defining a Module](Defining_a_Module.md)
+- [NetLinx Modules](../NetLinx-Modules/index.md)
+- [Defining a Module](../NetLinx-Modules/Defining_a_Module.md)

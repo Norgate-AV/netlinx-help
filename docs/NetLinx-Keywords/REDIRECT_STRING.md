@@ -24,4 +24,4 @@ Note: Redirections are lost if system power is turned off.
 
 See Also
 
-- [STRING Keywords](STRING_Keywords.md)
+- [STRING Keywords](../Language-Elements/Strings/STRING_Keywords.md)

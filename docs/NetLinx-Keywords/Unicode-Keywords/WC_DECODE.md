@@ -10,7 +10,7 @@ formats.
 Syntax:
 
 ```
-WIDECHAR\[ \] WC_DECODE(CHAR cData\[\], INTEGER Format, LONG Start)
+WIDECHAR[ ] WC_DECODE(CHAR cData[], INTEGER Format, LONG Start)
 
 ```
 

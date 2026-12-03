@@ -42,57 +42,56 @@ Example:
 
 ```c linenums="1"
 DEFINE_TYPE
-```
 
-STRUCTURE _AlbumStruct
+STRUCTURE _AlbumStruct
 
 {
 
-LONG lTitleID
+LONG lTitleID
 
-CHAR sArtist\[100\]
+CHAR sArtist[100]
 
-CHAR sTitle\[100\]
+CHAR sTitle[100]
 
 }
 
 DEFINE_VARIABLE
 
-\_AlbumStruct MyAlbumStruct\[3\]
+_AlbumStruct MyAlbumStruct[3]
 
-LONG  lPos
+LONG  lPos
 
-SLONG  slReturn
+SLONG  slReturn
 
-SLONG  slFile
+SLONG  slFile
 
-CHAR  sBinaryString\[10000\]
+CHAR  sBinaryString[10000]
 
-CHAR  sXMLString\[50000\]
+CHAR  sXMLString[50000]
 
 DEFINE_START
 
-MyAlbumStruct\[1\].lTitleID = 11101000
+MyAlbumStruct[1].lTitleID = 11101000
 
-MyAlbumStruct\[1\].sArtist = 'Buffet, Jimmy'
+MyAlbumStruct[1].sArtist = 'Buffet, Jimmy'
 
-MyAlbumStruct\[1\].sTitle = 'Living & Dying in ¾ Time'
+MyAlbumStruct[1].sTitle = 'Living & Dying in ¾ Time'
 
-MyAlbumStruct\[2\].lTitleID = 11101012
+MyAlbumStruct[2].lTitleID = 11101012
 
-MyAlbumStruct\[2\].sArtist = 'Sinatra, Frank'
+MyAlbumStruct[2].sArtist = 'Sinatra, Frank'
 
-MyAlbumStruct\[2\].sTitle = 'Come Fly With Me'
+MyAlbumStruct[2].sTitle = 'Come Fly With Me'
 
-MyAlbumStruct\[3\].lTitleID = 33101000
+MyAlbumStruct[3].lTitleID = 33101000
 
-MyAlbumStruct\[3\].sArtist = 'Holiday, Billie'
+MyAlbumStruct[3].sArtist = 'Holiday, Billie'
 
-MyAlbumStruct\[3\].sTitle = 'Lady in Satin'
+MyAlbumStruct[3].sTitle = 'Lady in Satin'
 
 DEFINE_EVENT
 
-BUTTON_EVENT\[TP,1\]  / /Convert And Save
+BUTTON_EVENT[TP,1]  / /Convert And Save
 
 {
 
@@ -100,7 +99,7 @@ PUSH:
 
 {
 
- // Convert To Binary
+ // Convert To Binary
 
 lPos = 1
 
@@ -114,7 +113,7 @@ lPos = 1
 
 slReturn = VARIABLE_TO_XML(MyAlbumStruct, sXMLString, lPos, 0)
 
-SEND_STRING 0,"'POSITION=’,ITOA(lPos),' – Result = ',ITOA(slReturn)"
+SEND_STRING 0,"'POSITION=',ITOA(lPos),' – Result = ',ITOA(slReturn)"
 
 // Save Structure to Disk - Binary
 
@@ -142,7 +141,7 @@ RELEASE:
 
 }
 
-  BUTTON_EVENT\[TP,2\]  // Read and Decode
+  BUTTON_EVENT[TP,2]  // Read and Decode
 
 {
 
@@ -187,6 +186,7 @@ RELEASE:
 }
 
 }
+```
 
 See Also
 
@@ -197,8 +197,8 @@ See Also
 - [FTOA](FTOA.md)
 - [ITOHEX](ITOHEX.md)
 - [HEXTOI](HEXTOI.md)
-- [CH_TO_WC](CH_TO_WC.md)
-- [WC_TO_CH](WC_TO_CH.md)
+- [CH_TO_WC](Unicode-Keywords/CH_TO_WC.md)
+- [WC_TO_CH](Unicode-Keywords/WC_TO_CH.md)
 - [RAW_BE](RAW_BE.md)
 - [RAW_LE](RAW_LE.md)
 - [VARIABLE_TO_STRING](VARIABLE_TO_STRING.md)
@@ -207,4 +207,4 @@ See Also
 - [XML_TO_VARIABLE](XML_TO_VARIABLE.md)
 - [VARIABLE_TO_XML](VARIABLE_TO_XML.md)
 - [FORMAT](FORMAT.md)
-- [Intrinsic Data Types](Intrinsic_Data_Types.md)
+- [Intrinsic Data Types](../Language-Elements/Data-Types/Intrinsic_Data_Types.md)

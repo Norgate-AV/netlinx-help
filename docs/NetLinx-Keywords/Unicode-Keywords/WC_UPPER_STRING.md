@@ -10,7 +10,7 @@ case using the case mapping specified by Unicode.org.
 Syntax:
 
 ```
-WIDECHAR\[ \] WC_UPPER_STRING (WIDECHAR wcSTRING\[ \])
+WIDECHAR[ ] WC_UPPER_STRING (WIDECHAR wcSTRING[ ])
 
 ```
 

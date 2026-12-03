@@ -53,65 +53,66 @@ and decoding side.
 
 Below are some examples of how to use these encoding routines:
 
+```c linenums="1"
 PROGRAM_NAME='ConversionExample'
 
-(\*{{PS_SOURCE_INFO(PROGRAM STATS) \*)
+(*{{PS_SOURCE_INFO(PROGRAM STATS) *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\* FILE CREATED ON: 05/22/2001 AT: 11:09:27 \*)
+(* FILE CREATED ON: 05/22/2001 AT: 11:09:27 *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\* FILE_LAST_MODIFIED_ON: 05/22/2001 AT: 11:26:44 \*)
+(* FILE_LAST_MODIFIED_ON: 05/22/2001 AT: 11:26:44 *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\* ORPHAN_FILE_PLATFORM: 1 \*)
+(* ORPHAN_FILE_PLATFORM: 1 *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\*!!FILE REVISION: \*)
+(*!!FILE REVISION: *)
 
-(\* REVISION DATE: 05/22/2001 \*)
+(* REVISION DATE: 05/22/2001 *)
 
-(\* \*)
+(* *)
 
-(\* COMMENTS: \*)
+(* COMMENTS: *)
 
-(\* \*)
+(* *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\* PS_SOURCE_INFO \*)
+(* PS_SOURCE_INFO *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\* System Type : NetLinx \*)
+(* System Type : NetLinx *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\* REV HISTORY: \*)
+(* REV HISTORY: *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\* DEVICE NUMBER DEFINITIONS GO BELOW \*)
+(* DEVICE NUMBER DEFINITIONS GO BELOW *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
 DEFINE_DEVICE
 
 dvTP = 128:1:0
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\* CONSTANT DEFINITIONS GO BELOW \*)
+(* CONSTANT DEFINITIONS GO BELOW *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
 DEFINE_CONSTANT
 
@@ -119,65 +120,65 @@ nFileRead = 1
 
 nFileWrite = 2
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\* DATA TYPE DEFINITIONS GO BELOW \*)
+(* DATA TYPE DEFINITIONS GO BELOW *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
 DEFINE_TYPE
 
-STRUCTURE \_AlbumStruct
+STRUCTURE _AlbumStruct
 
 {
 
 LONG lTitleID
 
-CHAR sArtist\[100\]
+CHAR sArtist[100]
 
-CHAR sTitle\[100\]
+CHAR sTitle[100]
 
-CHAR sCopyright\[100\]
+CHAR sCopyright[100]
 
-CHAR sLabel\[100\]
+CHAR sLabel[100]
 
-CHAR sReleaseDate\[100\]
+CHAR sReleaseDate[100]
 
 INTEGER nNumTracks
 
-CHAR sCode\[100\]
+CHAR sCode[100]
 
 INTEGER nDiscNumber
 
 }
 
-STRUCTURE \_AlbumStruct2
+STRUCTURE _AlbumStruct2
 
 {
 
-CHAR sArtist\[100\]
+CHAR sArtist[100]
 
-CHAR sTitle\[100\]
+CHAR sTitle[100]
 
 INTEGER nNumTracks
 
 }
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\* VARIABLE DEFINITIONS GO BELOW \*)
+(* VARIABLE DEFINITIONS GO BELOW *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
 DEFINE_VARIABLE
 
-VOLATILE \_AlbumStruct AlbumStruct\[3\]
+VOLATILE _AlbumStruct AlbumStruct[3]
 
-VOLATILE \_AlbumStruct2 AlbumStruct2\[3\]
+VOLATILE _AlbumStruct2 AlbumStruct2[3]
 
-VOLATILE CHAR sBinaryString\[10000\]
+VOLATILE CHAR sBinaryString[10000]
 
-VOLATILE CHAR sXMLString\[50000\]
+VOLATILE CHAR sXMLString[50000]
 
 VOLATILE LONG lPos
 
@@ -185,81 +186,81 @@ VOLATILE SLONG slFile
 
 VOLATILE SLONG slReturn
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\* STARTUP CODE GOES BELOW \*)
+(* STARTUP CODE GOES BELOW *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
 DEFINE_START
 
-(\* assign some values \*)
+(* assign some values *)
 
-AlbumStruct\[1\].lTitleID = 11101000
+AlbumStruct[1].lTitleID = 11101000
 
-AlbumStruct\[1\].sArtist = 'Buffet, Jimmy'
+AlbumStruct[1].sArtist = 'Buffet, Jimmy'
 
-AlbumStruct\[1\].sTitle = 'Living & Dying in 3/4 Time'
+AlbumStruct[1].sTitle = 'Living & Dying in 3/4 Time'
 
-AlbumStruct\[1\].sCopyright = 'MCA'
+AlbumStruct[1].sCopyright = 'MCA'
 
-AlbumStruct\[1\].sLabel = 'MCA'
+AlbumStruct[1].sLabel = 'MCA'
 
-AlbumStruct\[1\].sReleaseDate = '1974'
+AlbumStruct[1].sReleaseDate = '1974'
 
-AlbumStruct\[1\].nNumTracks = 11
+AlbumStruct[1].nNumTracks = 11
 
-AlbumStruct\[1\].sCode = '3132333435'
+AlbumStruct[1].sCode = '3132333435'
 
-AlbumStruct\[1\].nDiscNumber = 91
+AlbumStruct[1].nDiscNumber = 91
 
-AlbumStruct\[2\].lTitleID = 17248229
+AlbumStruct[2].lTitleID = 17248229
 
-AlbumStruct\[2\].sArtist = 'Buffet, Jimmy'
+AlbumStruct[2].sArtist = 'Buffet, Jimmy'
 
-AlbumStruct\[2\].sTitle = 'Off to See the Lizard'
+AlbumStruct[2].sTitle = 'Off to See the Lizard'
 
-AlbumStruct\[2\].sCopyright = 'MCA'
+AlbumStruct[2].sCopyright = 'MCA'
 
-AlbumStruct\[2\].sLabel = 'MCA'
+AlbumStruct[2].sLabel = 'MCA'
 
-AlbumStruct\[2\].sReleaseDate = '1989'
+AlbumStruct[2].sReleaseDate = '1989'
 
-AlbumStruct\[2\].nNumTracks = 11
+AlbumStruct[2].nNumTracks = 11
 
-AlbumStruct\[2\].sCode = '3132333436'
+AlbumStruct[2].sCode = '3132333436'
 
-AlbumStruct\[2\].nDiscNumber = 105
+AlbumStruct[2].nDiscNumber = 105
 
-AlbumStruct\[3\].lTitleID = 12328612
+AlbumStruct[3].lTitleID = 12328612
 
-AlbumStruct\[3\].sArtist = 'Buffet, Jimmy'
+AlbumStruct[3].sArtist = 'Buffet, Jimmy'
 
-AlbumStruct\[3\].sTitle = 'A-1-A'
+AlbumStruct[3].sTitle = 'A-1-A'
 
-AlbumStruct\[3\].sCopyright = 'MCA'
+AlbumStruct[3].sCopyright = 'MCA'
 
-AlbumStruct\[3\].sLabel = 'MCA'
+AlbumStruct[3].sLabel = 'MCA'
 
-AlbumStruct\[3\].sReleaseDate = '1974'
+AlbumStruct[3].sReleaseDate = '1974'
 
-AlbumStruct\[3\].nNumTracks = 11
+AlbumStruct[3].nNumTracks = 11
 
-AlbumStruct\[3\].sCode = '3132333437'
+AlbumStruct[3].sCode = '3132333437'
 
-AlbumStruct\[3\].nDiscNumber = 189
+AlbumStruct[3].nDiscNumber = 189
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\* THE EVENTS GOES BELOW \*)
+(* THE EVENTS GOES BELOW *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
 DEFINE_EVENT
 
-(\* CONVERT AND SAVE \*)
+(* CONVERT AND SAVE *)
 
-BUTTON_EVENT\[dvTP,1\]
+BUTTON_EVENT[dvTP,1]
 
 {
 
@@ -267,7 +268,7 @@ PUSH:
 
 {
 
-(\* CONVERT TO BINARY \*)
+(* CONVERT TO BINARY *)
 
 lPos = 1
 
@@ -275,7 +276,7 @@ slReturn = VARIABLE_TO_STRING (AlbumStruct,sBinaryString,lPos)
 
 SEND_STRING 0,"'POSITION=',ITOA(lPos),'; RETURN=',ITOA(slReturn)"
 
-(\* CONVERT TO XML \*)
+(* CONVERT TO XML *)
 
 lPos = 1
 
@@ -283,41 +284,41 @@ slReturn = VARIABLE_TO_XML (AlbumStruct,sXMLString,lPos,0)
 
 SEND_STRING 0,"'POSITION=',ITOA(lPos),'; RETURN=',ITOA(slReturn)"
 
-(\* NOW WE CAN SAVE THESE BOTH TO DICS \*)
+(* NOW WE CAN SAVE THESE BOTH TO DICS *)
 
 slFile = FILE_OPEN('BinaryEncode.xml',nFileWrite)
 
-IF (slFile \> 0)
+IF (slFile > 0)
 
 {
 
 slReturn = FILE_WRITE(slFile,sBinaryString,LENGTH_STRING(sBinaryString))
 
-IF (slReturn \< 0) SEND_STRING 0,"'FILE WRITE FAIL RETURN=',ITOA(slReturn)"
+IF (slReturn < 0) SEND_STRING 0,"'FILE WRITE FAIL RETURN=',ITOA(slReturn)"
 
 slReturn = FILE_CLOSE(slFile)
 
-IF (slReturn \< 0) SEND_STRING 0,"'FILE CLOSE FAIL RETURN=',ITOA(slReturn)"
+IF (slReturn < 0) SEND_STRING 0,"'FILE CLOSE FAIL RETURN=',ITOA(slReturn)"
 
 }
 
 slFile = FILE_OPEN('XMLEncode.xml',nFileWrite)
 
-IF (slFile \> 0)
+IF (slFile > 0)
 
 {
 
 slReturn = FILE_WRITE(slFile,sXMLString,LENGTH_STRING(sXMLString))
 
-IF (slReturn \< 0) SEND_STRING 0,"'FILE WRITE FAIL RETURN=',ITOA(slReturn)"
+IF (slReturn < 0) SEND_STRING 0,"'FILE WRITE FAIL RETURN=',ITOA(slReturn)"
 
 slReturn = FILE_CLOSE(slFile)
 
-IF (slReturn \< 0) SEND_STRING 0,"'FILE CLOSE FAIL RETURN=',ITOA(slReturn)"
+IF (slReturn < 0) SEND_STRING 0,"'FILE CLOSE FAIL RETURN=',ITOA(slReturn)"
 
 }
 
-(\* Clear string \*)
+(* Clear string *)
 
 sBinaryString = ""
 
@@ -327,9 +328,9 @@ sXMLString = ""
 
 }
 
-(\* READ AND DECODE \*)
+(* READ AND DECODE *)
 
-BUTTON_EVENT\[dvTP,2\]
+BUTTON_EVENT[dvTP,2]
 
 {
 
@@ -337,41 +338,41 @@ PUSH:
 
 {
 
-(\* NOW WE CAN SAVE THESE BOTH TO DICS \*)
+(* NOW WE CAN SAVE THESE BOTH TO DICS *)
 
 slFile = FILE_OPEN('BinaryEncode.xml',nFileRead)
 
-IF (slFile \> 0)
+IF (slFile > 0)
 
 {
 
 slReturn = FILE_READ(slFile,sBinaryString,MAX_LENGTH_STRING(sBinaryString))
 
-IF (slReturn \< 0) SEND_STRING 0,"'FILE WRITE FAIL RETURN=',ITOA(slReturn)"
+IF (slReturn < 0) SEND_STRING 0,"'FILE WRITE FAIL RETURN=',ITOA(slReturn)"
 
 slReturn = FILE_CLOSE(slFile)
 
-IF (slReturn \< 0) SEND_STRING 0,"'FILE CLOSE FAIL RETURN=',ITOA(slReturn)"
+IF (slReturn < 0) SEND_STRING 0,"'FILE CLOSE FAIL RETURN=',ITOA(slReturn)"
 
 }
 
 slFile = FILE_OPEN('XMLEncode.xml',nFileRead)
 
-IF (slFile \> 0)
+IF (slFile > 0)
 
 {
 
 slReturn = FILE_READ(slFile,sXMLString,MAX_LENGTH_STRING(sXMLString))
 
-IF (slReturn \< 0) SEND_STRING 0,"'FILE WRITE FAIL RETURN=',ITOA(slReturn)"
+IF (slReturn < 0) SEND_STRING 0,"'FILE WRITE FAIL RETURN=',ITOA(slReturn)"
 
 slReturn = FILE_CLOSE(slFile)
 
-IF (slReturn \< 0) SEND_STRING 0,"'FILE CLOSE FAIL RETURN=',ITOA(slReturn)"
+IF (slReturn < 0) SEND_STRING 0,"'FILE CLOSE FAIL RETURN=',ITOA(slReturn)"
 
 }
 
-(\* CONVERT TO BINARY \*)
+(* CONVERT TO BINARY *)
 
 lPos = 1
 
@@ -379,7 +380,7 @@ slReturn = STRING_TO_VARIABLE (AlbumStruct,sBinaryString,lPos)
 
 SEND_STRING 0,"'POSITION=',ITOA(lPos),'; RETURN=',ITOA(slReturn)"
 
-(\* CONVERT TO XML \*)
+(* CONVERT TO XML *)
 
 lPos = 1
 
@@ -391,15 +392,15 @@ SEND_STRING 0,"'POSITION=',ITOA(lPos),'; RETURN=',ITOA(slReturn)"
 
 }
 
-(\* READ AND DECODE \*)
+(* READ AND DECODE *)
 
-(\* THE BINARY WILL FAIL SINCE THE DECODE TYPE DOES NOT MATCH THE ENCODE TYPE
-\*)
+(* THE BINARY WILL FAIL SINCE THE DECODE TYPE DOES NOT MATCH THE ENCODE TYPE
+*)
 
-(\* THE XML WILL NOT FAIL SINCE IT DOES NOT REQUIRE DATA TO BE THE SEQUENTIAL
-\*)
+(* THE XML WILL NOT FAIL SINCE IT DOES NOT REQUIRE DATA TO BE THE SEQUENTIAL
+*)
 
-BUTTON_EVENT\[dvTP,3\]
+BUTTON_EVENT[dvTP,3]
 
 {
 
@@ -407,41 +408,41 @@ PUSH:
 
 {
 
-(\* NOW WE CAN SAVE THESE BOTH TO DISC \*)
+(* NOW WE CAN SAVE THESE BOTH TO DISC *)
 
 slFile = FILE_OPEN('BinaryEncode.xml',nFileRead)
 
-IF (slFile \> 0)
+IF (slFile > 0)
 
 {
 
 slReturn = FILE_READ(slFile,sBinaryString,MAX_LENGTH_STRING(sBinaryString))
 
-IF (slReturn \< 0) SEND_STRING 0,"'FILE WRITE FAIL RETURN=', ITOA(slReturn)"
+IF (slReturn < 0) SEND_STRING 0,"'FILE WRITE FAIL RETURN=', ITOA(slReturn)"
 
 slReturn = FILE_CLOSE(slFile)
 
-IF (slReturn \< 0) SEND_STRING 0,"'FILE CLOSE FAIL RETURN=', ITOA(slReturn)"
+IF (slReturn < 0) SEND_STRING 0,"'FILE CLOSE FAIL RETURN=', ITOA(slReturn)"
 
 }
 
 slFile = FILE_OPEN('XMLEncode.xml',nFileRead)
 
-IF (slFile \> 0)
+IF (slFile > 0)
 
 {
 
 slReturn = FILE_READ(slFile,sXMLString,MAX_LENGTH_STRING(sXMLString))
 
-IF (slReturn \< 0) SEND_STRING 0,"'FILE WRITE FAIL RETURN=',ITOA(slReturn)"
+IF (slReturn < 0) SEND_STRING 0,"'FILE WRITE FAIL RETURN=',ITOA(slReturn)"
 
 slReturn = FILE_CLOSE(slFile)
 
-IF (slReturn \< 0) SEND_STRING 0,"'FILE CLOSE FAIL RETURN=',ITOA(slReturn)"
+IF (slReturn < 0) SEND_STRING 0,"'FILE CLOSE FAIL RETURN=',ITOA(slReturn)"
 
 }
 
-(\* CONVERT TO BINARY \*)
+(* CONVERT TO BINARY *)
 
 lPos = 1
 
@@ -449,7 +450,7 @@ slReturn = STRING_TO_VARIABLE (AlbumStruct2,sBinaryString,lPos)
 
 SEND_STRING 0,"'POSITION=',ITOA(lPos),'; RETURN=',ITOA(slReturn)"
 
-(\* CONVERT TO XML \*)
+(* CONVERT TO XML *)
 
 lPos = 1
 
@@ -461,21 +462,22 @@ SEND_STRING 0,"'POSITION=',ITOA(lPos),'; RETURN=',ITOA(slReturn)"
 
 }
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\* THE ACTUAL PROGRAM GOES BELOW \*)
+(* THE ACTUAL PROGRAM GOES BELOW *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
 DEFINE_PROGRAM
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
 
-(\* END OF PROGRAM \*)
+(* END OF PROGRAM *)
 
-(\* DO NOT PUT ANY CODE BELOW THIS COMMENT \*)
+(* DO NOT PUT ANY CODE BELOW THIS COMMENT *)
 
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
+```
 
 See Also
 

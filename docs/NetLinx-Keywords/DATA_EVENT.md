@@ -8,7 +8,7 @@ This keyword defines a data event handler.
 
 - This type of handler processes [COMMAND](COMMAND.md), [STRING](STRING.md),
   [ONLINE](ONLINE.md), [OFFLINE](OFFLINE.md) and [ONERROR](ONERROR.md) events.
--  It can only be used in the [DEFINE_EVENT](DEFINE_EVENT.md) section of the
+-  It can only be used in the [DEFINE_EVENT](Define-Keywords/DEFINE_EVENT.md) section of the
   program.
 
 Example:
@@ -84,6 +84,6 @@ DEVICE refers to:
 
 See Also
 
-- [Event Handlers](Event_Handlers.md)
-- [Event Parameters](Event_Parameters.md)
-- [Data Events](Data_Events.md)
+- [Event Handlers](../Language-Elements/Event-Handlers/index.md)
+- [Event Parameters](../Language-Elements/Event-Handlers/Event_Parameters.md)
+- [Data Events](../Language-Elements/Event-Handlers/Data_Events.md)

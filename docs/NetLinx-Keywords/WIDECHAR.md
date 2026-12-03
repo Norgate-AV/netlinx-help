@@ -5,7 +5,7 @@ title: WIDECHAR
 # WIDECHAR
 
 `WIDECHAR` is an intrinsic data type representing a 16-bit unsigned integer.
-This data type is intended for use with [Unicode](Working_With_UniCode.md) fonts
+This data type is intended for use with [Unicode](../Unicode/Working_With_UniCode.md) fonts
 that use 16-bit character codes (and most Far-eastern fonts).
 
 - Data Type: Integer
@@ -17,7 +17,7 @@ that use 16-bit character codes (and most Far-eastern fonts).
 Converting between `WIDECHAR` and [CHAR](CHAR.md)
 
 On occasion, you may need to convert a `WIDECHAR` array to a [CHAR](CHAR.md)
-array.  The [WC_TO_CH](WC_TO_CH.md) function can be used to accomplish this
+array.  The [WC_TO_CH](Unicode-Keywords/WC_TO_CH.md) function can be used to accomplish this
 conversion.
 
 Example:

@@ -13,13 +13,13 @@ Example:
 STRUCTURE DEVCHAN
 
 {
-```
 
- DEV  Device
+ DEV  Device
 
- INTEGER Channel
+ INTEGER Channel
 
 }
+```
 
 See Also:
 

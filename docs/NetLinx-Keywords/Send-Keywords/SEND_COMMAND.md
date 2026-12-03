@@ -9,16 +9,18 @@ This command sends device-specific commands to a NetLinx device.
 Syntax:
 
 ```
-SEND_COMMAND DEV, '\<command string\>'
+SEND_COMMAND DEV, '<command string>'
 
 ```
 
 or
 
-SEND_COMMAND DEV\[ \], '\<command string\>'
+```c linenums="1"
+SEND_COMMAND DEV[ ], '<command string>'
+```
 
 See Also
 
-- [DEVICE Keywords](DEVICE_Keywords.md)
+- [DEVICE Keywords](../DEVICE_Keywords.md)
 
 - [Send Keywords](Send_Keywords.md)

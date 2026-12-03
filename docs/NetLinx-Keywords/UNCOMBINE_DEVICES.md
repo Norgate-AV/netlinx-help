@@ -30,9 +30,9 @@ Result = COMBINE_DEVICES (VDC, DCSet)
 .
 
 .
-```
 
 Result = UNCOMBINE_DEVICES (VDC)
+```
 
 Note: When using COMBINE_XXXX and UNCOMBINE_XXXX functions dynamically based
 upon a button event, the combining and combining must be done on the release of
@@ -43,4 +43,4 @@ See Also
 
 - [Combine & Uncombine Keywords](COMBINE_&_UNCOMBINE_Keywords.md)
 - [COMBINE_DEVICES](COMBINE_DEVICES.md)
-- [Combining and Uncombining Devices](Combining_and_Uncombining_Devices.md)
+- [Combining and Uncombining Devices](../Combining-Devices-Levels-Channels/Combining_and_Uncombining_Devices.md)

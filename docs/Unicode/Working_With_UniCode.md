@@ -19,7 +19,7 @@ To enable UTF-8, in NetLinx Studio:
 1.  Choose Settings \> Preferences from the menu bar.
 2.  Select the Editor tab of the Preferences dialog.
 3.  Under Display, check the [Enable UTF-8 format checkbox](<javascript:TextPopup(this)>).
-    ![](Preferences%20dialog%20-%20UTF-8%20option.jpg)
+    ![](../assets/img/Preferences%20dialog%20-%20UTF-8%20option.jpg)
 
 4.  Close the Preferences dialog.
 
@@ -28,7 +28,7 @@ To enable UTF-8, in NetLinx Studio:
 1.  Choose Settings \> Preferences from the menu bar
 2.  Select the NetLinx Compiler tab.
 3.  Under Options, check the [Enable \_WC Preprocessor checkbox](<javascript:TextPopup(this)>).
-    ![](Preferences%20dialog%20-%20Enable%20_WC%20Preprocessor%20option.jpg)
+    ![](../assets/img/Preferences%20dialog%20-%20Enable%20_WC%20Preprocessor%20option.jpg)
 4.  Close the Preferences dialog.
 
 ## Including the Unicode Library
@@ -44,9 +44,9 @@ in the include statement.
 To include the Unicode Library to your program add these lines to your program:
 
 ```c linenums="1"
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
-(\*                   INCLUDE FILES GO BELOW                \*)
-(\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*)
+(***********************************************************)
+(*                   INCLUDE FILES GO BELOW                *)
+(***********************************************************)
 
 #INCLUDE 'UnicodeLib.axi'
 ```

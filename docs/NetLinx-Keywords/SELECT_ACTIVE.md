@@ -17,35 +17,35 @@ Example:
 SELECT
 
 {
-```
 
- ACTIVE (<condition 1>) :
+ ACTIVE (<condition 1>) :
 
- {
+ {
 
-  (\* statements for condition 1\*)
+  (* statements for condition 1*)
 
- }
+ }
 
- ACTIVE (<condition 2>) :
+ ACTIVE (<condition 2>) :
 
- {
+ {
 
-  (\* statements for condition 2\*)
+  (* statements for condition 2*)
 
- }
+ }
 
- ACTIVE (<condition n>) :
+ ACTIVE (<condition n>) :
 
- {
+ {
 
- ACTIVE (1)
+ ACTIVE (1)
 
-  (\* statements for condition n\*)
+  (* statements for condition n*)
 
- }
+ }
 
 }
+```
 
 Regarding SELECT...ACTIVE statements:
 
@@ -57,4 +57,4 @@ Regarding SELECT...ACTIVE statements:
 
 See Also
 
-- [Conditional Keywords](Conditional_Keywords.md)
+- [Conditional Keywords](../Language-Elements/Loops/Conditional_Keywords.md)

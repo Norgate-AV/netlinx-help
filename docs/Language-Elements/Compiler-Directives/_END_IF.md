@@ -4,7 +4,7 @@ title: "#END_IF"
 
 # \#END_IF
 
-This [Compiler Directive](Compiler_Directives.md) marks the end of a [\#IF_DEFINED](_IF_DEFINED.md)
+This [Compiler Directive](index.md) marks the end of a [\#IF_DEFINED](_IF_DEFINED.md)
 or [\#IF_NOT_DEFINED](_IF_NOT_DEFINED.md) directive.
 
 ## See Also
@@ -16,5 +16,5 @@ or [\#IF_NOT_DEFINED](_IF_NOT_DEFINED.md) directive.
 -   [\#IF_NOT_DEFINED](_IF_NOT_DEFINED.md)
 -   [\#INCLUDE](_INCLUDE.md)
 -   [\#WARN](_WARN.md)
--   [Compiler Keywords](Compiler_Keywords.md)
--   [Compilation Warnings](Compiler_Warnings.md)
+-   [Compiler Keywords](../../NetLinx-Keywords/Compiler_Keywords.md)
+-   [Compilation Warnings](../../Compiler-Warnings-Errors/Compiler-Warnings/Compiler_Warnings.md)

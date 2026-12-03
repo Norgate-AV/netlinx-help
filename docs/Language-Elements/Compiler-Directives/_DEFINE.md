@@ -4,7 +4,7 @@ title: "#DEFINE"
 
 # \#DEFINE
 
-This [Compiler Directive](Compiler_Directives.md) defines a symbol to be used only by
+This [Compiler Directive](index.md) defines a symbol to be used only by
 [\#IF_DEFINED](_IF_DEFINED.md) and [\#IF_NOT_DEFINED](_IF_NOT_DEFINED.md) directives.
 
 The form of the directive is:
@@ -43,5 +43,5 @@ PUSH[TP,1]
 -   [\#IF_NOT_DEFINED](_IF_NOT_DEFINED.md)
 -   [\#INCLUDE](_INCLUDE.md)
 -   [\#WARN](_WARN.md)
--   [Compiler Keywords](Compiler_Keywords.md)
--   [Compilation Warnings](Compiler_Warnings.md)
+-   [Compiler Keywords](../../NetLinx-Keywords/Compiler_Keywords.md)
+-   [Compilation Warnings](../../Compiler-Warnings-Errors/Compiler-Warnings/Compiler_Warnings.md)

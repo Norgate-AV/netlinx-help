@@ -23,9 +23,9 @@ that identifies the source or destination for data exchanged during the conversa
 are specific to either the client or the server; they need not match across applications.
 
 The purpose behind having the application assign the number for the local port as opposed to letting
-the system assign it (for instance, as the return value for [IP_CLIENT_OPEN](IP_CLIENT_OPEN.md) or
-[IP_SERVER_OPEN](IP_SERVER_OPEN.md)), is to satisfy the static nature of
-[DEFINE_EVENT](DEFINE_EVENT.md) handlers. All event handlers must specify a device, port and system
+the system assign it (for instance, as the return value for [IP_CLIENT_OPEN](../NetLinx-Keywords/IP-Keywords/IP_CLIENT_OPEN.md) or
+[IP_SERVER_OPEN](../NetLinx-Keywords/IP-Keywords/IP_SERVER_OPEN.md)), is to satisfy the static nature of
+[DEFINE_EVENT](../NetLinx-Keywords/Define-Keywords/DEFINE_EVENT.md) handlers. All event handlers must specify a device, port and system
 that identifies the source of events for which that handler was created. This device information
 must be constant; that is, it cannot change at run-time. Using a local port number, a _constant_ IP
 device specification can be defined. For example:

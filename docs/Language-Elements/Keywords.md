@@ -4,7 +4,7 @@ title: Keywords
 
 # Keywords
 
-A keyword defines the operation to perform in a NetLinx command, such as the word [CALL](CALL.md) in
+A keyword defines the operation to perform in a NetLinx command, such as the word [CALL](../NetLinx-Keywords/CALL.md) in
 the statement:
 
 ```c linenums="1"
@@ -12,8 +12,8 @@ CALL 'Read Data' (Buffer)
 ```
 
 -   Keywords are case _insensitive_.
--   For example, the command [PUSH](PUSH.md) is the same as [push](PUSH.md) and the data type
-    [INTEGER](INTEGER.md) is the same as [integer](INTEGER.md).
+-   For example, the command [PUSH](../NetLinx-Keywords/PUSH.md) is the same as [push](../NetLinx-Keywords/PUSH.md) and the data type
+    [INTEGER](../NetLinx-Keywords/INTEGER.md) is the same as [integer](../NetLinx-Keywords/INTEGER.md).
 -   Keywords are reserved, meaning that identifiers (device names, constants or variables) may not
     be defined with the same name.
 -   Each keyword reserved by the NetLinx compiler is listed below along with an explanation
@@ -38,16 +38,16 @@ GET_SYSTEM_NUMBER()
 -   [Devices](Devices.md)
 -   [Virtual Devices](Virtual_Devices.md)
 -   [Comments](Comments.md)
--   [Identifiers](Identifiers.md)
--   [Variables & Constants](Variables_&_Constants.md)
--   [Subroutines](Subroutines.md)
--   [Compiler Directives](Compiler_Directives.md)
--   [Arrays](Arrays.md)
--   [Assignments](Assignments.md)
--   [Intrinsic Data Types](Intrinsic_Data_Types.md)
--   [Event Handlers](Event_Handlers.md)
--   [Loops](Loops.md)
--   [Strings](Strings.md)
--   [Structures](Structures.md)
--   [Timeline Functions](Timeline_Functions.md)
--   [Waits](Waits.md)
+-   [Identifiers](Identifiers/index.md)
+-   [Variables & Constants](Variables-Constants/index.md)
+-   [Subroutines](Subroutines-Functions/index.md)
+-   [Compiler Directives](Compiler-Directives/index.md)
+-   [Arrays](Arrays/index.md)
+-   [Assignments](Assignments/index.md)
+-   [Intrinsic Data Types](Data-Types/Intrinsic_Data_Types.md)
+-   [Event Handlers](Event-Handlers/index.md)
+-   [Loops](Loops/index.md)
+-   [Strings](Strings/index.md)
+-   [Structures](Structures/index.md)
+-   [Timeline Functions](Timelines/Timeline_Functions.md)
+-   [Waits](Waits/index.md)

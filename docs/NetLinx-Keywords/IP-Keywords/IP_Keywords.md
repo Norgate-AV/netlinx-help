@@ -18,7 +18,7 @@ The NetLinx language supports the following IP keywords:
 
 - [IP_SERVER_CLOSE](IP_SERVER_CLOSE.md)
 
-- [IP_SET_OPTION](IP_SET_OPTION.md)
+- [IP_SET_OPTION](../IP_SET_OPTION.md)
 
 - [SSH_CLIENT_OPEN](SSH_CLIENT_OPEN.md)
 
@@ -30,4 +30,4 @@ The NetLinx language supports the following IP keywords:
 
 See Also
 
-- [IP Communication](Internet_Protocol_IP_Communication_Advanced_Programmers_.md)
+- [IP Communication](../../IP-Communication/index.md)

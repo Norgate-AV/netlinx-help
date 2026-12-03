@@ -12,7 +12,7 @@ Arrays, Level Arrays and Device-Level Arrays.
 
 Each type of identifier is described in the following help topics:
 
-- [Devices](Devices.md)
+- [Devices](../Devices.md)
 
 - [Device Arrays](Device_Arrays.md)
 
@@ -24,4 +24,4 @@ See Also
 
 - [Data Sets](Data_Set_Structures.md)
 
-- [Virtual Devices](Virtual_Devices.md)
+- [Virtual Devices](../Virtual_Devices.md)

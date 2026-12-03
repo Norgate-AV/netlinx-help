@@ -22,7 +22,7 @@ TO is valid:
 
 3.  Under a [BUTTON_EVENT](BUTTON_EVENT.md)/HOLD handler
 
-4.  In a [DEFINE_FUNCTION](DEFINE_FUNCTION.md) or [DEFINE_CALL](DEFINE_CALL.md)
+4.  In a [DEFINE_FUNCTION](Define-Keywords/DEFINE_FUNCTION.md) or [DEFINE_CALL](Define-Keywords/DEFINE_CALL.md)
     that gets invoked in one of the areas above. In this case,  the function or
     call could be potentially be invoked anywhere in the program. It is an
     intractable problem to check for misplacement of
@@ -35,11 +35,11 @@ Syntax:
 
 ```c linenums="1"
 TO [DEVICE,CHANNEL]
+
+TO [DEVCHAN[]]
+
+TO [Variable]
 ```
-
-TO \[DEVCHAN[]\]
-
-TO \[Variable\]
 
 Parameters
 
@@ -55,14 +55,14 @@ CHANNEL refers to:
 - Channel – a single channel number.
 - CHAN[] – a channel array.
 - The channel or variable will act under the rules set by
-  [DEFINE_LATCHING](DEFINE_LATCHING.md),
+  [DEFINE_LATCHING](Define-Keywords/DEFINE_LATCHING.md),
   [DEFINE_MUTUALLY_EXCLUSIVE](DEFINE_MUTUALLY_EXCLUSIVE.md) and
-  [DEFINE_TOGGLING](DEFINE_TOGGLING.md).
+  [DEFINE_TOGGLING](Define-Keywords/DEFINE_TOGGLING.md).
 
 DEVCHAN[] refers to a device-channel array.
 
 - Variable refers to a variable defined under the
-  [DEFINE_VARIABLE](DEFINE_VARIABLE.md) section.
+  [DEFINE_VARIABLE](Define-Keywords/DEFINE_VARIABLE.md) section.
 
 See Also
 

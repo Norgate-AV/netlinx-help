@@ -14,8 +14,8 @@ WIDECHAR WChar[40]
 
 The statement above declares a wide character string containing 40 elements, for a total of 80
 bytes. A wide character string can be used in the same manner as other character strings. It
-maintains a length field that can be set using [SET_LENGTH_STRING](SET_LENGTH_STRING.md) and
-retrieved using [LENGTH_STRING](LENGTH_STRING.md).
+maintains a length field that can be set using [SET_LENGTH_STRING](../../NetLinx-Keywords/Set-Keywords/SET_LENGTH_STRING.md) and
+retrieved using [LENGTH_STRING](../../NetLinx-Keywords/LENGTH_STRING.md).
 
 Example:
 
@@ -32,27 +32,25 @@ expression will evaluate to `"2, 500, 79, 70, 70, 1000"` and `StrLen` is `6`. Ea
 now assume a value of up to 65,535 rather than the 255 limit imposed by the standard character
 string.
 
-A [CHAR](CHAR.md) string may be assigned or compared to a wide character string.
+A [CHAR](../../NetLinx-Keywords/CHAR.md) string may be assigned or compared to a wide character string.
 
 Example:
 
 ```c linenums="1"
 WChar = 'FFWD'
-```
 
 or
 
-```c linenums="1"
 IF (WChar = 'REV')
 {
     (* statements *)
 }
 ```
 
-Each 8-bit character in the [CHAR](CHAR.md) string is converted to 16-bit before the assignment or
+Each 8-bit character in the [CHAR](../../NetLinx-Keywords/CHAR.md) string is converted to 16-bit before the assignment or
 comparison operation is performed.
 
 See Also
 
--   [Strings](Strings.md)
+-   [Strings](index.md)
 -   [STRING Keywords](STRING_Keywords.md)

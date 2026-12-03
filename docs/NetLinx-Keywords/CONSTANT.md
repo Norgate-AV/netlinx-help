@@ -12,6 +12,6 @@ declaration.
 
 See Also
 
-- [Variables](Variables.md)
-- [Constants](Constants.md)
-- [Variables Keywords](Variables_Keywords.md)
+- [Variables](../Language-Elements/Assignments/Variables.md)
+- [Constants](../Language-Elements/Variables-Constants/Constants.md)
+- [Variables Keywords](../Language-Elements/Variables-Constants/Variables_Keywords.md)

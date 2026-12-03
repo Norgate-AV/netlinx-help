@@ -32,6 +32,6 @@ Notes:
 
 See Also
 
-- [Conditional Keywords](Conditional_Keywords.md)
+- [Conditional Keywords](../Language-Elements/Loops/Conditional_Keywords.md)
 - [MEDIUM_WHILE](MEDIUM_WHILE.md)
 - [LONG_WHILE](LONG_WHILE.md)

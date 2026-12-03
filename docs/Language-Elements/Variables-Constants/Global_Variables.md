@@ -4,7 +4,7 @@ title: Global Variables
 
 # Global Variables
 
-Global variables are defined in the [DEFINE_VARIABLE](DEFINE_VARIABLE.md) section of any program
+Global variables are defined in the [DEFINE_VARIABLE](../../NetLinx-Keywords/Define-Keywords/DEFINE_VARIABLE.md) section of any program
 module. For example,
 
 ```c linenums="1"
@@ -17,8 +17,8 @@ INTEGER ARRAY[] = {100, 200, 300}
 
 A global variable is accessible throughout the module in which it is defined. Global variables
 retain their value for as long as the program runs. They may retain their value after powering down
-or reloading the system depending on the variable’s persistence attributes ([VOLATILE](VOLATILE.md)
-and [PERSISTENT](PERSISTENT.md)).
+or reloading the system depending on the variable’s persistence attributes ([VOLATILE](../../NetLinx-Keywords/VOLATILE.md)
+and [PERSISTENT](../../NetLinx-Keywords/PERSISTENT.md)).
 
 The general form of a global variable definition is:
 
@@ -33,7 +33,7 @@ The general form of a global variable definition is:
 
 ## See Also
 
--   [NetLinx Modules](NetLinx_Modules_Advanced_Programmers_.md)
+-   [NetLinx Modules](../../NetLinx-Modules/index.md)
 -   [Variables](Variables.md)
--   [Variables & Constants](Variables_&_Constants.md)
+-   [Variables & Constants](index.md)
 -   [Variables Keywords](Variables_Keywords.md)

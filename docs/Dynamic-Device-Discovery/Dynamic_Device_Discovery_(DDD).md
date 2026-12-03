@@ -50,23 +50,23 @@ actual physical device with no changes needed to the higher level “glue code�
 
 In the DDD world, all of the existing capabilities of NetLinx and Duet remain.
  For those portions of the system that will never change, concrete programming
-using [DEFINE_MODULE](DEFINE_MODULE.md) continues to provide simple, modular
+using [DEFINE_MODULE](../NetLinx-Keywords/Define-Keywords/DEFINE_MODULE.md) continues to provide simple, modular
 control of a peripheral device.  But with DDD the developer now has the ability
 to program for the future.
 
 ## DDD - NetLinx Programming Interface
 
 Just as the current concrete programming utilizes
-[DEFINE_MODULE](DEFINE_MODULE.md) to define its peripheral control, DDD
+[DEFINE_MODULE](../NetLinx-Keywords/Define-Keywords/DEFINE_MODULE.md) to define its peripheral control, DDD
 introduces additional NetLinx APIs for the definition of dynamic facilities.
 
 See Also
 
-- [DDD - Run-Time Dynamic Device Discovery](DDD_-_Run-Time_Dynamic_Device_Discovery.md)
+- [DDD - Run-Time Dynamic Device Discovery](Run-Time-DDD/DDD_-_Run-Time_Dynamic_Device_Discovery.md)
 
-- [DDD - Run-Time Binding](DDD_-_Run-Time_Binding.md)
+- [DDD - Run-Time Binding](Run-Time-DDD/DDD_-_Run-Time_Binding.md)
 
-- [DDD - Static Binding vs Dynamic Binding](DDD_-_Static_Binding_vs_Dynamic_Binding.md)
+- [DDD - Static Binding vs Dynamic Binding](Static-Dynamic-Binding/DDD_-_Static_Binding_vs_Dynamic_Binding.md)
 
 - [DDD - Duet Module Download and Resolution](DDD_-_Duet_Module_Download_and_Resolution.md)
 

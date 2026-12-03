@@ -4,26 +4,26 @@ title: Combining and Uncombining Levels
 
 # Combining and Uncombining Levels
 
-The NetLinx functions [COMBINE_LEVELS](COMBINE_LEVELS.md) and
-[UNCOMBINE_LEVELS](UNCOMBINE_LEVELS.md) are used within events and mainline code to dynamically
+The NetLinx functions [COMBINE_LEVELS](../NetLinx-Keywords/COMBINE_LEVELS.md) and
+[UNCOMBINE_LEVELS](../NetLinx-Keywords/UNCOMBINE_LEVELS.md) are used within events and mainline code to dynamically
 change what levels are connected to each other.
 
-It is recommended that a Virtual [DEVLEV](DEVLEV.md) set be used as the first [DEVLEV](DEVLEV.md)
-set in the [COMBINE_LEVELS](COMBINE_LEVELS.md) function.
+It is recommended that a Virtual [DEVLEV](../NetLinx-Keywords/DEVLEV.md) set be used as the first [DEVLEV](../NetLinx-Keywords/DEVLEV.md)
+set in the [COMBINE_LEVELS](../NetLinx-Keywords/COMBINE_LEVELS.md) function.
 
-The format for [COMBINE_LEVELS](COMBINE_LEVELS.md) and [UNCOMBINE_LEVELS](UNCOMBINE_LEVELS.md) is:
+The format for [COMBINE_LEVELS](../NetLinx-Keywords/COMBINE_LEVELS.md) and [UNCOMBINE_LEVELS](../NetLinx-Keywords/UNCOMBINE_LEVELS.md) is:
 
 ```c linenums="1"
 SLONG COMBINE_LEVELS (<virtual DEVLEV>, <DEVLEV1>, <DEVLEV2> …)
 SLONG UNCOMBINE_LEVELS (<virtual DEVLEV>)
 ```
 
-[DEVLEV](DEVLEV.md) structures defined within the [COMBINE_LEVELS](COMBINE_LEVELS.md) are either
-individual [DEVLEV](DEVLEV.md) structures or one dimension of a [DEVLEV](DEVLEV.md) array. Any
+[DEVLEV](../NetLinx-Keywords/DEVLEV.md) structures defined within the [COMBINE_LEVELS](../NetLinx-Keywords/COMBINE_LEVELS.md) are either
+individual [DEVLEV](../NetLinx-Keywords/DEVLEV.md) structures or one dimension of a [DEVLEV](../NetLinx-Keywords/DEVLEV.md) array. Any
 reference to the levels is handled through the first device in the list.
 
 The following example code illustrates how to dynamically combine and uncombine levels utilizing
- the [COMBINE_LEVELS](COMBINE_LEVELS.md) and [UNCOMBINE_LEVELS](UNCOMBINE_LEVELS.md) keywords.
+ the [COMBINE_LEVELS](../NetLinx-Keywords/COMBINE_LEVELS.md) and [UNCOMBINE_LEVELS](../NetLinx-Keywords/UNCOMBINE_LEVELS.md) keywords.
 
 ```c linenums="1"
 DEFINE_DEVICE

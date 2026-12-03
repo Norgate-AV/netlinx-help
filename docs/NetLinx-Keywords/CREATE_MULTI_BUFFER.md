@@ -36,7 +36,9 @@ with it.
   received the string, and
 - The third byte is the length of the string, as shown below:
 
-\$FF, device number or DEV[] index, length, <string>
+```text
+$FF, device number or DEV[] index, length, <string>
+```
 
 Note: Because of the DPS, CREATE_MULTI_BUFFER does not work. You must use DEV
 array and Data entry for backwards compatibility with a Controller using a
@@ -47,6 +49,6 @@ See Also
 - [Buffer Keywords](Buffer_Keywords.md)
 - [CREATE_BUFFER](CREATE_BUFFER.md)
 - [CLEAR_BUFFER](CLEAR_BUFFER.md)
-- [GET_BUFFER_CHAR](GET_BUFFER_CHAR.md)
-- [GET_BUFFER_STRING](GET_BUFFER_STRING.md)
-- [GET_MULTI_BUFFER_STRING](GET_MULTI_BUFFER_STRING.md)
+- [GET_BUFFER_CHAR](Get-Keywords/GET_BUFFER_CHAR.md)
+- [GET_BUFFER_STRING](Get-Keywords/GET_BUFFER_STRING.md)
+- [GET_MULTI_BUFFER_STRING](Get-Keywords/GET_MULTI_BUFFER_STRING.md)

@@ -25,7 +25,7 @@ number and a 20-character array.
 !!! note
 
     <!-- markdownlint-disable-line -->
-    A structure is declared in the [DEFINE_TYPE](DEFINE_TYPE.md) section of the program.
+    A structure is declared in the [DEFINE_TYPE](../../NetLinx-Keywords/Define-Keywords/DEFINE_TYPE.md) section of the program.
 
 Once declared, a structure may be used in the same way as any other data type. Here is a syntax
 sample:
@@ -75,8 +75,8 @@ STRUCTURE <name>
 !!! note
 
     <!-- markdownlint-disable-line -->
-    The attributes [VOLATILE](VOLATILE.md), [PERSISTENT](PERSISTENT.md), and
-    [CONSTANT](CONSTANT.md) do not apply to the individual members of a structure.
+    The attributes [VOLATILE](../../NetLinx-Keywords/VOLATILE.md), [PERSISTENT](../../NetLinx-Keywords/PERSISTENT.md), and
+    [CONSTANT](../../NetLinx-Keywords/CONSTANT.md) do not apply to the individual members of a structure.
 
 ## See Also
 

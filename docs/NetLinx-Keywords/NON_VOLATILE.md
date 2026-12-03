@@ -16,5 +16,5 @@ memory.
 See Also
 
 - [VOLATILE](VOLATILE.md)
-- [Variables](Variables.md)
-- [Variables Keywords](Variables_Keywords.md)
+- [Variables](../Language-Elements/Assignments/Variables.md)
+- [Variables Keywords](../Language-Elements/Variables-Constants/Variables_Keywords.md)

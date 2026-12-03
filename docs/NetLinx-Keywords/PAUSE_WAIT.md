@@ -17,8 +17,8 @@ PAUSE_WAIT <'name'>
 
 See Also
 
-- [Waits](Waits.md)
+- [Waits](../Language-Elements/Waits/index.md)
 - [RESTART_WAIT](RESTART_WAIT.md)
 - [PAUSE_ALL_WAIT](PAUSE_ALL_WAIT.md)
 - [RESTART_ALL_WAIT](RESTART_ALL_WAIT.md)
-- [WAIT Keywords](WAIT_Keywords.md)
+- [WAIT Keywords](../Language-Elements/Waits/WAIT_Keywords.md)

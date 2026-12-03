@@ -27,7 +27,7 @@ If an attempt is made to assign a string longer than the capacity of the destina
 copied string is truncated to fit. The string length is implicitly set when a string literal, string
 expression or variable is assigned to the string.
 
-The function [SET_LENGTH_STRING](SET_LENGTH_STRING.md) can be used to explicitly set the length of a
+The function [SET_LENGTH_STRING](../../NetLinx-Keywords/Set-Keywords/SET_LENGTH_STRING.md) can be used to explicitly set the length of a
 string to any arbitrary length between 0 and the dimension of the character array.
 
 **Example**

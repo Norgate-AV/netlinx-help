@@ -4,7 +4,7 @@ title: "#INCLUDE"
 
 # \#INCLUDE
 
-To include a file in a program, use the `#INCLUDE` [Compiler Directive](Compiler_Directives.md),
+To include a file in a program, use the `#INCLUDE` [Compiler Directive](index.md),
 followed by the filename in single quotes.
 
 Example:
@@ -30,5 +30,5 @@ DEFINE_PROGRAM
 -   [\#IF_DEFINED](_IF_DEFINED.md)
 -   [\#IF_NOT_DEFINED](_IF_NOT_DEFINED.md)
 -   [\#WARN](_WARN.md)
--   [Compiler Keywords](Compiler_Keywords.md)
--   [Compilation Warnings](Compiler_Warnings.md)
+-   [Compiler Keywords](../../NetLinx-Keywords/Compiler_Keywords.md)
+-   [Compilation Warnings](../../Compiler-Warnings-Errors/Compiler-Warnings/Compiler_Warnings.md)

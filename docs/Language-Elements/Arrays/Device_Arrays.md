@@ -5,12 +5,12 @@ title: Device Arrays
 # Device Arrays
 
 In order to specify a group of devices for a command or event handler, NetLinx provides the
-capability to define an array of [DEV](DEV.md)s and treat it as a device array.
+capability to define an array of [DEV](../../NetLinx-Keywords/DEV.md)s and treat it as a device array.
 
 A device array may be used anywhere a device specification is required with the result of providing
 a range of targets for the command or instruction where it is used.
 
-Device arrays are declared in the [DEFINE_VARIABLE](DEFINE_VARIABLE.md) section of the program in
+Device arrays are declared in the [DEFINE_VARIABLE](../../NetLinx-Keywords/Define-Keywords/DEFINE_VARIABLE.md) section of the program in
 one of two ways:
 
 ```c linenums="1"
@@ -26,13 +26,13 @@ DEV DSName[MaxLen] = {Dev1, Dev2, ..., Devn}
 
 The second form uses `MaxLen` to specify the maximum length of the device array. In either case, the
 number of elements in the initialization array determines the effective length of the device array.
-That value can be determined at run-time by calling [LENGTH_ARRAY](LENGTH_ARRAY.md). The maximum
+That value can be determined at run-time by calling [LENGTH_ARRAY](../../NetLinx-Keywords/Array-Keywords/LENGTH_ARRAY.md). The maximum
 length available for a device array can be determined by calling
-[MAX_LENGTH_ARRAY](MAX_LENGTH_ARRAY.md).
+[MAX_LENGTH_ARRAY](../../NetLinx-Keywords/Array-Keywords/MAX_LENGTH_ARRAY.md).
 
 Each device name that appears on the right-hand side of the declaration should be defined as a
-device in the [DEFINE_DEVICE](DEFINE_DEVICE.md) section, however it can also be defined in the
-[DEFINE_VARIABLE](DEFINE_VARIABLE.md) or [DEFINE_CONSTANT](DEFINE_CONSTANT.md) section.
+device in the [DEFINE_DEVICE](../../NetLinx-Keywords/Define-Keywords/DEFINE_DEVICE.md) section, however it can also be defined in the
+[DEFINE_VARIABLE](../../NetLinx-Keywords/Define-Keywords/DEFINE_VARIABLE.md) or [DEFINE_CONSTANT](../../NetLinx-Keywords/Define-Keywords/DEFINE_CONSTANT.md) section.
 
 The following program fragment illustrates device array initialization:
 
@@ -57,7 +57,7 @@ etc.) or alternatively, by using array notation with the device array name. For 
 device in the device array, `MyDeviceSet` would be referenced by `MyDeviceSet[3]`.
 
 The index of the last member of the array for which an event notification was triggered can be
-determined by calling [Get_Last](GET_LAST.md)`(MydeviceSet)`. This is useful for determining which
+determined by calling [Get_Last](../../NetLinx-Keywords/Get-Keywords/GET_LAST.md)`(MydeviceSet)`. This is useful for determining which
 device in an array is referenced to in a particular notification message.
 
 ## Device Array Examples
@@ -96,7 +96,7 @@ To avoid this warning specify a particular device in the array. Here's an exampl
 
 ## See Also
 
--   [Arrays](Arrays.md)
+-   [Arrays](index.md)
 -   [Multi-Dimensional Arrays](Multi_Dimensional_Arrays.md)
 -   [Device-Level Arrays](Device_Level_Arrays.md)
 -   [Device-Channels and Device-Channel Arrays](Device_Channels_and_Device_Channel_Arrays.md)

@@ -39,6 +39,6 @@ See Also
 
 - [SET_VIRTUAL_LEVEL_COUNT](SET_VIRTUAL_LEVEL_COUNT.md)
 
-- [Port Keywords](Port_Keywords.md)
+- [Port Keywords](../Port_Keywords.md)
 
-- [DEVICE Keywords](DEVICE_Keywords.md)
+- [DEVICE Keywords](../DEVICE_Keywords.md)

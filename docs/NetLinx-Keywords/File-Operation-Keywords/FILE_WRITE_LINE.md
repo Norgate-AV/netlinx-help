@@ -12,8 +12,8 @@ Writes a line of data to the specified file.
 SLONG FILE_WRITE_LINE (LONG HFile, CHAR Line[], LONG LineLen)
 ```
 
-> Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have errors these will
-> never be recognized. [SLONG](SLONG.md) must be assigned or errors will be typecast to positive
+> Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have errors these will
+> never be recognized. [SLONG](../SLONG.md) must be assigned or errors will be typecast to positive
 > numbers.
 
 ## Parameters
@@ -33,7 +33,7 @@ SLONG FILE_WRITE_LINE (LONG HFile, CHAR Line[], LONG LineLen)
 ## Example
 
 ```c linenums="1"
-CHAR Line\[80\]
+CHAR Line[80]
 Result = FILE_WRITE_LINE (HFile, Line, 80)
 ```
 
@@ -43,4 +43,4 @@ Result = FILE_WRITE_LINE (HFile, Line, 80)
 
 -   [File Operation Keywords](File_Operation_Keywords.md)
 -   [FILE_WRITE](FILE_WRITE.md)
--   [File Operations Example: Writing to a File](File_Operations_Example__Writing_to_a_File.md)
+-   [File Operations Example: Writing to a File](../File_Operations_Example__Writing_to_a_File.md)

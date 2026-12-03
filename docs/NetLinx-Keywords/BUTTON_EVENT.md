@@ -8,44 +8,44 @@ This keyword defines a button event handler.
 
 - This type of handler processes [PUSH](PUSH.md), [RELEASE](RELEASE.md) and
   [HOLD](HOLD.md) events.
-- It can only be used in the [DEFINE_EVENT](DEFINE_EVENT.md) section of the
+- It can only be used in the [DEFINE_EVENT](Define-Keywords/DEFINE_EVENT.md) section of the
   program.
 
 Example:
 
 ```c linenums="1"
 BUTTON_EVENT[DEVICE,CHANNEL] or
-```
 
-BUTTON_EVENT \[DEVCHAN[]\]
+BUTTON_EVENT [DEVCHAN[]]
 
 {
 
- PUSH:
+ PUSH:
 
-    {
+    {
 
-       // Push statements go here
+       // Push statements go here
 
-    }
+    }
 
- RELEASE:
+ RELEASE:
 
-    {
+    {
 
-       // Release statements go here
+       // Release statements go here
 
-    }
+    }
 
- HOLD\[TIME\]: or HOLD\[TIME, REPEAT\]:
+ HOLD[TIME]: or HOLD[TIME, REPEAT]:
 
-    {
+    {
 
-       // Hold statements go here
+       // Hold statements go here
 
-    }
+    }
 
 }
+```
 
 where:
 
@@ -60,7 +60,7 @@ D:P:S – a constant device specification such as TP:1:0.
 
 See Also
 
-- [Event Handlers](Event_Handlers.md)
-- [Event Parameters](Event_Parameters.md)
-- [Button Events](Button_Events.md)
-- [Event Handler Keywords](Event_Handler_Keywords.md)
+- [Event Handlers](../Language-Elements/Event-Handlers/index.md)
+- [Event Parameters](../Language-Elements/Event-Handlers/Event_Parameters.md)
+- [Button Events](../Language-Elements/Event-Handlers/Button_Events.md)
+- [Event Handler Keywords](../Language-Elements/Event-Handlers/Event_Handler_Keywords.md)

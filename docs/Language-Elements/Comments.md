@@ -27,7 +27,7 @@ For example,
 
 ```c linenums="1"
 (*
-INTEGER Vol1 // volume for room 1 \*)
+INTEGER Vol1 // volume for room 1 *)
 ```
 
 The `*)` in the line above terminates the open `(*` command even though it appears after a double
@@ -40,16 +40,16 @@ slash comment command.
 -   [Keywords](Keywords.md)
 -   [Devices](Devices.md)
 -   [Virtual Devices](Virtual_Devices.md)
--   [Identifiers](Identifiers.md)
--   [Variables & Constants](Variables_&_Constants.md)
--   [Subroutines](Subroutines.md)
--   [Compiler Directives](Compiler_Directives.md)
--   [Arrays](Arrays.md)
--   [Assignments](Assignments.md)
--   [Intrinsic Data Types](Intrinsic_Data_Types.md)
--   [Event Handlers](Event_Handlers.md)
--   [Loops](Loops.md)
--   [Strings](Strings.md)
--   [Structures](Structures.md)
--   [Timeline Functions](Timeline_Functions.md)
--   [Waits](Waits.md)
+-   [Identifiers](Identifiers/index.md)
+-   [Variables & Constants](Variables-Constants/index.md)
+-   [Subroutines](Subroutines-Functions/index.md)
+-   [Compiler Directives](Compiler-Directives/index.md)
+-   [Arrays](Arrays/index.md)
+-   [Assignments](Assignments/index.md)
+-   [Intrinsic Data Types](Data-Types/Intrinsic_Data_Types.md)
+-   [Event Handlers](Event-Handlers/index.md)
+-   [Loops](Loops/index.md)
+-   [Strings](Strings/index.md)
+-   [Structures](Structures/index.md)
+-   [Timeline Functions](Timelines/Timeline_Functions.md)
+-   [Waits](Waits/index.md)

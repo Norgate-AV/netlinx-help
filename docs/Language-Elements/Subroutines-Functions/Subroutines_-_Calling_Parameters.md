@@ -22,7 +22,7 @@ the function or subroutine finishes.
 
     <!-- markdownlint-disable-line -->
     The rules pertaining to calling parameters for DEFINE_FUNCTION subroutines are the same as for
-    [DEFINE_CALL](DEFINE_CALL.md).
+    [DEFINE_CALL](../../NetLinx-Keywords/Define-Keywords/DEFINE_CALL.md).
 
 ## Rules
 
@@ -38,8 +38,8 @@ the function or subroutine finishes.
     function cannot be used as part of an expression or in an assignment statement. See
     [Subroutines - Return Statements](Subroutines_-_Return_Statements.md) for details.
 -   Function and subroutine declarations must include the type and name of each parameter expected.
-    If the type is omitted, the default type is assumed – arrays are [CHAR](CHAR.md) type and
-    non-array parameters are [INTEGER](INTEGER.md).
+    If the type is omitted, the default type is assumed – arrays are [CHAR](../../NetLinx-Keywords/CHAR.md) type and
+    non-array parameters are [INTEGER](../../NetLinx-Keywords/INTEGER.md).
 
     To specify an array as a function or subroutine parameter, one set of brackets for each array
     dimension must follow the variable name, as shown in the following example:
@@ -51,7 +51,7 @@ the function or subroutine finishes.
     }
     ```
 
-    The parameter [Array](Arrays.md) is declared to be a 2-dimensional array by including two sets
+    The parameter [Array](../Arrays/index.md) is declared to be a 2-dimensional array by including two sets
     of brackets after the name. For compatibility with existing programs, the array dimensions may
     be specified inside the brackets. These dimensions, however, are not required and are ignored by
     the compiler. The NetLinx interpreter will do bounds checking on the array and generate a

@@ -4,7 +4,7 @@ title: "#IF_DEFINED"
 
 # \#IF_DEFINED
 
-This [Compiler Directive](Compiler_Directives.md)  is used to define conditional compilation:
+This [Compiler Directive](index.md)  is used to define conditional compilation:
 
 -   The code following the [\#IF_DEFINED](_IF_DEFINED.md) and before [\#ELSE](_ELSE.md) (or before
     [\#END_IF](_END_IF.md), if [\#ELSE](_ELSE.md) is not present) is compiled only if `symbol` is
@@ -31,5 +31,5 @@ This [Compiler Directive](Compiler_Directives.md)  is used to define conditiona
 -   [\#IF_NOT_DEFINED](_IF_NOT_DEFINED.md)
 -   [\#INCLUDE](_INCLUDE.md)
 -   [\#WARN](_WARN.md)
--   [Compiler Keywords](Compiler_Keywords.md)
--   [Compilation Warnings](Compiler_Warnings.md)
+-   [Compiler Keywords](../../NetLinx-Keywords/Compiler_Keywords.md)
+-   [Compilation Warnings](../../Compiler-Warnings-Errors/Compiler-Warnings/Compiler_Warnings.md)

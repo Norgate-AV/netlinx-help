@@ -7,9 +7,11 @@ title: UPPER_STRING
 Changes all alphabetic characters in the specified string to upper case. The
 syntax:
 
-CHAR[] UPPER_STRING (CHAR STRING[])
+```c linenums="1"
+CHAR[] UPPER_STRING (CHAR STRING[])
 
-WIDECHAR[] UPPER_STRING (WIDECHAR STRING[])
+WIDECHAR[] UPPER_STRING (WIDECHAR STRING[])
+```
 
 Parameters:
 

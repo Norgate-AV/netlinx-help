@@ -19,6 +19,6 @@ The NetLinx language supports the following Compiler keywords:
 
 See Also
 
-- [Compiler Directives](Compiler_Directives.md)
-- [Compilation Warnings](Compiler_Warnings.md)
-- [Compilation Errors](Compilation_Errors.md)
+- [Compiler Directives](../Language-Elements/Compiler-Directives/index.md)
+- [Compilation Warnings](../Compiler-Warnings-Errors/Compiler-Warnings/Compiler_Warnings.md)
+- [Compilation Errors](../Compiler-Warnings-Errors/Compiler-Errors/Compilation_Errors.md)

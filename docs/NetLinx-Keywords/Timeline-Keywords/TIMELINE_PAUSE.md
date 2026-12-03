@@ -36,10 +36,10 @@ TIMELINE_PAUSE(TL1) // momentarily suspend the timeline
 
 See Also
 
-- [Timeline Functions](Timeline_Functions.md)
+- [Timeline Functions](../../Language-Elements/Timelines/Timeline_Functions.md)
 
 - [TIMELINE IDs](TIMELINE_IDs.md)
 
-- [TIMELINE example](TIMELINE_example.md)
+- [TIMELINE example](../../Language-Elements/Timelines/TIMELINE_example.md)
 
 - [TIMELINE Keywords](TIMELINE_Keywords.md)

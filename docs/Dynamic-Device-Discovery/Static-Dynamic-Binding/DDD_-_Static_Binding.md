@@ -4,14 +4,16 @@ title: DDD_-_Static_Binding
 
 # DDD - Static Binding
 
-The [STATIC_PORT_BINDING](<STATIC_PORT_BINDING().htm>) API designates an
+The [STATIC_PORT_BINDING](<../../NetLinx-Keywords/STATIC_PORT_BINDING().md>) API designates an
 application device along with its SDK class and the physical interface it is
 bound to.  
 
 The complete API is:
 
-STATIC_PORT_BINDING (DEV duetDevice, DEV netlinxDevice, char\[\] deviceType,
-char\[\] friendlyName, integer polled)
+```c linenums="1"
+STATIC_PORT_BINDING (DEV duetDevice, DEV netlinxDevice, char[] deviceType,
+char[] friendlyName, integer polled)
+```
 
 Parameters:
 
@@ -71,12 +73,12 @@ See Also
 
 - [DDD - Dynamic Binding](DDD_-_Dynamic_Binding.md)
 
-- [Dynamic Device Discovery (DDD)](<Dynamic_Device_Discovery_(DDD).htm>)
+- [Dynamic Device Discovery (DDD)](<../Dynamic_Device_Discovery_(DDD).md>)
 
-- [DDD - Run-Time Dynamic Device Discovery](DDD_-_Run-Time_Dynamic_Device_Discovery.md)
+- [DDD - Run-Time Dynamic Device Discovery](../Run-Time-DDD/DDD_-_Run-Time_Dynamic_Device_Discovery.md)
 
-- [DDD - Run-Time Binding](DDD_-_Run-Time_Binding.md)
+- [DDD - Run-Time Binding](../Run-Time-DDD/DDD_-_Run-Time_Binding.md)
 
-- [DDD - Duet Module Download and Resolution](DDD_-_Duet_Module_Download_and_Resolution.md)
+- [DDD - Duet Module Download and Resolution](../DDD_-_Duet_Module_Download_and_Resolution.md)
 
-- [DDD - Device SDK Classes and Constants](DDD_-_Device_SDK_Classes_and_Constants.md)
+- [DDD - Device SDK Classes and Constants](../DDD_-_Device_SDK_Classes_and_Constants.md)

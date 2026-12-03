@@ -45,8 +45,8 @@ WHILE (NumFiles > 0)
 }
 ```
 
-> Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have errors these will
-> never be recognized. [SLONG](SLONG.md) must be assigned or errors will be typecast to positive
+> Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have errors these will
+> never be recognized. [SLONG](../SLONG.md) must be assigned or errors will be typecast to positive
 > numbers.
 
 ## See Also

@@ -8,17 +8,17 @@ Opens a server port to listen for client requests.
 
 Syntax:
 
-```
+```c linenums="1"
 SLONG IP_SERVER_OPEN (INTEGER LocalPort,
 
+
+    LONG ServerPort,
+
+    INTEGER Protocol)
 ```
 
-    LONG ServerPort,
-
-    INTEGER Protocol)
-
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 Parameters:
@@ -58,4 +58,4 @@ See Also
 
 - [IP Keywords](IP_Keywords.md)
 
-- [IP Communication](Internet_Protocol_IP_Communication_Advanced_Programmers_.md)
+- [IP Communication](../../IP-Communication/index.md)

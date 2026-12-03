@@ -71,11 +71,11 @@ hard constraints.
 
 ### Select a Help Topic
 
--   [M2M - Chain Topology](M2M_-_Chain_Topology.md)
--   [M2M - Star Topology](M2M_-_Star_Topology.md)
--   [M2M - Cluster Topology](M2M_-_Cluster_Topology.md)
--   [M2M - Cascade Topology](M2M_-_Cascade_Topology.md)
--   [M2M - Cluster Topology modified](M2M_-_Cluster_Topology_modified.md)
+-   [M2M - Chain Topology](Design-Topologies/M2M_-_Chain_Topology.md)
+-   [M2M - Star Topology](Design-Topologies/M2M_-_Star_Topology.md)
+-   [M2M - Cluster Topology](Design-Topologies/M2M_-_Cluster_Topology.md)
+-   [M2M - Cascade Topology](Design-Topologies/M2M_-_Cascade_Topology.md)
+-   [M2M - Cluster Topology modified](Design-Topologies/M2M_-_Cluster_Topology_modified.md)
 
 ## General Issues
 
@@ -95,6 +95,6 @@ interconnections!
 
 ## See Also
 
--   [M2M - Master Routing](M2M_-_Master_Routing.md)
--   [M2M - Route Modes (Normal and Direct)](<M2M_-_Route_Modes_(Normal_and_Direct).htm>)
--   [Configuring and Programming M2M Systems](Configuring_and_Programming_M2M_Systems.md)
+-   [M2M - Master Routing](../Master-Routing/M2M_-_Master_Routing.md)
+-   [M2M - Route Modes (Normal and Direct)](<../Master-Routing/M2M_-_Route_Modes_(Normal_and_Direct).md>)
+-   [Configuring and Programming M2M Systems](../Configuring-Programming/Configuring_and_Programming_M2M_Systems.md)

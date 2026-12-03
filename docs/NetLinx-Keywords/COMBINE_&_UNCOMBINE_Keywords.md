@@ -15,4 +15,4 @@ The NetLinx language supports the following COMBINE & UNCOMBINE keywords:
 
 See Also
 
-- [Combining Devices, Levels and Channels](Combining_Devices_Levels_and_Channels.md)
+- [Combining Devices, Levels and Channels](../Combining-Devices-Levels-Channels/index.md)

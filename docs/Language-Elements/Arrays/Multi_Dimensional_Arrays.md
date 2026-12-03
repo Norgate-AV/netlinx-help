@@ -40,7 +40,7 @@ Num3D[2][1] = Num1D
 Num3D[2][1][1] = Num1D[1]
 ```
 
-[LENGTH_ARRAY](LENGTH_ARRAY.md) and [MAX_LENGTH_ARRAY](MAX_LENGTH_ARRAY.md) are used to determine
+[LENGTH_ARRAY](../../NetLinx-Keywords/Array-Keywords/LENGTH_ARRAY.md) and [MAX_LENGTH_ARRAY](../../NetLinx-Keywords/Array-Keywords/MAX_LENGTH_ARRAY.md) are used to determine
 the effective and maximum lengths of multidimensional arrays as shown in the following examples.
 
 ## Example 1
@@ -75,7 +75,7 @@ Len = LENGTH_ARRAY(My3Darray[1][3]) (* Len = 3, the number of columns in table 1
 
 ## See Also
 
--   [Arrays](Arrays.md)
+-   [Arrays](index.md)
 -   [Device Arrays](Device_Arrays.md)
 -   [Device-Level Arrays](Device_Level_Arrays.md)
 -   [Device-Channels and Device-Channel Arrays](Device_Channels_and_Device_Channel_Arrays.md)

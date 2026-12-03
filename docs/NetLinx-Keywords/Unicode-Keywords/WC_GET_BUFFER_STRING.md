@@ -16,7 +16,7 @@ characters up to fill the gap.
 Syntax:
 
 ```
-WIDECHAR WC_GET_BUFFER_STRING (WIDECHAR A\[\], Length)
+WIDECHAR WC_GET_BUFFER_STRING (WIDECHAR A[], Length)
 
 ```
 
@@ -47,6 +47,6 @@ See Also
 
 - [Unicode Keywords](Unicode_Keywords.md)
 
-- [Buffer Keywords](Buffer_Keywords.md)
+- [Buffer Keywords](../Buffer_Keywords.md)
 
-- [Working with WIDECHAR arrays and Unicode Strings](Working_with_WIDECHAR_arrays_and_Unicode_Strings.md)
+- [Working with WIDECHAR arrays and Unicode Strings](../../Unicode/Working_with_WIDECHAR_arrays_and_Unicode_Strings.md)

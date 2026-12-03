@@ -23,5 +23,5 @@ button on a touch panel.
 - [\_\_LINE\_\_](__LINE__.md)
 - [\_\_NAME\_\_](__NAME__.md)
 - [\_\_TIME\_\_](__TIME__.md)
-- [Compilation Warnings](Compiler_Warnings.md)
-- [Compilation Errors](Compilation_Errors.md)
+- [Compilation Warnings](../Compiler-Warnings-Errors/Compiler-Warnings/Compiler_Warnings.md)
+- [Compilation Errors](../Compiler-Warnings-Errors/Compiler-Errors/Compilation_Errors.md)

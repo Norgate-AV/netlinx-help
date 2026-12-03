@@ -61,8 +61,8 @@ See Also
 
 - [DDD - Run-Time Binding](DDD_-_Run-Time_Binding.md)
 
-- [DDD - Static Binding vs Dynamic Binding](DDD_-_Static_Binding_vs_Dynamic_Binding.md)
+- [DDD - Static Binding vs Dynamic Binding](../Static-Dynamic-Binding/DDD_-_Static_Binding_vs_Dynamic_Binding.md)
 
-- [DDD - Duet Module Download and Resolution](DDD_-_Duet_Module_Download_and_Resolution.md)
+- [DDD - Duet Module Download and Resolution](../DDD_-_Duet_Module_Download_and_Resolution.md)
 
-- [DDD - Device SDK Classes and Constants](DDD_-_Device_SDK_Classes_and_Constants.md)
+- [DDD - Device SDK Classes and Constants](../DDD_-_Device_SDK_Classes_and_Constants.md)

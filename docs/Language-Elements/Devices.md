@@ -10,7 +10,7 @@ assigned a unique number to locate that device on the bus.
 A device specification in NetLinx can be expressed in one of two ways:
 
 -   **Device Number** - The compiler replaces the device number with an internally generated
-    [DEV](DEV.md) structure. This [DEV](DEV.md) structure contains the specified device Number, a
+    [DEV](../NetLinx-Keywords/DEV.md) structure. This [DEV](../NetLinx-Keywords/DEV.md) structure contains the specified device Number, a
     value of one (`1`) for Port indicating the first port, and a value of zero (`0`) for System
     indicating this system (the system that is executing the code).
 -   **Device:Port:System** - This notation is used to explicitly represent a device number, port and
@@ -43,9 +43,9 @@ A device specification in NetLinx can be expressed in one of two ways:
 
 ## See Also
 
--   [Identifiers](Identifiers.md)
--   [Device Arrays](Device_Arrays.md)
--   [Device-Channels and Device-Channel Arrays](Device_Channels_and_Device_Channel_Arrays.md)
--   [Device-Level Arrays](Device_Level_Arrays.md)
--   [Data Sets](Data_Set_Structures.md)
+-   [Identifiers](Identifiers/index.md)
+-   [Device Arrays](Identifiers/Device_Arrays.md)
+-   [Device-Channels and Device-Channel Arrays](Identifiers/Device_Channels_and_Device_Channel_Arrays.md)
+-   [Device-Level Arrays](Identifiers/Device_Level_Arrays.md)
+-   [Data Sets](Structures/Data_Set_Structures.md)
 -   [Virtual Devices](Virtual_Devices.md)

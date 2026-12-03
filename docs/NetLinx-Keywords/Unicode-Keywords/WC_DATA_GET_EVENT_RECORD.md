@@ -14,7 +14,7 @@ record values from a data feed custom event.
 Syntax:
 
 ```
-SINTEGER \_WC_DATA_GET_EVENT_RECORD (DEV device, LONG payloadID, WIDECHAR fields\[\]\[\], WC_DATA_RECORD rec)
+SINTEGER _WC_DATA_GET_EVENT_RECORD (DEV device, LONG payloadID, WIDECHAR fields[][], WC_DATA_RECORD rec)
 
 ```
 
@@ -42,8 +42,8 @@ See Also
 
 - \_[WC_DATA_ADD_RECORD](WC_DATA_ADD_RECORD.md)
 
-- [DATA_RECORD](DATA_RECORD.md)
+- [DATA_RECORD](../DATA_RECORD.md)
 
-- [DATA_ADD_RECORD](DATA_ADD_RECORD.md)
+- [DATA_ADD_RECORD](../DATA_ADD_RECORD.md)
 
-- [DATA_GET_EVENT_RECORD](DATA_GET_EVENT_RECORD.md)
+- [DATA_GET_EVENT_RECORD](../DATA_GET_EVENT_RECORD.md)

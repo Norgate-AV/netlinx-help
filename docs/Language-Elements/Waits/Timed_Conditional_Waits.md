@@ -4,7 +4,7 @@ title: Timed Conditional Waits
 
 # Timed Conditional Waits
 
-[TIMED_WAIT_UNTIL](TIMED_WAIT_UNTIL.md) is a timed conditional Wait request.
+[TIMED_WAIT_UNTIL](../../NetLinx-Keywords/TIMED_WAIT_UNTIL.md) is a timed conditional Wait request.
 
 ## Syntax
 

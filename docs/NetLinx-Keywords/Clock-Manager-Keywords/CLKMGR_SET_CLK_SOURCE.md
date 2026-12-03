@@ -15,11 +15,15 @@ CLKMGR_SET_CLK_SOURCE (CONSTANT INTEGER MODE)
 
 Can be set to:
 
- CLKMGR_MODE_NETWORK
+```c linenums="1"
+ CLKMGR_MODE_NETWORK
+```
 
 or
 
- CLKMGR_MODE_STANDALONE
+```c linenums="1"
+ CLKMGR_MODE_STANDALONE
+```
 
 See Also
 

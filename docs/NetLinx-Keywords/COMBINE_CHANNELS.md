@@ -33,7 +33,7 @@ UNCOMBINE_XXXX function is invoked).
 
 For program code examples demonstrating the use of COMBINE_CHANNELS and
 [UNCOMBINE_CHANNELS](UNCOMBINE_CHANNELS.md), refer to the
-[Combining and Uncombining Channels](Combining_and_Uncombining_Channels.md)
+[Combining and Uncombining Channels](../Combining-Devices-Levels-Channels/Combining_and_Uncombining_Channels.md)
 topic.
 
 See Also

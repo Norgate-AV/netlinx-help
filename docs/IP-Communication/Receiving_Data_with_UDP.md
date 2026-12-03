@@ -38,7 +38,7 @@ IP_SERVER_OPEN(dvUDPServer,6000,IP_UDP)
 ```
 
 When the message is received at 192.168.0.1, the message will be delivered to the
-[DATA_EVENT](DATA_EVENT.md) for `dvUDPServer` and the IP address UDP/IP port of the sender of the
+[DATA_EVENT](../NetLinx-Keywords/DATA_EVENT.md) for `dvUDPServer` and the IP address UDP/IP port of the sender of the
 message will be available in the **`DATA.SOURCEIP`** and **`DATA.SOURCEPORT`** variables. A UDP (2)
 socket would be used in this case to send a response to the client. Since we will no longer need to
 listen after sending the response, since there would be no response to the response, we would open
@@ -48,11 +48,11 @@ the socket using the following:
 IP_CLIENT_OPEN(dvUDPClient,DATA.SOURCEIP,DATA.SOURCEPORT,IP_UDP)
 ```
 
-Note that UDP with Receive (3) is only available when calling [IP_CLIENT_OPEN](IP_CLIENT_OPEN.md).
+Note that UDP with Receive (3) is only available when calling [IP_CLIENT_OPEN](../NetLinx-Keywords/IP-Keywords/IP_CLIENT_OPEN.md).
 
 ## See Also
 
--   [IP Communication](Internet_Protocol_IP_Communication_Advanced_Programmers_.md)
+-   [IP Communication](index.md)
 -   [Client Programming](Client_Programming.md)
 -   [Server Programming](Server_Programming.md)
 -   [Multicast UDP Messages](Multicast_UDP_Messages.md)

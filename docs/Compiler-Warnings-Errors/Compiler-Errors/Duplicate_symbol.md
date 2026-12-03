@@ -4,7 +4,7 @@ title: Duplicate_symbol
 
 # Duplicate symbol
 
-Duplicate definitions of [variables](Variables.md) or [constants](Constants.md)
+Duplicate definitions of [variables](../../Language-Elements/Assignments/Variables.md) or [constants](../../Language-Elements/Variables-Constants/Constants.md)
 are found.
 
 All variables and constants must have unique identifiers.
@@ -14,6 +14,6 @@ NetLinx program can be executed.
 
 See Also
 
-- [Compiler Warnings](Compiler_Warnings.md)
+- [Compiler Warnings](../Compiler-Warnings/Compiler_Warnings.md)
 - [Compiler Errors](Compilation_Errors.md)
-- [Run-Time Errors](Run_Time_Errors.md)
+- [Run-Time Errors](../Run-Time-Errors/Run_Time_Errors.md)

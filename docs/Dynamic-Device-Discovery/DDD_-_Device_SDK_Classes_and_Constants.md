@@ -45,4 +45,4 @@ Note: This list is subject to change as new device types are added to the SDK.
 
 See Also
 
-- [Dynamic Device Discovery (DDD)](<Dynamic_Device_Discovery_(DDD).htm>)
+- [Dynamic Device Discovery (DDD)](<Dynamic_Device_Discovery_(DDD).md>)

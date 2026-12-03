@@ -15,15 +15,15 @@ Example:
 STRUCTURE DEV
 
 {
-```
 
-INTEGER Number
+INTEGER Number
 
-INTEGER Port
+INTEGER Port
 
-INTEGER System
+INTEGER System
 
 }
+```
 
 See Also:
 

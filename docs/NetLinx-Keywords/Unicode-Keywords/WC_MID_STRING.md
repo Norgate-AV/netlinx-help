@@ -10,7 +10,7 @@ specified location in the source string.
 Syntax:
 
 ```
-WIDECHAR\[ \] WC_MID_STRING (WIDECHAR STRING\[\], LONG Start, LONG Count)
+WIDECHAR[ ] WC_MID_STRING (WIDECHAR STRING[], LONG Start, LONG Count)
 
 ```
 
@@ -28,14 +28,14 @@ Result:
 
 Example:
 
-```
- wcSTRING = \_WC('ABCDEFGHIJK')
+```c linenums="1"
+ wcSTRING = _WC('ABCDEFGHIJK')
 
-```
 
 wcSubstr = WC_MID_STRING(wcSTRING, 5, 4)
 
 // wcSubstr = 'EFGH'
+```
 
 See Also
 

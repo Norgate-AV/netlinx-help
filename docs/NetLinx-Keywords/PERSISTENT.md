@@ -14,11 +14,11 @@ power-down or reload.
 - The PERSISTENT attribute does not apply to the individual members of a
   structure.
 
-Note: [Persistent variables](Persistent_Variables.md) do not work in
-[Modules](NetLinx_Modules_Advanced_Programmers_.md).
+Note: [Persistent variables](../Language-Elements/Variables-Constants/Persistent_Variables.md) do not work in
+[Modules](../NetLinx-Modules/index.md).
 
 See Also
 
-- [Variables](Variables.md)
-- [Persistent Variables](Persistent_Variables.md)
-- [Variables Keywords](Variables_Keywords.md)
+- [Variables](../Language-Elements/Assignments/Variables.md)
+- [Persistent Variables](../Language-Elements/Variables-Constants/Persistent_Variables.md)
+- [Variables Keywords](../Language-Elements/Variables-Constants/Variables_Keywords.md)

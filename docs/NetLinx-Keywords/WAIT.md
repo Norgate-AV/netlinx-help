@@ -14,7 +14,7 @@ WAIT time ['<name>']
 
 {
 
- (\* wait statements \*)
+ (* wait statements *)
 
 }
 ```
@@ -39,5 +39,5 @@ WAIT 42949672l9.5 // wait ~1.36 years
 
 See Also
 
-- [WAITs](Waits.md)
-- [WAIT Keywords](WAIT_Keywords.md)
+- [WAITs](../Language-Elements/Waits/index.md)
+- [WAIT Keywords](../Language-Elements/Waits/WAIT_Keywords.md)

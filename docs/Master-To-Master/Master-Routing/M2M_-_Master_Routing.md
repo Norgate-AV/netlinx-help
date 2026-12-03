@@ -52,7 +52,7 @@ throughout the network.
 
 ## See Also
 
--   [M2M - Route Modes (Normal and Direct)](<M2M_-_Route_Modes_(Normal_and_Direct).htm>)
--   [M2M - Design Considerations, Constraints, and Topologies](M2M_-_Design_Considerations,_Constraints,_and_Topologies.md)
--   [M2M - Topologies](M2M_-_Design_Topologies.md)
--   [Configuring and Programming M2M Systems](Configuring_and_Programming_M2M_Systems.md)
+-   [M2M - Route Modes (Normal and Direct)](<M2M_-_Route_Modes_(Normal_and_Direct).md>)
+-   [M2M - Design Considerations, Constraints, and Topologies](../Design-Constraints-Topology/index.md)
+-   [M2M - Topologies](../Design-Constraints-Topology/Design-Topologies/index.md)
+-   [Configuring and Programming M2M Systems](../Configuring-Programming/Configuring_and_Programming_M2M_Systems.md)

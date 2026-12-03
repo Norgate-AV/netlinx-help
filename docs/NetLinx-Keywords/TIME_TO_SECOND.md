@@ -27,11 +27,11 @@ Example:
 
 ```c linenums="1"
 CCHAR TimeStr[] = '9:30:08'
-```
 
 SINTEGER nSecond
 
 nSecond = TIME_TO_SECOND (TimeStr) // nSecond = 8
+```
 
 See Also
 

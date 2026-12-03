@@ -13,7 +13,7 @@ field within a [WC_DATA_RECORD](WC_DATA_RECORD.md) metadata or content.
 
 WC_DATA_FIELD structure fields:
 
-- ID – A [WIDECHAR](WIDECHAR.md) string containing a unique identifier for the
+- ID – A [WIDECHAR](../WIDECHAR.md) string containing a unique identifier for the
   field
 
 - TYPE – A string containing the field type.  Valid data field types are:
@@ -46,4 +46,4 @@ DATA_FORMAT_ISO8601
 
 See Also
 
-- [DATA_FIELD](DATA_FIELD.md)
+- [DATA_FIELD](../DATA_FIELD.md)

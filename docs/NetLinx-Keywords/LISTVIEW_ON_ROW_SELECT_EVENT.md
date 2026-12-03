@@ -21,84 +21,86 @@ The following code example illustrates how the LISTVIEW_ON_ROW_SELECT_EVENT
 Custom Event is used to retrieve two data fields ('name' and 'number') when a
 listview item is selected.
 
+```c linenums="1"
 // The custom event that is raised whenever a listview item is selected on the
 panel
 
-CUSTOM_EVENT\[dvTP,btnListview,LISTVIEW_ON_ROW_SELECT_EVENT\]
+CUSTOM_EVENT[dvTP,btnListview,LISTVIEW_ON_ROW_SELECT_EVENT]
 
 {
 
-   SLONG payloadId
+   SLONG payloadId
 
-   SLONG payloadType
+   SLONG payloadType
 
-   //just a char array to hold the data we want to use in the custom event.
+   //just a char array to hold the data we want to use in the custom event.
 
-   CHAR fields\[2\]\[16\]
+   CHAR fields[2][16]
 
-   //char variables to hold our data for "name" & "number"
+   //char variables to hold our data for "name" & "number"
 
-   CHAR name\[DATA_MAX_VALUE_LENGTH\]
+   CHAR name[DATA_MAX_VALUE_LENGTH]
 
-   CHAR number\[DATA_MAX_VALUE_LENGTH\]
+   CHAR number[DATA_MAX_VALUE_LENGTH]
 
-   //variable record, of type DATA_RECORD, to hold the record we retrieve from
+   //variable record, of type DATA_RECORD, to hold the record we retrieve from
 the custom event
 
-   DATA_RECORD record
+   DATA_RECORD record
 
-   // Get the data access ID from the custom event
+   // Get the data access ID from the custom event
 
-   // variable is payloadID - custom.value1 is predefined
+   // variable is payloadID - custom.value1 is predefined
 
-   payloadId = custom.value1
+   payloadId = custom.value1
 
-   // Get the data type from the custom event
+   // Get the data type from the custom event
 
-   // variable is payloadType - custom.value2 is predefined
+   // variable is payloadType - custom.value2 is predefined
 
-   payloadType = custom.value2
+   payloadType = custom.value2
 
-   if (payloadId \> 0 && payloadType == DATA_STRUCTURE_DATARECORD)
+   if (payloadId > 0 && payloadType == DATA_STRUCTURE_DATARECORD)
 
-   {
+   {
 
-   // Specify which fields we want to retrieve from the payload
+   // Specify which fields we want to retrieve from the payload
 
-   // (these are the IDs we defined earlier)
+   // (these are the IDs we defined earlier)
 
-   fields\[1\] = 'name'
+   fields[1] = 'name'
 
-   fields\[2\] = 'number'
+   fields[2] = 'number'
 
-   // Retrieve the record and get our requested fields
+   // Retrieve the record and get our requested fields
 
-   if (DATA_GET_EVENT_RECORD(dvTP, payloadId, fields, record) \> 0)
+   if (DATA_GET_EVENT_RECORD(dvTP, payloadId, fields, record) > 0)
 
-   {
+   {
 
-      // The record existed and contained our fields
+      // The record existed and contained our fields
 
-      // let's retrieve the values that we are interested in
+      // let's retrieve the values that we are interested in
 
-      name = record.content\[1\].value
+      name = record.content[1].value
 
-      number = record.content\[2\].value
+      number = record.content[2].value
 
-      // Send the name & number that was retrieved to the appropriate buttons &
+      // Send the name & number that was retrieved to the appropriate buttons &
 show the popup
 
-      SEND_COMMAND dvTP,"'^TXT-50,0,',name"
+      SEND_COMMAND dvTP,"'^TXT-50,0,',name"
 
-      SEND_COMMAND dvTP,"'^TXT-51,0,',number"
+      SEND_COMMAND dvTP,"'^TXT-51,0,',number"
 
-      SEND_COMMAND dvTP,"'^PPN-Calling'"
+      SEND_COMMAND dvTP,"'^PPN-Calling'"
 
-      }
+      }
 
-   }
+   }
 
 }
+```
 
 See Also
 

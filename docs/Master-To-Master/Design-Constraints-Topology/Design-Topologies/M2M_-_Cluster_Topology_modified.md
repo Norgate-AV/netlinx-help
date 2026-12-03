@@ -4,7 +4,7 @@ title: M2M - Cluster Topology modified
 
 # M2M - Cluster Topology modified
 
-Using [route mode direct](<M2M_-_Route_Modes_(Normal_and_Direct).htm>) with the appropriate topology
+Using [route mode direct](<../../Master-Routing/M2M_-_Route_Modes_(Normal_and_Direct).md>) with the appropriate topology
 helps to accomplish this goal because it is the most efficient routing method since it will reduce
 network traffic and master processing of messages. The figure below uses the
 [Cluster](M2M_-_Cluster_Topology.md) concept and direct mode to link specific masters, yet remain
@@ -50,8 +50,8 @@ interconnections!
 
 ## See Also
 
--   [M2M - Design Considerations, Constraints, and Topologies](M2M_-_Design_Considerations,_Constraints,_and_Topologies.md)
--   [M2M - Design Topologies](M2M_-_Design_Topologies.md)
+-   [M2M - Design Considerations, Constraints, and Topologies](../index.md)
+-   [M2M - Design Topologies](index.md)
 -   [M2M - Cascade Topology](M2M_-_Cascade_Topology.md)
 -   [M2M - Chain Topology](M2M_-_Chain_Topology.md)
 -   [M2M - Cluster Topology](M2M_-_Cluster_Topology.md)

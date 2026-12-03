@@ -4,7 +4,7 @@ title: Event Handlers
 
 # Event Handlers
 
-The NetLinx language provides a special program section called [DEFINE_EVENT](DEFINE_EVENT.md) to
+The NetLinx language provides a special program section called [DEFINE_EVENT](../../NetLinx-Keywords/Define-Keywords/DEFINE_EVENT.md) to
 define handlers for incoming events/notifications. These handlers are stored in an event table
 providing quick access to code that must be executed when an event is received. There are handlers
 to support five types of events:
@@ -19,7 +19,7 @@ to support five types of events:
     events are associated with a device only.
 -   [**Level events**](Level_Events.md) - are received as a result of a level change on a particular
     device.
--   [**Timeline events**](Timeline_Functions.md) - trigger events based on a sequence of times.
+-   [**Timeline events**](../Timelines/Timeline_Functions.md) - trigger events based on a sequence of times.
 
 !!! note
 
@@ -37,7 +37,7 @@ they are received. The steps in processing an event are:
     -   If no handler is found, go to step 2.
     -   If a handler is found, go to step 3.
 
-2.  Execute [MAINLINE](MAINLINE.md) to process the event (this is how the current NetLinx system
+2.  Execute [MAINLINE](../Mainline.md) to process the event (this is how the current NetLinx system
     processes events). Go to step 5.
 
 3.  Execute the code in the event handler(s) pertaining to the type of event received.
@@ -77,4 +77,4 @@ The Event Handler descriptions are:
 
 -   [Event Parameters](Event_Parameters.md)
 -   [Event Handler Keywords](Event_Handler_Keywords.md)
--   [TIMELINE Keywords](TIMELINE_Keywords.md)
+-   [TIMELINE Keywords](../Timelines/TIMELINE_Keywords.md)

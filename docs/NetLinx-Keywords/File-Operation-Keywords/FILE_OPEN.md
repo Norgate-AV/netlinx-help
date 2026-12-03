@@ -6,10 +6,12 @@ title: FILE_OPEN
 
 Opens a file for reading or writing. The syntax:
 
-SLONG FILE_OPEN (CHAR FilePath\[ \], LONG IOFlag)
+```c linenums="1"
+SLONG FILE_OPEN (CHAR FilePath[ ], LONG IOFlag)
+```
 
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 Parameters:
@@ -57,12 +59,12 @@ available.
 
 Example:
 
-```
+```c linenums="1"
 // Open MYFILE.TXT for reading
 
-```
 
 HFile = FILE_OPEN('MYFILE.TXT', FILE_READ_ONLY)
+```
 
 See Also
 

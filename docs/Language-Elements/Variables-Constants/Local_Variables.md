@@ -10,7 +10,7 @@ following subroutines, functions, conditionals, loops, waits, and so on.
 
 Local variables must be declared immediately after the opening brace of a block but before the first
 executable statement. To provide compatibility with the Axcess language, local variables may be
-declared right before the opening brace for [DEFINE_CALL](DEFINE_CALL.md) declarations only. For
+declared right before the opening brace for [DEFINE_CALL](../../NetLinx-Keywords/Define-Keywords/DEFINE_CALL.md) declarations only. For
 example, both formats shown below are legal in the NetLinx language:
 
 ```c linenums="1"
@@ -29,15 +29,15 @@ DEFINE_CALL 'My Subroutine' (INTEGER INT1)
 
 The scope of a local variable is restricted to the statement block in which it is declared. A local
 variable is either static or non-static, depending on whether it is declared as
-[LOCAL_VAR](LOCAL_VAR.md) or [STACK_VAR](STACK_VAR.md):
+[LOCAL_VAR](../../NetLinx-Keywords/LOCAL_VAR.md) or [STACK_VAR](../../NetLinx-Keywords/STACK_VAR.md):
 
--   The keyword [LOCAL_VAR](LOCAL_VAR.md) specifies a static variable. A static variable's value is
+-   The keyword [LOCAL_VAR](../../NetLinx-Keywords/LOCAL_VAR.md) specifies a static variable. A static variable's value is
     initialized the first time the statement block in which it is declared is executed and retained
     after execution of the statement block has finished.
--   The [STACK_VAR](STACK_VAR.md) keyword specifies a non-static variable. A non-static variable's
+-   The [STACK_VAR](../../NetLinx-Keywords/STACK_VAR.md) keyword specifies a non-static variable. A non-static variable's
     value is re-initialized every time the statement block in which it is declared is executed.
--   If neither the [LOCAL_VAR](LOCAL_VAR.md) nor the [STACK_VAR](STACK_VAR.md) keyword is specified,
-    [STACK_VAR](STACK_VAR.md) is assumed (default).
+-   If neither the [LOCAL_VAR](../../NetLinx-Keywords/LOCAL_VAR.md) nor the [STACK_VAR](../../NetLinx-Keywords/STACK_VAR.md) keyword is specified,
+    [STACK_VAR](../../NetLinx-Keywords/STACK_VAR.md) is assumed (default).
 
 _Example:_
 
@@ -50,8 +50,8 @@ IF (X > 10)
 }
 ```
 
-[LOCAL_VAR](LOCAL_VAR.md) and [STACK_VAR](STACK_VAR.md) can be used interchangeably in any statement
-block except for waits. Only [LOCAL_VAR](LOCAL_VAR.md) variables may be declared inside a wait
+[LOCAL_VAR](../../NetLinx-Keywords/LOCAL_VAR.md) and [STACK_VAR](../../NetLinx-Keywords/STACK_VAR.md) can be used interchangeably in any statement
+block except for waits. Only [LOCAL_VAR](../../NetLinx-Keywords/LOCAL_VAR.md) variables may be declared inside a wait
 block.
 
 _Example:_
@@ -117,12 +117,12 @@ The general form of the _non-static_ local variable declaration is:
 ```
 
 Since non-static local variables are allocated on the program stack (a block of memory reserved for
-allocation of temporary variables), the keywords [VOLATILE](VOLATILE.md),
-[PERSISTENT](PERSISTENT.md) and [CONSTANT](CONSTANT.md) do not apply.
+allocation of temporary variables), the keywords [VOLATILE](../../NetLinx-Keywords/VOLATILE.md),
+[PERSISTENT](../../NetLinx-Keywords/PERSISTENT.md) and [CONSTANT](../../NetLinx-Keywords/CONSTANT.md) do not apply.
 
 ## See Also
 
--   [Variables & Constants](Variables_&_Constants.md)
+-   [Variables & Constants](index.md)
 -   [Variables](Variables.md)
 -   [Global Variables](Global_Variables.md)
 -   [Persistent Variables](Persistent_Variables.md)

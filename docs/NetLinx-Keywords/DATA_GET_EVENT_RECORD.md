@@ -37,17 +37,16 @@ Example:
 CUSTOM_EVENT[dvTP,btnListview,LISTVIEW_ON_ROW_SELECT_EVENT]
 
 {
-```
 
 SLONG payloadID
 
 SLONG payloadType
 
-CHAR fields\[2\]\[16\]
+CHAR fields[2][16]
 
-CHAR name\[DATA_MAX_VALUE_LENGTH\]
+CHAR name[DATA_MAX_VALUE_LENGTH]
 
-CHAR number\[DATA_MAX_VALUE_LENGTH\]
+CHAR number[DATA_MAX_VALUE_LENGTH]
 
 DATA_RECORD record
 
@@ -63,52 +62,53 @@ Listview Buttons & Dynamic Data
 
 108 TPDesign5 - G5 Touch Panel Design/Programming
 
-if (payloadID \> 0 && payloadType == DATA_STRUCTURE_DATARECORD)
+if (payloadID > 0 && payloadType == DATA_STRUCTURE_DATARECORD)
 
 {
 
-  // Specify which fields we want to retrieve from the payload
+  // Specify which fields we want to retrieve from the payload
 
-  fields\[1\] = 'name'
+  fields[1] = 'name'
 
-  fields\[2\] = 'number'
+  fields[2] = 'number'
 
-  // Populate a record with the requested fields from the event
+  // Populate a record with the requested fields from the event
 
-  if (DATA_GET_EVENT_RECORD(dvTP, payloadID, fields, record) \> 0)
+  if (DATA_GET_EVENT_RECORD(dvTP, payloadID, fields, record) > 0)
 
-  {
+  {
 
-    // All is well so far so retrieve the values that we are
+    // All is well so far so retrieve the values that we are
 
-    // interested in from the selection that the user made on
+    // interested in from the selection that the user made on
 
-    // the panel.
+    // the panel.
 
-    name = record.content\[1\].value
+    name = record.content[1].value
 
-    number = record.content\[2\].value
+    number = record.content[2].value
 
-    // Put the name and number that was selected on a popup and
+    // Put the name and number that was selected on a popup and
 
-    // show the popup
+    // show the popup
 
-    SEND_COMMAND dvTP,"'^TXT-50,0,',name"
+    SEND_COMMAND dvTP,"'^TXT-50,0,',name"
 
-    SEND_COMMAND dvTP,"'^TXT-51,0,',number"
+    SEND_COMMAND dvTP,"'^TXT-51,0,',number"
 
-    SEND_COMMAND dvTP,"'^PPN-Calling'"
+    SEND_COMMAND dvTP,"'^PPN-Calling'"
 
-   }
+   }
 
-  }
+  }
 
 }
+```
 
 See Also
 
 - [DATA_RECORD](DATA_RECORD.md)
 - [DATA_ADD_RECORD](DATA_ADD_RECORD.md)
-- [WC_DATA_RECORD](WC_DATA_RECORD.md)
-- \_[WC_DATA_ADD_RECORD](WC_DATA_ADD_RECORD.md)
-- \_[WC_DATA_GET_EVENT_RECORD](WC_DATA_GET_EVENT_RECORD.md)
+- [WC_DATA_RECORD](Unicode-Keywords/WC_DATA_RECORD.md)
+- \_[WC_DATA_ADD_RECORD](Unicode-Keywords/WC_DATA_ADD_RECORD.md)
+- \_[WC_DATA_GET_EVENT_RECORD](Unicode-Keywords/WC_DATA_GET_EVENT_RECORD.md)

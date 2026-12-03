@@ -4,12 +4,12 @@ title: Combining and Uncombining Channels
 
 # Combining and Uncombining Channels
 
-The NetLinx functions [COMBINE_CHANNELS](COMBINE_CHANNELS.md) and
-[UNCOMBINE_CHANNELS](UNCOMBINE_CHANNELS.md) are used within events and mainline code to dynamically
+The NetLinx functions [COMBINE_CHANNELS](../NetLinx-Keywords/COMBINE_CHANNELS.md) and
+[UNCOMBINE_CHANNELS](../NetLinx-Keywords/UNCOMBINE_CHANNELS.md) are used within events and mainline code to dynamically
 change what levels are connected to each other.
 
-The 6 examples in the program below demonstrate the use of [COMBINE_CHANNELS](COMBINE_CHANNELS.md)
-and [UNCOMBINE_CHANNELS](UNCOMBINE_CHANNELS.md):
+The 6 examples in the program below demonstrate the use of [COMBINE_CHANNELS](../NetLinx-Keywords/COMBINE_CHANNELS.md)
+and [UNCOMBINE_CHANNELS](../NetLinx-Keywords/UNCOMBINE_CHANNELS.md):
 
 ```c linenums="1"
 PROGRAM_NAME='CombineChannelsExample'
@@ -50,7 +50,7 @@ BUTTON_EVENT[vdvControl,1] // this will work when the COMBINE_CHANNELS above is 
     }
 }
 
-// example of combining individual DEVCHANs to a virtual \[DEV,CHAN\] pair
+// example of combining individual DEVCHANs to a virtual [DEV,CHAN] pair
 DEFINE_VARIABLE
 DEVCHAN dc2[] = {{dvIO10,2},{dvREL10,2},{dvTP,2}}
 

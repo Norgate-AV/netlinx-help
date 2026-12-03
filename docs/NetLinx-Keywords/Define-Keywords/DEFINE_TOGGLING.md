@@ -4,7 +4,7 @@ title: DEFINE_TOGGLING
 
 # DEFINE_TOGGLING
 
-When a channel is defined as [mutually exclusive](DEFINE_MUTUALLY_EXCLUSIVE.md)
+When a channel is defined as [mutually exclusive](../DEFINE_MUTUALLY_EXCLUSIVE.md)
 and [latching](DEFINE_LATCHING.md), there is no way to turn off the channel
 without activating another.
 
@@ -18,44 +18,46 @@ that for a mutually exclusive latching button.
 In order to make a channel toggling, it must be defined as both mutually
 exclusive and toggling, as shown below:
 
+```c linenums="1"
 DEFINE_MUTUALLY_EXCLUSIVE
 
-(\[RELAY, SCREEN_UP\], \[RELAY, SCREEN_DOWN\])
+([RELAY, SCREEN_UP], [RELAY, SCREEN_DOWN])
 
- 
+
 
 DEFINE_TOGGLING
 
-\[RELAY, SCREEN_UP\]
+[RELAY, SCREEN_UP]
 
-\[RELAY, SCREEN_DOWN\]
+[RELAY, SCREEN_DOWN]
+```
 
 See Also
 
 - [DEFINE_LATCHING](DEFINE_LATCHING.md)
 
-- [DEFINE_MUTUALLY_EXCLUSIVE](DEFINE_MUTUALLY_EXCLUSIVE.md)
+- [DEFINE_MUTUALLY_EXCLUSIVE](../DEFINE_MUTUALLY_EXCLUSIVE.md)
 
-- [ON](ON.md)
+- [ON](../ON.md)
 
-- [OFF](OFF.md)
+- [OFF](../OFF.md)
 
-- [TOTAL_OFF](TOTAL_OFF.md)
+- [TOTAL_OFF](../TOTAL_OFF.md)
 
-- [PUSH_CHANNEL](PUSH_CHANNEL.md)
+- [PUSH_CHANNEL](../PUSH_CHANNEL.md)
 
-- [RELEASE_CHANNEL](RELEASE_CHANNEL.md)
+- [RELEASE_CHANNEL](../RELEASE_CHANNEL.md)
 
-- [PUSH_DEVCHAN](PUSH_DEVCHAN.md)
+- [PUSH_DEVCHAN](../PUSH_DEVCHAN.md)
 
-- [RELEASE_DEVCHAN](RELEASE_DEVCHAN.md)
+- [RELEASE_DEVCHAN](../RELEASE_DEVCHAN.md)
 
-- [PULSE](PULSE.md)
+- [PULSE](../PULSE.md)
 
-- [SET_VIRTUAL_CHANNEL_COUNT](SET_VIRTUAL_CHANNEL_COUNT.md)
+- [SET_VIRTUAL_CHANNEL_COUNT](../Set-Keywords/SET_VIRTUAL_CHANNEL_COUNT.md)
 
 &nbsp;
 
-- [COMBINE_CHANNELS](COMBINE_CHANNELS.md)
+- [COMBINE_CHANNELS](../COMBINE_CHANNELS.md)
 
-- [UNCOMBINE_CHANNELS](UNCOMBINE_CHANNELS.md)
+- [UNCOMBINE_CHANNELS](../UNCOMBINE_CHANNELS.md)

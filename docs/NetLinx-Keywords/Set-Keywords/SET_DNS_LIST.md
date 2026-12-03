@@ -17,8 +17,8 @@ SLONG SET_DNS_LIST(DEV Device,DNS_STRUCT DnsList )
 
 ```
 
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 Parameters:
@@ -32,17 +32,16 @@ Result:
 
 - -1 = specified device is invalid or is not online
 
-Note: See the [GET_DNS_LIST](GET_DNS_LIST.md) function for a description of the
+Note: See the [GET_DNS_LIST](../Get-Keywords/GET_DNS_LIST.md) function for a description of the
 DNS_STRUCT structure.
 
 Example:
 
-```
+```c linenums="1"
 DNS_STRUCT DnsList
 
-```
 
- 
+
 
 DnsList.DomainName = 'AMX.com'
 
@@ -52,14 +51,15 @@ DnsList.DNS2 = ''
 
 DnsList.DNS3 = ''
 
- 
+
 
 result = SET_DNS_LIST(0:1:0,DnsList) // set master’s list
+```
 
 See Also
 
 - [SET Keywords](SET_Keywords.md)
 
-- [GET_DNS_LIST](GET_DNS_LIST.md)
+- [GET_DNS_LIST](../Get-Keywords/GET_DNS_LIST.md)
 
-- [GET Keywords](GET_Keywords.md)
+- [GET Keywords](../Get-Keywords/GET_Keywords.md)

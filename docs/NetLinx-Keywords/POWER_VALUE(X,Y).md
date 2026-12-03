@@ -9,7 +9,9 @@ higher.
 
 Returns BASE raised to the power EXPONENT.
 
+```c linenums="1"
 POWER_VALUE(CONSTANT VARIANT BASE, CONSTANT VARIANT EXPONENT)
+```
 
 Where BASE and EXPONENT can be any intrinsic type (INTEGER, FLOAT,  DOUBLE,
 etc).
@@ -21,7 +23,7 @@ The following combinations are error conditions which will return 0:
 
 See Also
 
-- [EXP_VALUE(X)](<EXP_VALUE(X).htm>)
-- [LOG_VALUE(X)](<LOG_VALUE(X).htm>)
-- [LOG10_VALUE(X)](<LOG10_VALUE(X).htm>)
-- [SQRT_VALUE(X)](<SQRT_VALUE(X).htm>)
+- [EXP_VALUE(X)](<EXP_VALUE(X).md>)
+- [LOG_VALUE(X)](<LOG_VALUE(X).md>)
+- [LOG10_VALUE(X)](<LOG10_VALUE(X).md>)
+- [SQRT_VALUE(X)](<SQRT_VALUE(X).md>)

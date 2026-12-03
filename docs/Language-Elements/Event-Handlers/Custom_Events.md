@@ -26,28 +26,28 @@ The following table lists the information contained in Custom events:
 
 | Property Name             | Type                  | Description                                                               |
 | ------------------------- | --------------------- | ------------------------------------------------------------------------- |
-| `Custom.Device`           | [DEV](DEV.md)         | Device                                                                    |
-| `Custom.Device.Number`    | [INTEGER](INTEGER.md) | Device number                                                             |
-| `Custom.Device.Port`      | [INTEGER](INTEGER.md) | Device port                                                               |
-| `Custom.Device.System`    | [INTEGER](INTEGER.md) | System number                                                             |
-| `Custom.ID`               | [INTEGER](INTEGER.md) | The ID of the custom event as defined by the device                       |
-| `Custom.Type`             | [INTEGER](INTEGER.md) | The TYPE of the custom event as defined by the device                     |
-| `Custom.Flag`             | [INTEGER](INTEGER.md) | A flag associated with the event                                          |
-| `Custom.Value1`           | [SLONG](SLONG.md)     | The first value associated with the event                                 |
-| `Custom.Value2`           | [SLONG](SLONG.md)     | The second value associated with the event                                |
-| `Custom.Value3`           | [SLONG](SLONG.md)     | The third value associated with the event                                 |
-| `Custom.Text`             | [CHAR[]](CHAR.htm)    | Text associated with the event                                            |
-| `Custom.Encode`           | [CHAR[]](CHAR.htm)    | A string encoded with VARIABLE_TO_STRING encoding for complex data types. |
-| `Custom.SourceDev`        | [DEV](DEV.md)         | Source device of custom event                                             |
-| `Custom.SourceDev.Number` | [INTEGER](INTEGER.md) | Source device number                                                      |
-| `Custom.SourceDev.Port`   | [INTEGER](INTEGER.md) | Source device port                                                        |
-| `Custom.SourceDev.System` | [INTEGER](INTEGER.md) | Source device system.                                                     |
+| `Custom.Device`           | [DEV](../../NetLinx-Keywords/DEV.md)         | Device                                                                    |
+| `Custom.Device.Number`    | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | Device number                                                             |
+| `Custom.Device.Port`      | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | Device port                                                               |
+| `Custom.Device.System`    | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | System number                                                             |
+| `Custom.ID`               | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | The ID of the custom event as defined by the device                       |
+| `Custom.Type`             | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | The TYPE of the custom event as defined by the device                     |
+| `Custom.Flag`             | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | A flag associated with the event                                          |
+| `Custom.Value1`           | [SLONG](../../NetLinx-Keywords/SLONG.md)     | The first value associated with the event                                 |
+| `Custom.Value2`           | [SLONG](../../NetLinx-Keywords/SLONG.md)     | The second value associated with the event                                |
+| `Custom.Value3`           | [SLONG](../../NetLinx-Keywords/SLONG.md)     | The third value associated with the event                                 |
+| `Custom.Text`             | [CHAR[]](../../NetLinx-Keywords/CHAR.md)    | Text associated with the event                                            |
+| `Custom.Encode`           | [CHAR[]](../../NetLinx-Keywords/CHAR.md)    | A string encoded with VARIABLE_TO_STRING encoding for complex data types. |
+| `Custom.SourceDev`        | [DEV](../../NetLinx-Keywords/DEV.md)         | Source device of custom event                                             |
+| `Custom.SourceDev.Number` | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | Source device number                                                      |
+| `Custom.SourceDev.Port`   | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | Source device port                                                        |
+| `Custom.SourceDev.System` | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | Source device system.                                                     |
 
-If the event handler is specified using an array for [DEV](DEV.md), [INTEGER](INTEGER.md[), or a
-[DEVCHAN](DEVCHAN.md) array, [GET_LAST](GET_LAST.md) can determine which index in the array caused
+If the event handler is specified using an array for [DEV](../../NetLinx-Keywords/DEV.md), [INTEGER](../../NetLinx-Keywords/INTEGER.md), or a
+[DEVCHAN](../../NetLinx-Keywords/DEVCHAN.md) array, [GET_LAST](../../NetLinx-Keywords/Get-Keywords/GET_LAST.md) can determine which index in the array caused
 the event to run.
 
 ## See Also
 
--   [Event Handlers](Event_Handlers.md)
+-   [Event Handlers](index.md)
 -   [Event Parameters](Event_Parameters.md)

@@ -18,7 +18,9 @@ since a virtual device is not an actual physical device, the primary device
 cannot be taken off-line or be removed from the system. An example of virtual
 devices is shown below:
 
+```c linenums="1"
 COMBINE_DEVICES (VIRTUAL1, TP1, TP2, TP3)
+```
 
 The example above combines the three touch panel devices: TP1, TP2 and TP3.
 Whenever an input change occurs on any of the three devices, NetLinx detects the
@@ -38,9 +40,11 @@ Any input events for any device in the array will appear to the program as
 coming from the virtual device. Output changes directed to the virtual device or
 any device in the array is sent to all devices in the array.
 
+```c linenums="1"
 COMBINE_DEVICES
 
 (VIRTUAL1, DEV [])
+```
 
 An advantage of using a device array is that the array can be manipulated at
 run-time to add or remove devices. A device that is added to the array is
@@ -57,4 +61,4 @@ See Also
 
 - [Combine & Uncombine Keywords](COMBINE_&_UNCOMBINE_Keywords.md)
 - [UNCOMBINE_DEVICES](UNCOMBINE_DEVICES.md)
-- [Combining and Uncombining Devices](Combining_and_Uncombining_Devices.md)
+- [Combining and Uncombining Devices](../Combining-Devices-Levels-Channels/Combining_and_Uncombining_Devices.md)

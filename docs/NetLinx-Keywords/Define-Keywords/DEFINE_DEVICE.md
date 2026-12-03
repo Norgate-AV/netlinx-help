@@ -22,10 +22,9 @@ to \$8FFF
 
 Example:
 
-```
+```c linenums="1"
 DEFINE_DEVICE
 
-```
 
 TP1 = 128:1:0 // device number = 128, port = 1, system = 0
 
@@ -33,20 +32,21 @@ TP2 = 129:1:0 // device number = 128, port = 1, system = 0
 
 TP3 = 130:1:0 // device number = 128, port = 1, system = 0
 
- 
+
 
 VCR1 = 10:1:0 // device number = 10, port = 1, system = 0
 
 VCR2 = 11:1:0 // device number = 10, port = 1, system = 0
+```
 
 See Also
 
 - [DEFINE Keywords](DEFINE_Keywords.md)
 
-- [DEVICE_ID](DEVICE_ID.md)
+- [DEVICE_ID](../DEVICE_ID.md)
 
-- [DEVICE_ID_STRING](DEVICE_ID_STRING.md)
+- [DEVICE_ID_STRING](../DEVICE_ID_STRING.md)
 
-- [DEVICE_INFO](DEVICE_INFO.md)
+- [DEVICE_INFO](../DEVICE_INFO.md)
 
-- [SYSTEM_NUMBER](SYSTEM_NUMBER.md)
+- [SYSTEM_NUMBER](../SYSTEM_NUMBER.md)

@@ -8,7 +8,9 @@ Sets the current log level for the program.  All subsequent logs at the
 specified level or lower will cause a log message out the NetLinx master’s
 logging facilities.  
 
+```c linenums="1"
 SET_LOG_LEVEL(CONSTANT INTEGER LEVEL)
+```
 
 The four valid log levels are:
 
@@ -22,6 +24,6 @@ The four valid log levels are:
 
 See Also
 
-- [GET_LOG_LEVEL](GET_LOG_LEVEL.md)
+- [GET_LOG_LEVEL](../Get-Keywords/GET_LOG_LEVEL.md)
 
 - AMX_LOG

@@ -10,11 +10,11 @@ into the specified TIMESERVER array.
 Syntax:
 
 ```
-CLKMGR_GET_TIMESERVERS ( CLKMGR_TIMESERVER_STRUCT T\[\])
+CLKMGR_GET_TIMESERVERS ( CLKMGR_TIMESERVER_STRUCT T[])
 
 ```
 
-The function returns a negative [SLONG](SLONG.md) value if it encounters an
+The function returns a negative [SLONG](../SLONG.md) value if it encounters an
 error, otherwise the return value is set to the number of records populated into
 the CLKMGR_TIMESERVER_STRUCT array.
 

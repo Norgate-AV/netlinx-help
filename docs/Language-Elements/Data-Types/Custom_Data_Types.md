@@ -4,7 +4,7 @@ title: Custom Data Types
 
 # Custom Data Types
 
-Custom data types such as structures and classes are defined in the [DEFINE_TYPE](DEFINE_TYPE.md)
+Custom data types such as structures and classes are defined in the [DEFINE_TYPE](../../NetLinx-Keywords/Define-Keywords/DEFINE_TYPE.md)
 section.
 
 Example:

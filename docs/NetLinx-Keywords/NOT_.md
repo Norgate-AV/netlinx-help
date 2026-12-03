@@ -11,11 +11,11 @@ Note: The symbol ! is equivalent to NOT.
 Example:
 
 ```c linenums="1"
-IF (NOT (X \> 10))
+IF (NOT (X > 10))
 
 {
 
- // statements to execute if X \<= 10
+ // statements to execute if X <= 10
 
 }
 ```

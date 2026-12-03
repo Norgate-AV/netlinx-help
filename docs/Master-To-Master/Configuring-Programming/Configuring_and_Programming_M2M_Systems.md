@@ -35,21 +35,21 @@ normally regardless of the source of the original control message/function.
 ## M2M - Design Consideration and Constraints
 
 In order to reference devices of other NetLinx systems, the devices MUST be
-defined in the [DEFINE_DEVICE](DEFINE_DEVICE.md) section of the NetLinx program.
+defined in the [DEFINE_DEVICE](../../NetLinx-Keywords/Define-Keywords/DEFINE_DEVICE.md) section of the NetLinx program.
 
 Conversely, only devices that are necessary should be placed in the
 DEFINE_DEVICE section to avoid any unnecessary network traffic between NetLinx
 masters.
 
-- [DEFINE_LATCHING](DEFINE_LATCHING.md): A remote device’s channel is not
+- [DEFINE_LATCHING](../../NetLinx-Keywords/Define-Keywords/DEFINE_LATCHING.md): A remote device’s channel is not
   allowed in the DEFINE_LATCHING section.
-- [DEFINE_MUTUALLY_EXCLUSIVE](DEFINE_MUTUALLY_EXCLUSIVE.md): A remote device’s
+- [DEFINE_MUTUALLY_EXCLUSIVE](../../NetLinx-Keywords/DEFINE_MUTUALLY_EXCLUSIVE.md): A remote device’s
   channel is not allowed in the DEFINE_MUTUALLY_EXCLUSIVE section.
-- [DEFINE_TOGGLING](DEFINE_TOGGLING.md): A remote device’s channel is not
+- [DEFINE_TOGGLING](../../NetLinx-Keywords/Define-Keywords/DEFINE_TOGGLING.md): A remote device’s channel is not
   allowed in the DEFINE_TOGGLING section.
-- The proper way to modify a channel’s behavior is to use [ON](ON.md)/
-  [OFF](OFF.md)/ [TO](TO.md)/ [PULSE](PULSE.md)!
-- [DEFINE_MODULE](DEFINE_MODULE.md): As a guideline the best practice is to run
+- The proper way to modify a channel’s behavior is to use [ON](../../NetLinx-Keywords/ON.md)/
+  [OFF](../../NetLinx-Keywords/OFF.md)/ [TO](../../NetLinx-Keywords/TO.md)/ [PULSE](../../NetLinx-Keywords/PULSE.md)!
+- [DEFINE_MODULE](../../NetLinx-Keywords/Define-Keywords/DEFINE_MODULE.md): As a guideline the best practice is to run
   a UI module on the master that the touch panel or keypad is connected to, and
   to run the COMM module on the master that the device is connected to. This
   practice should limit the number of messages across the network as the amount

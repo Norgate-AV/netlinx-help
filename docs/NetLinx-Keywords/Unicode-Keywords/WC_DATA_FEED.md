@@ -9,7 +9,7 @@ Instruction Manual** for a detailed description of format and usage of the
 WC_DATA_FEED structure._
 
 The WC_DATA_FEED structure contains information describing a
-[WIDECHAR](WIDECHAR.md) Listview Dynamic Data feed.
+[WIDECHAR](../WIDECHAR.md) Listview Dynamic Data feed.
 
 WC_DATA_FEED structure fields:
 
@@ -26,12 +26,12 @@ See Also
 
 - \_[WC_DATA_CREATE_FEED](WC_DATA_CREATE_FEED.md)
 
-- [DATA_FEED](DATA_FEED.md)
+- [DATA_FEED](../DATA_FEED.md)
 
-- [DATA_CREATE_FEED](DATA_CREATE_FEED.md)
+- [DATA_CREATE_FEED](../DATA_CREATE_FEED.md)
 
-- [DATA_DELETE_FEED](DATA_DELETE_FEED.md)
+- [DATA_DELETE_FEED](../DATA_DELETE_FEED.md)
 
-- [DATA_PUBLISH_FEED](DATA_PUBLISH_FEED.md)
+- [DATA_PUBLISH_FEED](../DATA_PUBLISH_FEED.md)
 
-- [DATA_GET_PUBLISHED_FEED](DATA_GET_PUBLISHED_FEED.md)
+- [DATA_GET_PUBLISHED_FEED](../DATA_GET_PUBLISHED_FEED.md)

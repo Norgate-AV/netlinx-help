@@ -11,6 +11,7 @@ change.
 Individual fields of this DEVCHAN structure can be accessed using dot-operator
 syntax, as shown below:
 
+```c linenums="1"
 RELEASE_DEVCHAN.Device
 
 RELEASE_DEVCHAN.Device.Number
@@ -20,15 +21,16 @@ RELEASE_DEVCHAN.Device.Port
 RELEASE_DEVCHAN.Device.System
 
 RELEASE_DEVCHAN.Channel.
+```
 
 - These fields remain valid for one pass through mainline.
 - All fields equal to zero is the inactive state of this variable.
 
 See Also
 
-- [DEFINE_LATCHING](DEFINE_LATCHING.md)
+- [DEFINE_LATCHING](Define-Keywords/DEFINE_LATCHING.md)
 - [DEFINE_MUTUALLY_EXCLUSIVE](DEFINE_MUTUALLY_EXCLUSIVE.md)
-- [DEFINE_TOGGLING](DEFINE_TOGGLING.md)
+- [DEFINE_TOGGLING](Define-Keywords/DEFINE_TOGGLING.md)
 - [ON](ON.md)
 - [OFF](OFF.md)
 - [TOTAL_OFF](TOTAL_OFF.md)
@@ -40,6 +42,6 @@ See Also
 - [RELEASE_DEVICE](RELEASE_DEVICE.md)
 - [RELEASE_CHANNEL](RELEASE_CHANNEL.md)
 - [PULSE](PULSE.md)
-- [SET_VIRTUAL_CHANNEL_COUNT](SET_VIRTUAL_CHANNEL_COUNT.md)
+- [SET_VIRTUAL_CHANNEL_COUNT](Set-Keywords/SET_VIRTUAL_CHANNEL_COUNT.md)
 - [COMBINE_CHANNELS](COMBINE_CHANNELS.md)
 - [UNCOMBINE_CHANNELS](UNCOMBINE_CHANNELS.md)

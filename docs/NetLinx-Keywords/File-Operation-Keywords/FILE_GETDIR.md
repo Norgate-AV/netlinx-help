@@ -9,12 +9,12 @@ Returns the current working directory.
 Syntax:
 
 ```
-SLONG FILE_GETDIR (CHAR DirPath\[ \])
+SLONG FILE_GETDIR (CHAR DirPath[ ])
 
 ```
 
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 Parameters:
@@ -29,12 +29,12 @@ Result:
 
 Example:
 
-```
-CHAR Buffer\[256\]
+```c linenums="1"
+CHAR Buffer[256]
 
-```
 
 Result = FILE_GETDIR (Buffer)
+```
 
 See Also
 

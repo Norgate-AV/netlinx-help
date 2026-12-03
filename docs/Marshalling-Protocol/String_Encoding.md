@@ -7,7 +7,7 @@ title: String Encoding
 NetLinx has no native string type, but since it is a common type the encoding/decoding of the string
 data will be logically handled so the XML remains concise.
 
-[CHAR](CHAR.md) arrays will be encoded/decoded as string type, printable ASCII characters appear as
+[CHAR](../NetLinx-Keywords/CHAR.md) arrays will be encoded/decoded as string type, printable ASCII characters appear as
 ASCII, and non-printable characters appear as escaped decimal or hex code, &#<decimal code>; or
 &#x<hex code>;.
 

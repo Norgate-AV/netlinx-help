@@ -11,7 +11,7 @@ A \<CR\>\<LF\> character pair is automatically appended to the end of the line.
 Syntax:
 
 ```
-SLONG FILE_WRITE_LINE (LONG HFile, WIDECHAR Line\[ \], LONG LineLen)
+SLONG FILE_WRITE_LINE (LONG HFile, WIDECHAR Line[ ], LONG LineLen)
 
 ```
 
@@ -37,17 +37,17 @@ Result:
 
 Example:
 
-```
-WIDECHAR wcLine\[80\]
+```c linenums="1"
+WIDECHAR wcLine[80]
 
-```
 
 Result = FILE_WRITE_LINE (HFile, wcLine, 80)
+```
 
 See Also
 
 - [WC_FILE_READ_LINE](WC_FILE_READ_LINE.md)
 
-- [Reading and Writing to Files](Reading_and_Writing_to_Files.md)
+- [Reading and Writing to Files](../../Unicode/Reading_and_Writing_to_Files.md)
 
 - [Unicode Keywords](Unicode_Keywords.md)

@@ -12,7 +12,7 @@ A millisecond ( mS) represents one one-thousandth of a second.
 Syntax:
 
 ```
-CHARDM-\<time in 1 millisecond increments\>
+CHARDM-<time in 1 millisecond increments>
 
 ```
 

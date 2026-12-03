@@ -32,8 +32,8 @@ The NetLinx language supports the following GET keywords:
 
 - [GET_UNIQUE_ID](GET_UNIQUE_ID.md)
 
-- [GET_URL_LIST](GET_URL_LIST.md)
+- [GET_URL_LIST](../IP-Keywords/GET_URL_LIST.md)
 
 See Also
 
-- [SET Keywords](SET_Keywords.md)
+- [SET Keywords](../Set-Keywords/SET_Keywords.md)

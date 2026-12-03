@@ -15,6 +15,7 @@ user defined long constant.
 
 Example:   
 
+```c linenums="1"
 DEFINE_VARIABLE
 
 CONSTANT LONG TimelineID_1 = 1
@@ -25,7 +26,7 @@ CONSTANT LONG TimelineID_3 = 3
 
 CONSTANT LONG TimelineID_4 = 4
 
-LONG TimeArray\[4\] =
+LONG TimeArray[4] =
 
 {
 
@@ -35,7 +36,7 @@ LONG TimeArray\[4\] =
 
 3000, // 3 seconds
 
-4000  // 4 seconds
+4000  // 4 seconds
 
 }
 
@@ -57,7 +58,7 @@ DEFINE_EVENT
 
 // typical TIMELINE_EVENT statement
 
-TIMELINE_EVENT\[TimelineID_1\] // capture all events for Timeline 1
+TIMELINE_EVENT[TimelineID_1] // capture all events for Timeline 1
 
 {
 
@@ -68,11 +69,11 @@ SEND_STRING 0,"'TL ID = ', itoa(timeline.id),', sequence =
 
 // example of "stacked" TIMELINE_EVENT statements
 
-TIMELINE_EVENT\[TimelineID_2\] // capture all events for Timeline 2
+TIMELINE_EVENT[TimelineID_2] // capture all events for Timeline 2
 
-TIMELINE_EVENT\[TimelineID_3\] // capture all events for Timeline 3
+TIMELINE_EVENT[TimelineID_3] // capture all events for Timeline 3
 
-TIMELINE_EVENT\[TimelineID_4\] // capture all events for Timeline 4
+TIMELINE_EVENT[TimelineID_4] // capture all events for Timeline 4
 
 {
 
@@ -82,11 +83,12 @@ SEND_STRING 0,"'TL ID = ', itoa(timeline.id),', sequence =
 }
 
 // end
+```
 
 See Also
 
-- [Timeline Functions](Timeline_Functions.md)
+- [Timeline Functions](../../Language-Elements/Timelines/Timeline_Functions.md)
 
-- [TIMELINE example](TIMELINE_example.md)
+- [TIMELINE example](../../Language-Elements/Timelines/TIMELINE_example.md)
 
 - [TIMELINE Keywords](TIMELINE_Keywords.md)

@@ -10,20 +10,20 @@ The NetLinx language supports the following Date Type keywords:
 
 Intrinsic:
 
--   [CHAR](CHAR.md)
--   [DOUBLE](DOUBLE.md)
--   [FLOAT](FLOAT.md)
--   [INTEGER](INTEGER.md)
--   [LONG](LONG.md)
--   [SINTEGER](SINTEGER.md)
--   [SLONG](SLONG.md)
--   [WIDECHAR](WIDECHAR.md)
+-   [CHAR](../../NetLinx-Keywords/CHAR.md)
+-   [DOUBLE](../../NetLinx-Keywords/DOUBLE.md)
+-   [FLOAT](../../NetLinx-Keywords/FLOAT.md)
+-   [INTEGER](../../NetLinx-Keywords/INTEGER.md)
+-   [LONG](../../NetLinx-Keywords/LONG.md)
+-   [SINTEGER](../../NetLinx-Keywords/SINTEGER.md)
+-   [SLONG](../../NetLinx-Keywords/SLONG.md)
+-   [WIDECHAR](../../NetLinx-Keywords/WIDECHAR.md)
 
 Structured:
 
--   [DEV](DEV.md)
--   [DEVCHAN](DEVCHAN.md)
--   [DEVLEV](DEVLEV.md)
+-   [DEV](../../NetLinx-Keywords/DEV.md)
+-   [DEVCHAN](../../NetLinx-Keywords/DEVCHAN.md)
+-   [DEVLEV](../../NetLinx-Keywords/DEVLEV.md)
 
 ## See Also
 

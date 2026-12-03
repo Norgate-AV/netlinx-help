@@ -11,10 +11,10 @@ When the program references one of these devices, all other combined devices arr
 referenced.
 
 In the Axcess language, device combine operations are done in the
-[DEFINE_COMBINE](DEFINE_COMBINE.md) section of the code, and can produce mixed results (any time one
-or more panels are dropped off-line). NetLinx recognizes the [DEFINE_COMBINE](DEFINE_COMBINE.md)
+[DEFINE_COMBINE](../NetLinx-Keywords/Define-Keywords/DEFINE_COMBINE.md) section of the code, and can produce mixed results (any time one
+or more panels are dropped off-line). NetLinx recognizes the [DEFINE_COMBINE](../NetLinx-Keywords/Define-Keywords/DEFINE_COMBINE.md)
 section, and it operates as it did in Axcess. However, in NetLinx, once the
-[DEFINE_COMBINE](DEFINE_COMBINE.md) section has been compiled it remains static.
+[DEFINE_COMBINE](../NetLinx-Keywords/Define-Keywords/DEFINE_COMBINE.md) section has been compiled it remains static.
 
 The NetLinx language further addresses the issues surrounding combining panels (and their associated
 channels and levels), and allows you to combine and uncombine panels on the fly. The primary
@@ -22,20 +22,20 @@ difference between the way that the Axcess and NetLinx languages handles combine
 NetLinx utilizes the concept of the _virtual device_. A virtual device is a device that does not
 physically exist but merely represents one or more devices.
 
-In addition to [virtual devices](Virtual_Devices.md) and [device arrays](Device_Arrays.md), the
+In addition to [virtual devices](Virtual_Devices.md) and [device arrays](../Language-Elements/Identifiers/Device_Arrays.md), the
 NetLinx language contains several keywords for combine and uncombine operations:
 
 The Keywords used to **Combine** Devices, Levels and Channels are:
 
--   [COMBINE_CHANNELS](COMBINE_CHANNELS.md)
--   [COMBINE_DEVICES](COMBINE_DEVICES.md)
--   [COMBINE_LEVELS](COMBINE_LEVELS.md)
+-   [COMBINE_CHANNELS](../NetLinx-Keywords/COMBINE_CHANNELS.md)
+-   [COMBINE_DEVICES](../NetLinx-Keywords/COMBINE_DEVICES.md)
+-   [COMBINE_LEVELS](../NetLinx-Keywords/COMBINE_LEVELS.md)
 
 The Keywords used to **Uncombine** Devices, Levels and Channels are:
 
--   [UNCOMBINE_CHANNELS](UNCOMBINE_CHANNELS.md)
--   [UNCOMBINE_DEVICES](UNCOMBINE_DEVICES.md)
--   [UNCOMBINE_LEVELS](UNCOMBINE_LEVELS.md)
+-   [UNCOMBINE_CHANNELS](../NetLinx-Keywords/UNCOMBINE_CHANNELS.md)
+-   [UNCOMBINE_DEVICES](../NetLinx-Keywords/UNCOMBINE_DEVICES.md)
+-   [UNCOMBINE_LEVELS](../NetLinx-Keywords/UNCOMBINE_LEVELS.md)
 
 !!! notes
 

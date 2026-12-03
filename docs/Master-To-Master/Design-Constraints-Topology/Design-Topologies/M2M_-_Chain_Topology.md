@@ -47,8 +47,8 @@ interconnections!
 
 ## See Also
 
--   [M2M - Design Considerations, Constraints, and Topologies](M2M_-_Design_Considerations,_Constraints,_and_Topologies.md)
--   [M2M - Design Topologies](M2M_-_Design_Topologies.md)
+-   [M2M - Design Considerations, Constraints, and Topologies](../index.md)
+-   [M2M - Design Topologies](index.md)
 -   [M2M - Cascade Topology](M2M_-_Cascade_Topology.md)
 -   [M2M - Cluster Topology](M2M_-_Cluster_Topology.md)
 -   [M2M - Cluster Topology modified](M2M_-_Cluster_Topology_modified.md)

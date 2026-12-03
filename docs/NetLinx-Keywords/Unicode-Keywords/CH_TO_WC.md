@@ -4,13 +4,13 @@ title: CH_TO_WC
 
 # CH_TO_WC
 
-This keyword converts a [CHAR](CHAR.md) array to a [WIDECHAR](WIDECHAR.md)
+This keyword converts a [CHAR](../CHAR.md) array to a [WIDECHAR](../WIDECHAR.md)
 array.
 
 Syntax:
 
 ```
-WIDECHAR\[\] CH_TO_WC(CHAR STRING\[\])
+WIDECHAR[] CH_TO_WC(CHAR STRING[])
 
 ```
 
@@ -22,42 +22,44 @@ Result:
 
 A WIDECHAR array containing the values from the CHAR array.
 
-WIDECHAR wcData\[\] = CH_TO_WC('ASCII')
+```c linenums="1"
+WIDECHAR wcData[] = CH_TO_WC('ASCII')
+```
 
 See Also
 
-- [ATOI](ATOI.md)
+- [ATOI](../ATOI.md)
 
-- [ATOL](ATOL.md)
+- [ATOL](../ATOL.md)
 
-- [ITOA](ITOA.md)
+- [ITOA](../ITOA.md)
 
-- [ATOF](ATOF.md)
+- [ATOF](../ATOF.md)
 
-- [FTOA](FTOA.md)
+- [FTOA](../FTOA.md)
 
-- [ITOHEX](ITOHEX.md)
+- [ITOHEX](../ITOHEX.md)
 
-- [HEXTOI](HEXTOI.md)
+- [HEXTOI](../HEXTOI.md)
 
 - [WC_TO_CH](WC_TO_CH.md)
 
-- [RAW_BE](RAW_BE.md)
+- [RAW_BE](../RAW_BE.md)
 
-- [RAW_LE](RAW_LE.md)
+- [RAW_LE](../RAW_LE.md)
 
-- [STRING_TO_VARIABLE](STRING_TO_VARIABLE.md)
+- [STRING_TO_VARIABLE](../STRING_TO_VARIABLE.md)
 
-- [VARIABLE_TO_STRING](VARIABLE_TO_STRING.md)
+- [VARIABLE_TO_STRING](../VARIABLE_TO_STRING.md)
 
-- [LENGTH_VARIABLE_TO_STRING](LENGTH_VARIABLE_TO_STRING.md)
+- [LENGTH_VARIABLE_TO_STRING](../LENGTH_VARIABLE_TO_STRING.md)
 
-- [LENGTH_VARIABLE_TO_XML](LENGTH_VARIABLE_TO_XML.md)
+- [LENGTH_VARIABLE_TO_XML](../LENGTH_VARIABLE_TO_XML.md)
 
-- [XML_TO_VARIABLE](XML_TO_VARIABLE.md)
+- [XML_TO_VARIABLE](../XML_TO_VARIABLE.md)
 
-- [VARIABLE_TO_XML](VARIABLE_TO_XML.md)
+- [VARIABLE_TO_XML](../VARIABLE_TO_XML.md)
 
-- [FORMAT](FORMAT.md)
+- [FORMAT](../FORMAT.md)
 
-- [Intrinsic Data Types](Intrinsic_Data_Types.md)
+- [Intrinsic Data Types](../../Language-Elements/Data-Types/Intrinsic_Data_Types.md)

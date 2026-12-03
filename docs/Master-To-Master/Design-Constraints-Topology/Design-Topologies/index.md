@@ -8,7 +8,7 @@ The goal when using M2M is to minimize the amount of traffic between masters
 while providing the required functionality.
 
 The following topics describe the various topologies that can be utilized in
-[M2M](<Master-To-Master_(M2M).htm>) systems:
+[M2M](../../index.md) systems:
 
 - [M2M - Cascade Topology](M2M_-_Cascade_Topology.md)
 
@@ -39,6 +39,6 @@ topology of the interconnections!
 
 See Also
 
-- [M2M - Design Considerations, Constraints, and Topologies](M2M_-_Design_Considerations,_Constraints,_and_Topologies.md)
+- [M2M - Design Considerations, Constraints, and Topologies](../index.md)
 
-- [M2M - Master Routing](M2M_-_Master_Routing.md)
+- [M2M - Master Routing](../../Master-Routing/M2M_-_Master_Routing.md)

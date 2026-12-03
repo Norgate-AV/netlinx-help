@@ -6,14 +6,14 @@ title: Persistent Variables
 
 Persistent variables are NetLinx program variables that maintain their value between updates to the
 NetLinx program. The user can define a variable to be persistent using the
-[PERSISTENT](PERSISTENT.md) storage modifier as show below:
+[PERSISTENT](../../NetLinx-Keywords/PERSISTENT.md) storage modifier as show below:
 
 ```c linenums="1"
 PERSISTENT CHAR cMyString[100]
 ```
 
 All persistent variables are automatically non-volatile. It is not legal to define a variable as
-[VOLATILE](VOLATILE.md) and [PERSISTENT](PERSISTENT.md).
+[VOLATILE](../../NetLinx-Keywords/VOLATILE.md) and [PERSISTENT](../../NetLinx-Keywords/PERSISTENT.md).
 
 When a NetLinx program has a persistent variable declared, subsequent downloads of new NetLinx
 programs containing the same persistent variable will retain the variable settings. By default,
@@ -46,11 +46,11 @@ new persistent variable will not be set with the old variable's value.
 !!! note
 
     <!-- markdownlint-disable-line -->
-    Persistent Variables do not work in [Modules](NetLinx_Modules_Advanced_Programmers_.md).
+    Persistent Variables do not work in [Modules](../../NetLinx-Modules/index.md).
 
 ## See Also
 
--   [Variables & Constants](Variables_&_Constants.md)
+-   [Variables & Constants](index.md)
 -   [Variables](Variables.md)
 -   [Local Variables](Local_Variables.md)
 -   [Global Variables](Global_Variables.md)

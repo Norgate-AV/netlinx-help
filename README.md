@@ -1,8 +1,26 @@
 # NetLinx Help
 
-An modern online version of the NetLinx Help reference.
+A web-based version of the NetLinx Language Help reference.
 
-If something is missing, incomplete or incorrect, please feel free to submit a pull request.
+## Run locally
+
+Install [uv](https://docs.astral.sh/uv/), then run:
+
+```sh
+uv sync --locked
+uv run mkdocs serve
+```
+
+Open the address printed by MkDocs. To check the site without publishing:
+
+```sh
+uv run mkdocs build --strict
+```
+
+The navigation follows the table of contents in `assets/NetLinx-Keywords.chm`.
+The original help reference identifies its last update as 25 October 2016.
+`assets/Standard_NetLinx_API.chm` is a separate reference and is not included in
+this site.
 
 ## LICENSE
 

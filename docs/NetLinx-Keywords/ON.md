@@ -12,11 +12,11 @@ Syntax:
 
 ```c linenums="1"
 ON[DEVICE,CHANNEL]
+
+ON[DEVCHAN[]]
+
+ON[Variable]
 ```
-
-ON\[DEVCHAN[]\]
-
-ON\[Variable\]
 
 Parameters:
 
@@ -38,13 +38,13 @@ CHAN[] – a channel array.
 
 - DEVCHAN[] refers to a device-channel array.
 - Variable refers to a variable defined under the
-  [DEFINE_VARIABLE](DEFINE_VARIABLE.md) section.
+  [DEFINE_VARIABLE](Define-Keywords/DEFINE_VARIABLE.md) section.
 
 See Also
 
-- [DEFINE_LATCHING](DEFINE_LATCHING.md)
+- [DEFINE_LATCHING](Define-Keywords/DEFINE_LATCHING.md)
 - [DEFINE_MUTUALLY_EXCLUSIVE](DEFINE_MUTUALLY_EXCLUSIVE.md)
-- [DEFINE_TOGGLING](DEFINE_TOGGLING.md)
+- [DEFINE_TOGGLING](Define-Keywords/DEFINE_TOGGLING.md)
 - [OFF](OFF.md)
 - [TOTAL_OFF](TOTAL_OFF.md)
 - [PUSH_CHANNEL](PUSH_CHANNEL.md)

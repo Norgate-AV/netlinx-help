@@ -22,6 +22,7 @@ modified.
 
 The code below demonstrates how to use the NetLinx REBUILD_EVENT() function:
 
+```c linenums="1"
 DEFINE_DEVICE
 
 dvApoc1 = 128:1:0
@@ -30,117 +31,117 @@ dvApoc2 = 1505:1:0
 
 dvApoc3 = 1303:1:0
 
-(\*---------------------------------------------------------\*)
+(*---------------------------------------------------------*)
 
-(\* CONSTANT DEFINITIONS GO BELOW \*)
+(* CONSTANT DEFINITIONS GO BELOW *)
 
-(\*---------------------------------------------------------\*)
+(*---------------------------------------------------------*)
 
 DEFINE_CONSTANT
 
 DEV panel[] = {dvApoc1,dvApoc2}
 
-(\*---------------------------------------------------------\*)
+(*---------------------------------------------------------*)
 
-(\* DEFINE TYPE DEFINITIONS GO BELOW \*)
+(* DEFINE TYPE DEFINITIONS GO BELOW *)
 
-(\*---------------------------------------------------------\*)
+(*---------------------------------------------------------*)
 
 DEFINE_TYPE
 
-(\*---------------------------------------------------------\*)
+(*---------------------------------------------------------*)
 
-(\* VARIABLE DEFINITIONS GO BELOW \*)
+(* VARIABLE DEFINITIONS GO BELOW *)
 
-(\*---------------------------------------------------------\*)
+(*---------------------------------------------------------*)
 
 DEFINE_VARIABLE
 
 DEV curModApoc
 
-(\*---------------------------------------------------------\*)
+(*---------------------------------------------------------*)
 
-(\* EVENT DEFINITIONS GO BELOW \*)
+(* EVENT DEFINITIONS GO BELOW *)
 
-(\*---------------------------------------------------------\*)
+(*---------------------------------------------------------*)
 
 DEFINE_EVENT
 
-BUTTON_EVENT\[panel,1\]
+BUTTON_EVENT[panel,1]
 
 {
 
-  PUSH:
+  PUSH:
 
-  {
+  {
 
-ON\[panel,1\]
+ON[panel,1]
 
 curModApoc = dvApoc2
 
-// updates program event table to handle BUTTON_EVENT\[1505:1:0,5\]
+// updates program event table to handle BUTTON_EVENT[1505:1:0,5]
 
 REBUILD_EVENT()
 
-  }
+  }
 
-  RELEASE: OFF\[panel,1\]
+  RELEASE: OFF[panel,1]
 
 }
 
-BUTTON_EVENT\[panel,2\]
+BUTTON_EVENT[panel,2]
 
 {
 
-  PUSH:
+  PUSH:
 
-  {
+  {
 
-ON\[panel,2\]
+ON[panel,2]
 
 curModApoc = dvApoc3
 
-    // updates program event table to handle BUTTON_EVENT\[1303:1:0, 5\]
+    // updates program event table to handle BUTTON_EVENT[1303:1:0, 5]
 
 REBUILD_EVENT()
 
 // the following assignment has no affect on the program event table
 
-  curModApoc = dvApoc1
+  curModApoc = dvApoc1
 
-  }
+  }
 
-  RELEASE: OFF\[panel,2\]
+  RELEASE: OFF[panel,2]
 
 }
 
-BUTTON_EVENT\[curModApoc,5\]
+BUTTON_EVENT[curModApoc,5]
 
 {
 
-  PUSH: ON\[dvApoc3,5\]
+  PUSH: ON[dvApoc3,5]
 
-  RELEASE: OFF\[dvApoc3,5\]
+  RELEASE: OFF[dvApoc3,5]
 
 }
 
-//  end
+//  end
 
-//  REBUILD_EVENT() rebuilds the event table for variables modified
+//  REBUILD_EVENT() rebuilds the event table for variables modified
 
-//  in the same block of code in which it resides.
+//  in the same block of code in which it resides.
 
 //
 
-//  With no braces a REBUILD_EVENT() in DEFINE_START should rebuild the
+//  With no braces a REBUILD_EVENT() in DEFINE_START should rebuild the
 
-//  event tables that use any variable modified in DEFINE_START, above
+//  event tables that use any variable modified in DEFINE_START, above
 
-//  the REBUILD_EVENT() statement.
+//  the REBUILD_EVENT() statement.
 
-//  You can reduce the scope of the REBUILD_EVENT() by delineating
+//  You can reduce the scope of the REBUILD_EVENT() by delineating
 
-//  a block with braces:
+//  a block with braces:
 
 DEFINE_DEVICE
 
@@ -150,15 +151,15 @@ DEFINE_VARIABLE
 
 INTEGER X // loop counter
 
-INTEGER nBTNS\[4000\]
+INTEGER nBTNS[4000]
 
 DEFINE_START
 
-FOR (X = 1; X \<= 4000; X++)
+FOR (X = 1; X <= 4000; X++)
 
 {
 
-   nBtns\[X\] = X
+   nBtns[X] = X
 
 }
 
@@ -168,33 +169,34 @@ FOR (X = 1; X \<= 4000; X++)
 
 {
 
-   SET_LENGTH_ARRAY(nBtns,4000)
+   SET_LENGTH_ARRAY(nBtns,4000)
 
-  REBUILD_EVENT()
+  REBUILD_EVENT()
 
 }
 
-BUTTON_EVENT\[dvTP,nBtns\]
+BUTTON_EVENT[dvTP,nBtns]
 
 {
 
-  PUSH:
+  PUSH:
 
-  {
+  {
 
 // ...
 
-  }
+  }
 
 }
 
 // end
+```
 
 See Also
 
-- [Event Handlers](Event_Handlers.md)
-- [Event Parameters](Event_Parameters.md)
-- [Event Handler Keywords](Event_Handler_Keywords.md)
-- [Run-Time Errors](Run_Time_Errors.md)
-- [Run-Time Binding](DDD_-_Run-Time_Binding.md)
-- [Run-Time Dynamic Device Discovery](DDD_-_Run-Time_Dynamic_Device_Discovery.md)
+- [Event Handlers](../Language-Elements/Event-Handlers/index.md)
+- [Event Parameters](../Language-Elements/Event-Handlers/Event_Parameters.md)
+- [Event Handler Keywords](../Language-Elements/Event-Handlers/Event_Handler_Keywords.md)
+- [Run-Time Errors](../Compiler-Warnings-Errors/Run-Time-Errors/Run_Time_Errors.md)
+- [Run-Time Binding](../Dynamic-Device-Discovery/Run-Time-DDD/DDD_-_Run-Time_Binding.md)
+- [Run-Time Dynamic Device Discovery](../Dynamic-Device-Discovery/Run-Time-DDD/DDD_-_Run-Time_Dynamic_Device_Discovery.md)

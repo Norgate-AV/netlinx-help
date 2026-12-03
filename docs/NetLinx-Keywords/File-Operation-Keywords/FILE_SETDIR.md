@@ -9,12 +9,12 @@ Sets the current working directory to the specified path.
 Syntax:
 
 ```
-SLONG FILE_SETDIR (CHAR DirPath\[ \])
+SLONG FILE_SETDIR (CHAR DirPath[ ])
 
 ```
 
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 Parameters:

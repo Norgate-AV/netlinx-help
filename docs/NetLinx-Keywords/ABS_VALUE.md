@@ -18,7 +18,6 @@ Example:
 
 ```c linenums="1"
 DEFINE_VARIABLE
-```
 
 SLONG Var1, Var2
 
@@ -28,9 +27,10 @@ Var1 = -1
 
 DEFINE_PROGRAM
 
-Var2 = ABS_VALUE(Var1) // Var2 = 1
+Var2 = ABS_VALUE(Var1) // Var2 = 1
+```
 
 See Also
 
-- [Variables](Variables.md)
-- [Variables Keywords](Variables_Keywords.md)
+- [Variables](../Language-Elements/Assignments/Variables.md)
+- [Variables Keywords](../Language-Elements/Variables-Constants/Variables_Keywords.md)

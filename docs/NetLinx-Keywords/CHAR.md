@@ -16,16 +16,16 @@ is used with ANSI character strings.
 Converting between CHAR and WIDECHAR
 
 On occasion, you may need to convert a CHAR array to a [WIDECHAR](WIDECHAR.md)
-array.  The [CH_TO_WC](CH_TO_WC.md)  function can be used to accomplish this
+array.  The [CH_TO_WC](Unicode-Keywords/CH_TO_WC.md)  function can be used to accomplish this
 conversion.
 
 Example:
 
 ```c linenums="1"
 wcMyString = CH_TO_WC('Any ASCII string')
-```
 
 wcMyString = CH_TO_WC(cMyString)
+```
 
 - Any ASCII or extended ASCII characters, i.e. 8-bit characters, contained in
   the WIDECHAR array will appear in the CHAR array.

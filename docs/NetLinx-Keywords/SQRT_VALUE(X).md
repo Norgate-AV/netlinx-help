@@ -9,14 +9,16 @@ higher.
 
 Returns the square root of x.
 
+```c linenums="1"
 SQRT_VALUE(CONSTANT VARIANT X)
+```
 
 Where X can be any intrinsic type (INTEGER, FLOAT,  DOUBLE, etc) with a value
 greater than 0.
 
 See Also
 
-- [EXP_VALUE(X)](<EXP_VALUE(X).htm>)
-- [LOG_VALUE(X)](<LOG_VALUE(X).htm>)
-- [LOG10_VALUE(X)](<LOG10_VALUE(X).htm>)
-- [POWER_VALUE(X,Y)](<POWER_VALUE(X,Y).htm>)
+- [EXP_VALUE(X)](<EXP_VALUE(X).md>)
+- [LOG_VALUE(X)](<LOG_VALUE(X).md>)
+- [LOG10_VALUE(X)](<LOG10_VALUE(X).md>)
+- [POWER_VALUE(X,Y)](<POWER_VALUE(X%2CY).md>)

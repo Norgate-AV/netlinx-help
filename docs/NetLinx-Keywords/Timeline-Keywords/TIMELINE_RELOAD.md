@@ -13,7 +13,7 @@ to execute and the next matching time from the new array triggers an event.
 Syntax:
 
 ```
-INTEGER TIMELINE_RELOAD(LONG Id, LONG Times\[\],LONG Length)
+INTEGER TIMELINE_RELOAD(LONG Id, LONG Times[],LONG Length)
 
 ```
 
@@ -45,23 +45,23 @@ Returns:
 
 Example:
 
-```
-TimeArray\[1\] = 1000
+```c linenums="1"
+TimeArray[1] = 1000
 
-```
 
-TimeArray\[2\] = 1500
+TimeArray[2] = 1500
 
-TimeArray\[3\] = 2000
+TimeArray[3] = 2000
 
 TIMELINE_RELOAD(TL1,TimeArray,3) // Modify the timeline
+```
 
 See Also
 
-- [Timeline Functions](Timeline_Functions.md)
+- [Timeline Functions](../../Language-Elements/Timelines/Timeline_Functions.md)
 
 - [TIMELINE IDs](TIMELINE_IDs.md)
 
-- [TIMELINE example](TIMELINE_example.md)
+- [TIMELINE example](../../Language-Elements/Timelines/TIMELINE_example.md)
 
 - [TIMELINE Keywords](TIMELINE_Keywords.md)

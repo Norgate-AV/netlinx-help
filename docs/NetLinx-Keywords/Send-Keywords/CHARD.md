@@ -12,7 +12,7 @@ A microsecond (mU) represents one one-millionth of a second.
 Syntax:
 
 ```
-CHARD-\<time in 100 microsecond increments\>
+CHARD-<time in 100 microsecond increments>
 
 ```
 

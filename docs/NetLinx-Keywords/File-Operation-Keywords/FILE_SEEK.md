@@ -12,8 +12,8 @@ Sets the file pointer to the specified position.
 SLONG FILE_SEEK (LONG HFile, LONG Pos)
 ```
 
-> Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have errors these will
-> never be recognized. [SLONG](SLONG.md) must be assigned or errors will be typecast to positive
+> Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have errors these will
+> never be recognized. [SLONG](../SLONG.md) must be assigned or errors will be typecast to positive
 > numbers.
 
 ## Parameters

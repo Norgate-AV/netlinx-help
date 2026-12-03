@@ -10,7 +10,7 @@ variable that will contain the value of the level.
 - During execution of the program, NetLinx continuously updates the variable to
   match the level that it represents.
 - The CREATE_LEVEL command can appear only in the
-  [DEFINE_START](DEFINE_START.md) section of the program.
+  [DEFINE_START](Define-Keywords/DEFINE_START.md) section of the program.
 
 Syntax:
 

@@ -6,7 +6,9 @@ title: GET_LOG_LEVEL
 
 Retrieves the current log level for the program.  
 
+```c linenums="1"
 INTEGER GET_LOG_LEVEL()
+```
 
 Where the returned value will be one of the for log levels:
 
@@ -20,6 +22,6 @@ Where the returned value will be one of the for log levels:
 
 See Also
 
-- [SET_LOG_LEVEL](SET_LOG_LEVEL.md)
+- [SET_LOG_LEVEL](../Set-Keywords/SET_LOG_LEVEL.md)
 
 - AMX_LOG

@@ -12,7 +12,7 @@ sequence are removed.
 Syntax:
 
 ```
-WIDECHAR\[ \] WC_REMOVE_STRING (WIDECHAR STRING\[\], WIDECHAR Seq\[\], LONG Start)
+WIDECHAR[ ] WC_REMOVE_STRING (WIDECHAR STRING[], WIDECHAR Seq[], LONG Start)
 
 ```
 
@@ -31,16 +31,16 @@ sequence was not found, an empty string is returned.
 
 Example:
 
-```
-wcSTRING = \_WC('ABCDEF')
+```c linenums="1"
+wcSTRING = _WC('ABCDEF')
 
-```
 
-wcSubstr = WC_REMOVE_STRING(wcSTRING, \_WC('BC'), 1)
+wcSubstr = WC_REMOVE_STRING(wcSTRING, _WC('BC'), 1)
 
 // wcSubstr = 'ABC'
 
 // wcSTRING = 'DEF'
+```
 
 See Also
 

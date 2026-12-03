@@ -9,7 +9,7 @@ connected NetLinx Studio to the master, and you have configured the master with
 the proper "Network Address" information, you will need to change the system
 number on the master via the Device Addressing dialog:
 
-![](M2M%20-%20Device%20Addressing%20dialog.jpg)
+![](../../assets/img/M2M%20-%20Device%20Addressing%20dialog.jpg)
 
 To access this dialog in NetLinx Studio, select Diagnostics \> Device
 Addressing… (or select the DPS icon from the Diagnostics toolbar).
@@ -20,7 +20,7 @@ the change to go into effect.
 The next step is to configure the URL List, via the URL Listing and Add URL
 dialogs:
 
-![](M2M%20-%20Add%20URL%20dialog.jpg)
+![](../../assets/img/M2M%20-%20Add%20URL%20dialog.jpg)
 
 To access the URL Listing dialog in NetLinx Studio, select Diagnostics \> URL
 Listing…, or click the URL icon from the Diagnostics toolbar.
@@ -65,13 +65,13 @@ Notifications".
 There may be times when viewing or changing the URL List from within the NetLinx
 code is desired. This can be accomplished using the following functions:
 
-- [GET_URL_LIST](GET_URL_LIST.md)
-- [ADD_URL_ENTRY](ADD_URL_ENTRY.md)
-- [DELETE_URL_ENTRY](DELETE_URL_ENTRY.md)
+- [GET_URL_LIST](../../NetLinx-Keywords/IP-Keywords/GET_URL_LIST.md)
+- [ADD_URL_ENTRY](../../NetLinx-Keywords/IP-Keywords/ADD_URL_ENTRY.md)
+- [DELETE_URL_ENTRY](../../NetLinx-Keywords/IP-Keywords/DELETE_URL_ENTRY.md)
 
 See Also
 
-- [Master-To-Master (M2M)](<Master-To-Master_(M2M).htm>)
+- [Master-To-Master (M2M)](../index.md)
 - [Using Telnet with M2M Systems](Using_Telnet_with_M2M_Systems.md)
 - [M2M - Using Virtual Devices as Moderators](M2M_-_Using_Virtual_Devices_as_Moderators.md)
 - [M2M - Processing Queues and Troubleshooting](M2M_-_Processing_Queues_and_Troubleshooting.md)

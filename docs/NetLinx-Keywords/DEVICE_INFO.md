@@ -44,7 +44,7 @@ The DEV_INFO_STRUCT contains the following information:
   device.  This is not available for AxLink devices.
 - Info.SERIAL_NUMBER – A 16-character serial number of the specified device.
    The serial number of every device is established when manufactured.  This is
-  the same information returned by [GET_SERIAL_NUMBER](GET_SERIAL_NUMBER.md)
+  the same information returned by [GET_SERIAL_NUMBER](Get-Keywords/GET_SERIAL_NUMBER.md)
   keyword .  This is not available for AxLink devices.
 - Info. SOURCE_TYPE – An integer identifying how the device is connected to the
   master.  This value can be any of the following:
@@ -68,7 +68,6 @@ Example:
 
 ```c linenums="1"
 DEFINE_DEVICE
-```
 
 dvNL = 0:1:0
 
@@ -78,42 +77,44 @@ DEV_INFO_STRUCT sDeviceInfo
 
 DEFINE_EVENT
 
-DATA_EVENT\[dvNL\]
+DATA_EVENT[dvNL]
 
 {
 
-  ONLINE:
+  ONLINE:
 
-  {
+  {
 
-     DEVICE_INFO(dvNL, sDeviceInfo)
+     DEVICE_INFO(dvNL, sDeviceInfo)
 
-     SEND_STRING 0,"'MANUFACTURER_STRING=', sDeviceInfo.MANUFACTURER_STRING"
+     SEND_STRING 0,"'MANUFACTURER_STRING=', sDeviceInfo.MANUFACTURER_STRING"
 
-     SEND_STRING 0,"'MANUFACTURER=',ITOA(sDeviceInfo.MANUFACTURER)"
+     SEND_STRING 0,"'MANUFACTURER=',ITOA(sDeviceInfo.MANUFACTURER)"
 
-     SEND_STRING 0,"'DEVICE_ID_STRING=', sDeviceInfo.DEVICE_ID_STRING"
+     SEND_STRING 0,"'DEVICE_ID_STRING=', sDeviceInfo.DEVICE_ID_STRING"
 
-     SEND_STRING 0,"'DEVICE_ID=',ITOA(sDeviceInfo.DEVICE_ID)"
+     SEND_STRING 0,"'DEVICE_ID=',ITOA(sDeviceInfo.DEVICE_ID)"
 
-     SEND_STRING 0,"'VERSION=', sDeviceInfo.VERSION"
+     SEND_STRING 0,"'VERSION=', sDeviceInfo.VERSION"
 
-     SEND_STRING 0,"'FIRMWARE_ID=',ITOA(sDeviceInfo.FIRMWARE_ID)"
+     SEND_STRING 0,"'FIRMWARE_ID=',ITOA(sDeviceInfo.FIRMWARE_ID)"
 
-     SEND_STRING 0,"'SERIAL_NUMBER=', sDeviceInfo.SERIAL_NUMBER"
+     SEND_STRING 0,"'SERIAL_NUMBER=', sDeviceInfo.SERIAL_NUMBER"
 
-     SEND_STRING 0,"'SOURCE_TYPE=',ITOA(sDeviceInfo.SOURCE_TYPE)"
+     SEND_STRING 0,"'SOURCE_TYPE=',ITOA(sDeviceInfo.SOURCE_TYPE)"
 
-     SEND_STRING 0,"'SOURCE_STRING=', sDeviceInfo.SOURCE_STRING"
+     SEND_STRING 0,"'SOURCE_STRING=', sDeviceInfo.SOURCE_STRING"
 
-   }
+   }
 
- }
+ }
 
 }
+```
 
 Telnet displays this information:
 
+```c linenums="1"
 MANUFACTURER_STRING=AMX Corp.
 
 MANUFACTURER=1
@@ -131,6 +132,7 @@ SERIAL_NUMBER=2010-00372
 SOURCE_TYPE=1
 
 SOURCE_STRING=00A066452001
+```
 
 See Also
 

@@ -7,7 +7,7 @@ title: M2M_-_Processing_Queues_and_Troubleshooting
 The Route Manager queue is the message queue that receives any inbound route
 table messages from other masters. These messages are then processed by the
 Route Manager firmware to update its tables, refer to the
-[Master Routing](<M2M_-_Route_Modes_(Normal_and_Direct).htm>) topic.
+[Master Routing](<../Master-Routing/M2M_-_Route_Modes_(Normal_and_Direct).md>) topic.
 
 The Notification Manager queue is the message queue that receives notification
 requests for device state changes from a remote entity (ex. another master). In
@@ -48,6 +48,6 @@ See Also
 
 - [Using Telnet with M2M Systems](Using_Telnet_with_M2M_Systems.md)
 
-- [M2M - Design Considerations, Constraints, and Topologies](M2M_-_Design_Considerations,_Constraints,_and_Topologies.md)
+- [M2M - Design Considerations, Constraints, and Topologies](../Design-Constraints-Topology/index.md)
 
 - [M2M - Using Virtual Devices as Moderators](M2M_-_Using_Virtual_Devices_as_Moderators.md)

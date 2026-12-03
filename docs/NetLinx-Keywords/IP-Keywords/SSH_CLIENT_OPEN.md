@@ -9,7 +9,7 @@ This function opens a port for SSH communication with a server.
 Syntax:
 
 ```
-slong SSH_CLIENT_OPEN(INTEGER LocalPort, CHAR ServerAddress\[\], INTEGER remotePort, CHAR username\[\], char password\[\], char privateKeyPathname\[\], char privateKeyPassphrase\[\])
+slong SSH_CLIENT_OPEN(INTEGER LocalPort, CHAR ServerAddress[], INTEGER remotePort, CHAR username[], char password[], char privateKeyPathname[], char privateKeyPassphrase[])
 
 ```
 
@@ -38,7 +38,7 @@ Parameters:
 Returns:
 
 This function always returns 0. Errors are returned via the
-[DATA_EVENT](DATA_EVENT.md) [ONERROR](ONERROR.md) method .The following errors
+[DATA_EVENT](../DATA_EVENT.md) [ONERROR](../ONERROR.md) method .The following errors
 may be returned from the call:
 
 - 2 - General failure (out of memory)

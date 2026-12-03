@@ -13,7 +13,6 @@ Example:
 
 ```c linenums="1"
 MaxVal MAX_VALUE(Var1,Var2)
-```
 
 DEFINE_VARIABLE
 
@@ -27,10 +26,11 @@ Var2 = 200
 
 DEFINE_PROGRAM
 
-VarMax = MAX_VALUE(Var1,Var2)  // VarMax = 200
+VarMax = MAX_VALUE(Var1,Var2)  // VarMax = 200
+```
 
 See Also
 
 - [MIN_VALUE](MIN_VALUE.md)
-- [Variables](Variables.md)
-- [Variables Keywords](Variables_Keywords.md)
+- [Variables](../Language-Elements/Assignments/Variables.md)
+- [Variables Keywords](../Language-Elements/Variables-Constants/Variables_Keywords.md)

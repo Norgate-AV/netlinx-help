@@ -9,5 +9,5 @@ This keyword may be used with the [HOLD](HOLD.md) keyword to specify that the
 
 See Also
 
-- [Event Handlers](Event_Handlers.md)
-- [Event Handler Keywords](Event_Handler_Keywords.md)
+- [Event Handlers](../Language-Elements/Event-Handlers/index.md)
+- [Event Handler Keywords](../Language-Elements/Event-Handlers/Event_Handler_Keywords.md)

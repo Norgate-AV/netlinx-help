@@ -4,7 +4,7 @@ title: Defining a Module
 
 # Defining a Module
 
-To use a module in a program, you must declare it using the [DEFINE_MODULE](DEFINE_MODULE.md)
+To use a module in a program, you must declare it using the [DEFINE_MODULE](../NetLinx-Keywords/Define-Keywords/DEFINE_MODULE.md)
 keyword. This tells the NetLinx compiler to add the module to the program, effectively merging the
 module’s event handling and mainline code with the containing program (or module). In other words,
 the program will have one event table and one mainline routine consisting of code from the main
@@ -35,7 +35,7 @@ DEV[] Switchers = {SW1, SW2, SW3}
 DEFINE_MODULE 'XYZ Switcher' ModXYZ(nInputs, nOutputs, nLevels, InputDCSet, OutputDCSet, LevelDCSet, TakeDCSet, Switchers)
 ```
 
-A module is defined by the [MODULE_NAME](MODULE_NAME.md) entry on the first line of the file.
+A module is defined by the [MODULE_NAME](../NetLinx-Keywords/MODULE_NAME.md) entry on the first line of the file.
 
 **Syntax**
 
@@ -43,7 +43,7 @@ A module is defined by the [MODULE_NAME](MODULE_NAME.md) entry on the first line
 MODULE_NAME = '<module name>' [(<parameter list>)]
 ```
 
-The [MODULE_NAME](MODULE_NAME.md) entry identifies the file as containing a NetLinx module, as
+The [MODULE_NAME](../NetLinx-Keywords/MODULE_NAME.md) entry identifies the file as containing a NetLinx module, as
 opposed to a standard NetLinx source code file. The module name is any valid string literal not to
 exceed 64 characters. A file can contain only one module and the file name must be the same as the
 module name with the addition of the ".AXS" extension.
@@ -53,16 +53,16 @@ value for each parameter is set either by the main program or another module. If
 parameter is changed, both the main program and the module see the change.
 
 -   Constants and expressions cannot be used as arguments in the parameter list.
--   [**Persistent variables**](Persistent_Variables.md) **do not work in Modules**.
+-   [**Persistent variables**](../Language-Elements/Variables-Constants/Persistent_Variables.md) **do not work in Modules**.
 
-All parameters to a module must be on of the intrinsic types: [CHAR](CHAR.md),
-[INTEGER](INTEGER.md), [SINTEGER](SINTEGER.md), [LONG](LONG.md), [SLONG](SLONG.md),
-[FLOAT](FLOAT.md), [DOUBLE](DOUBLE.md), [DEV](DEV.md), [DEVCHAN](DEVCHAN.md) or [DEVLEV](DEVLEV.md).
+All parameters to a module must be on of the intrinsic types: [CHAR](../NetLinx-Keywords/CHAR.md),
+[INTEGER](../NetLinx-Keywords/INTEGER.md), [SINTEGER](../NetLinx-Keywords/SINTEGER.md), [LONG](../NetLinx-Keywords/LONG.md), [SLONG](../NetLinx-Keywords/SLONG.md),
+[FLOAT](../NetLinx-Keywords/FLOAT.md), [DOUBLE](../NetLinx-Keywords/DOUBLE.md), [DEV](../NetLinx-Keywords/DEV.md), [DEVCHAN](../NetLinx-Keywords/DEVCHAN.md) or [DEVLEV](../NetLinx-Keywords/DEVLEV.md).
 Also, any array of any of the  intrinsic types can be used.
 
 The example below defines a module named `ModuleExample`.
 
-Aside from the [MODULE_NAME](MODULE_NAME.md) entry, the code looks like any standard NetLinx source
+Aside from the [MODULE_NAME](../NetLinx-Keywords/MODULE_NAME.md) entry, the code looks like any standard NetLinx source
 code file:
 
 ```c linenums="1"
@@ -90,7 +90,7 @@ DEFINE_FUNCTION DoSwitch()
     INTEGER Output
     FOR (Output = 1; Output <= nOutputs; Output = Output + 1)
     {
-        IF (SwitchPending\[Output\]\[Input\]\[nLevel\] \<\> 0)
+        IF (SwitchPending[Output][Input][nLevel] <> 0)
         {
             SEND_STRING Switchers, SwitchString(Input, Output, nLevel)
         }
@@ -101,7 +101,7 @@ DEFINE_FUNCTION DoSwitch()
     }
 }
 
-DEFINE_FUNCTION char\[10\] SwitchString(INTEGER In, INTEGER Out, INTEGER cLevel)
+DEFINE_FUNCTION char[10] SwitchString(INTEGER In, INTEGER Out, INTEGER cLevel)
 {
     RETURN '' // return an empty string
 }
@@ -162,5 +162,5 @@ declarations of the child module.
 
 ## See Also
 
--   [NetLinx Modules](NetLinx_Modules_Advanced_Programmers_.md)
+-   [NetLinx Modules](index.md)
 -   [Module Keywords](Module_Keywords.md)

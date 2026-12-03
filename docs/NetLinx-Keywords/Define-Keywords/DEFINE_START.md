@@ -9,12 +9,12 @@ startup (i.e. power-up or after a system reset).
 
 Example:
 
-```
+```c linenums="1"
 DEFINE_START
 
-```
 
-ON\[CLEAR_TO_SEND\]
+ON[CLEAR_TO_SEND]
+```
 
 See Also
 

@@ -8,10 +8,12 @@ Returns the TCP/IP configuration of the specified device. The configuration
 information includes DHCP/Static configuration, IP address, subnet mask,
 gateway, and host name.
 
+```c linenums="1"
 SLONG GET_IP_ADDRESS(DEV Device,IP_ADDRESS_STRUCT IPAddress )
+```
 
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 Parameters:
@@ -36,26 +38,30 @@ Remarks:
 - The function requires an IP_ADDRESS_STRUCT. The IP_ADDRESS_STRUCT is
   predefined as follows:
 
+```c linenums="1"
 STRUCTURE IP_ADDRESS_STRUCT
 
 {
 
- CHAR  Flags          // Configuration flags
+ CHAR  Flags          // Configuration flags
 
- CHAR  HostName\[128\]  // Host name
+ CHAR  HostName[128]  // Host name
 
- CHAR IPAddress\[15\]   // IP address unit
+ CHAR IPAddress[15]   // IP address unit
 
- CHAR SubnetMask\[15\]  // subnet mask
+ CHAR SubnetMask[15]  // subnet mask
 
- CHAR Gateway\[15\]     // IP address of gateway
+ CHAR Gateway[15]     // IP address of gateway
 
 }
+```
 
 The following definitions exist for the Flags member of the IP_ADDRESS_STRUCT
 structure.
 
-CONSTANT CHAR IP_Addr_Flg_DHCP = 1  // Use DHCP
+```c linenums="1"
+CONSTANT CHAR IP_Addr_Flg_DHCP = 1  // Use DHCP
+```
 
 The Flags member is a bit field that may be used for several different purposes.
 Each bit is defined in the table below:
@@ -89,17 +95,17 @@ supply the IP address and subnet mask.
 
 Example:
 
-```
+```c linenums="1"
 IP_ADDRESS_STRUCT IPAddress
 
-```
 
 result = GET_IP_ADDRESS(128:1:0,IPAddress)
+```
 
 See Also
 
 - [GET Keywords](GET_Keywords.md)
 
-- [SET_IP_ADDRESS](SET_IP_ADDRESS.md)
+- [SET_IP_ADDRESS](../Set-Keywords/SET_IP_ADDRESS.md)
 
-- [SET Keywords](SET_Keywords.md)
+- [SET Keywords](../Set-Keywords/SET_Keywords.md)

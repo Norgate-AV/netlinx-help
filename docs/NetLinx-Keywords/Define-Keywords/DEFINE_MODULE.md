@@ -5,13 +5,13 @@ title: DEFINE_MODULE
 # DEFINE_MODULE
 
 This keyword declares a module to be used by either the main program or by
-another module. It is the counterpart to the [MODULE_NAME](MODULE_NAME.md) entry
+another module. It is the counterpart to the [MODULE_NAME](../MODULE_NAME.md) entry
 that appears as part of the implementation of the module.
 
 Syntax:
 
 ```
-DEFINE_MODULE '\<module name\>' InstanceName(\<parameter list\>)
+DEFINE_MODULE '<module name>' InstanceName(<parameter list>)
 
 ```
 
@@ -36,8 +36,8 @@ See Also
 
 - [DEFINE Keywords](DEFINE_Keywords.md)
 
-- [Module Keywords](Module_Keywords.md)
+- [Module Keywords](../../NetLinx-Modules/Module_Keywords.md)
 
-- [NetLinx Modules (Advanced Programmers)](NetLinx_Modules_Advanced_Programmers_.md)
+- [NetLinx Modules (Advanced Programmers)](../../NetLinx-Modules/index.md)
 
-- [Defining a Module](Defining_a_Module.md)
+- [Defining a Module](../../NetLinx-Modules/Defining_a_Module.md)

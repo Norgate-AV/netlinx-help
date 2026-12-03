@@ -103,7 +103,7 @@ Select a Help Topic:
 
 - [Unrecognized character in input file](Unrecognized_character_in_input_file.md)
 
-- [Use SYSTEM_CALL \[instance\] 'name'](Use_SYSTEM_CALL_instance_name_.htm)
+- [Use SYSTEM_CALL \[instance\] 'name'](Use_SYSTEM_CALL_instance_name_.md)
 
 - [Variable assignment not allowed here](Variable_assignment_not_allowed_here.md)
 

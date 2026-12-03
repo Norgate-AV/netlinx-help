@@ -35,7 +35,9 @@ If files are not closed, it may not be possible to open a file.
 
 Result:
 
+```c linenums="1"
 WC_FILE_CLOSE (HFile)
+```
 
 See Also
 
@@ -43,4 +45,4 @@ See Also
 
 - [Unicode Keywords](Unicode_Keywords.md)
 
-- [Reading and Writing to Files](Reading_and_Writing_to_Files.md)
+- [Reading and Writing to Files](../../Unicode/Reading_and_Writing_to_Files.md)

@@ -14,6 +14,6 @@ See Also
 
 - [Compiler Warnings](Compiler_Warnings.md)
 
-- [Compilation Errors](Compilation_Errors.md)
+- [Compilation Errors](../Compiler-Errors/Compilation_Errors.md)
 
-- [Run-Time Errors](Run_Time_Errors.md)
+- [Run-Time Errors](../Run-Time-Errors/Run_Time_Errors.md)

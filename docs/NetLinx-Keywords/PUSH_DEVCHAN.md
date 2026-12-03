@@ -10,6 +10,7 @@ This system variable contains the device-channel (in the way of a
 Individual fields of this DEVCHAN structure can be accessed using dot-operator
 syntax, as shown below:
 
+```c linenums="1"
 PUSH_DEVCHAN.Device
 
 PUSH_DEVCHAN.Device.Number
@@ -19,15 +20,16 @@ PUSH_DEVCHAN.Device.Port
 PUSH_DEVCHAN.Device.System
 
 PUSH_DEVCHAN.Channel
+```
 
 - These fields remain valid for one pass through mainline.
 - All fields equal to zero is the inactive state of this variable.
 
 See Also
 
-- [DEFINE_LATCHING](DEFINE_LATCHING.md)
+- [DEFINE_LATCHING](Define-Keywords/DEFINE_LATCHING.md)
 - [DEFINE_MUTUALLY_EXCLUSIVE](DEFINE_MUTUALLY_EXCLUSIVE.md)
-- [DEFINE_TOGGLING](DEFINE_TOGGLING.md)
+- [DEFINE_TOGGLING](Define-Keywords/DEFINE_TOGGLING.md)
 - [ON](ON.md)
 - [OFF](OFF.md)
 - [TOTAL_OFF](TOTAL_OFF.md)
@@ -35,7 +37,7 @@ See Also
 - [RELEASE_CHANNEL](RELEASE_CHANNEL.md)
 - [RELEASE_DEVCHAN](RELEASE_DEVCHAN.md)
 - [PULSE](PULSE.md)
-- [SET_VIRTUAL_CHANNEL_COUNT](SET_VIRTUAL_CHANNEL_COUNT.md)
+- [SET_VIRTUAL_CHANNEL_COUNT](Set-Keywords/SET_VIRTUAL_CHANNEL_COUNT.md)
 - [COMBINE_CHANNELS](COMBINE_CHANNELS.md)
 - [UNCOMBINE_CHANNELS](UNCOMBINE_CHANNELS.md)
 - [PUSH & RELEASE Keywords](PUSH_&_RELEASE_Keywords.md)

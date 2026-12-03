@@ -18,8 +18,8 @@ accept a <D:P:S> parameter to view or modify URL Lists on other masters.
 
 The command "show system" will display all the systems and devices that are
 online and tracked in the device manager. The device manager tracks all devices
-defined in [DEFINE_DEVICE](DEFINE_DEVICE.md) or used in
-[DEFINE_EVENT](DEFINE_EVENT.md). The "show system" command supports two mutually
+defined in [DEFINE_DEVICE](../../NetLinx-Keywords/Define-Keywords/DEFINE_DEVICE.md) or used in
+[DEFINE_EVENT](../../NetLinx-Keywords/Define-Keywords/DEFINE_EVENT.md). The "show system" command supports two mutually
 exclusive parameters.
 
 - The "<S>" parameter displays the devices on the specified system. For example,
@@ -41,41 +41,27 @@ The outputs of both commands are structured similarly and are described below.
 In the example below, "show remote" was issued on system 1. "show notify" was
 issued on system 16:
 
-\>show remote
-
+```text
+>show remote
 Show Remote Device List
-
 ---
-
 Device List of Remote Devices requested by this System
+    Device  Port  System  Needs
+    ------------------------------------------------------
+    05001  00001  00016  Channels Commands Strings
+    05001  00005  00016  Channels Commands
+    33001  00001  00016  Channels Commands Strings Levels
 
-    Device  Port  System  Needs
-
-    ------------------------------------------------------
-
-    05001  00001  00016   Channels Commands Strings
-
-    05001  00005  00016   Channels Commands
-
-    33001  00001  00016   Channels Commands Strings Levels
-
-\>show notify
-
+>show notify
 Show Notification List
-
 ---
-
 Device Notification List of devices requested by other Systems
-
-    Device:Port   System  Needs
-
-    ------------------------------------------------------
-
-    05001:00001    00001   Channels Commands Strings
-
-    05001:00005   00001   Channels Commands
-
-    33001:00001    00001   Channels Commands Strings Levels
+    Device:Port   System  Needs
+    ------------------------------------------------------
+    05001:00001   00001  Channels Commands Strings
+    05001:00005   00001  Channels Commands
+    33001:00001   00001  Channels Commands Strings Levels
+```
 
 - Device column: The Device column lists the device that is being monitored.
 - Port column: The Port column lists the port on the device that is being
@@ -86,9 +72,9 @@ Device Notification List of devices requested by other Systems
 - Needs column: The Needs column contains the information that is being tracked.
   A device defined in “DEFINE_DEVICE” or used in “DEFINE_EVENT” will list the
   default needs “Channels Commands”. The “Strings” need will be listed if the
-  device is used in a “DATA_EVENT” or” [CREATE_BUFFER](CREATE_BUFFER.md)”. The
+  device is used in a “DATA_EVENT” or” [CREATE_BUFFER](../../NetLinx-Keywords/CREATE_BUFFER.md)”. The
   “Levels” need will be listed if the device is used in a “
-  [LEVEL_EVENT](LEVEL_EVENT.md)” or “ [CREATE_LEVEL](CREATE_LEVEL.md)”.
+  [LEVEL_EVENT](../../NetLinx-Keywords/LEVEL_EVENT.md)” or “ [CREATE_LEVEL](../../NetLinx-Keywords/CREATE_LEVEL.md)”.
 
 The command to view all of the TCP connections on a master is "show tcp". This
 command supports two parameters:

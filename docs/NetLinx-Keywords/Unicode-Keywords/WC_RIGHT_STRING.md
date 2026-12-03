@@ -9,7 +9,7 @@ Returns the specified number of characters from the end of a string.
 Syntax:
 
 ```
-WIDECHAR\[ \] WC_RIGHT_STRING (WIDECHAR STRING\[ \], LONG Count)
+WIDECHAR[ ] WC_RIGHT_STRING (WIDECHAR STRING[ ], LONG Count)
 
 ```
 
@@ -26,14 +26,14 @@ STRING.
 
 Example:
 
-```
- WCSTRING = \_WC('ABCDEFG')
+```c linenums="1"
+ WCSTRING = _WC('ABCDEFG')
 
-```
 
 wcSubstr = WC_RIGHT_STRING(wcSTRING, 3)
 
 // wcSubstr = 'EFG'
+```
 
 See Also
 

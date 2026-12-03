@@ -6,21 +6,25 @@ title: DDD_-_Dynamic_Binding
 
 The dynamic binding capability is accomplished through two NetLinx APIs:
 
-DYNAMIC_APPLICATION_DEVICE (DEV duetDevice, char\[\] deviceType, char\[\]
+```c linenums="1"
+DYNAMIC_APPLICATION_DEVICE (DEV duetDevice, char[] deviceType, char[]
 friendlyName)
+```
 
 and
 
+```c linenums="1"
 DYNAMIC_POLLED_PORT (DEV netlinxDevice)
+```
 
 Parameters:
 
-- [DYNAMIC_APPLICATION_DEVICE](<DYNAMIC_APPLICATION_DEVICE()_.htm>) specifies a
+- [DYNAMIC_APPLICATION_DEVICE](<../../NetLinx-Keywords/DYNAMIC_APPLICATION_DEVICE()_.md>) specifies a
   Duet device that is completely dynamic.  A dynamically discovered device
   matching the specified deviceType could be bound to the duetDevice from
   anywhere in the system.  
 
-- [DYNAMIC_POLLED_PORT](<DYNAMIC_POLLED_PORT().htm>) designates a NetLinx serial
+- [DYNAMIC_POLLED_PORT](<../../NetLinx-Keywords/DYNAMIC_POLLED_PORT().md>) designates a NetLinx serial
   port that should be polled for dynamic device detection.  This API must be
   called for each serial port that can dynamically have a device plugged into
   it.
@@ -40,12 +44,12 @@ See Also
 
 - [DDD - Static Binding](DDD_-_Static_Binding.md)
 
-- [Dynamic Device Discovery (DDD)](<Dynamic_Device_Discovery_(DDD).htm>)
+- [Dynamic Device Discovery (DDD)](<../Dynamic_Device_Discovery_(DDD).md>)
 
-- [DDD - Run-Time Dynamic Device Discovery](DDD_-_Run-Time_Dynamic_Device_Discovery.md)
+- [DDD - Run-Time Dynamic Device Discovery](../Run-Time-DDD/DDD_-_Run-Time_Dynamic_Device_Discovery.md)
 
-- [DDD - Run-Time Binding](DDD_-_Run-Time_Binding.md)
+- [DDD - Run-Time Binding](../Run-Time-DDD/DDD_-_Run-Time_Binding.md)
 
-- [DDD - Duet Module Download and Resolution](DDD_-_Duet_Module_Download_and_Resolution.md)
+- [DDD - Duet Module Download and Resolution](../DDD_-_Duet_Module_Download_and_Resolution.md)
 
-- [DDD - Device SDK Classes and Constants](DDD_-_Device_SDK_Classes_and_Constants.md)
+- [DDD - Device SDK Classes and Constants](../DDD_-_Device_SDK_Classes_and_Constants.md)

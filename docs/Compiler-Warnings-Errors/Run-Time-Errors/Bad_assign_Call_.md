@@ -12,8 +12,8 @@ NetLinx program can be executed.
 
 See Also
 
-- [Compiler Warnings](Compiler_Warnings.md)
+- [Compiler Warnings](../Compiler-Warnings/Compiler_Warnings.md)
 
-- [Compiler Errors](Compilation_Errors.md)
+- [Compiler Errors](../Compiler-Errors/Compilation_Errors.md)
 
 - [Run-Time Errors](Run_Time_Errors.md)

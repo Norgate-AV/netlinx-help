@@ -6,7 +6,9 @@ title: Reboot_0_0_0_
 
 This keyword causes the specified device to reset.
 
+```c linenums="1"
 REBOOT (DEVICE)
+```
 
 Parameters
 

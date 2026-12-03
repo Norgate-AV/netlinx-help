@@ -13,20 +13,20 @@ to specify the local IP port number.  
 
 Syntax:
 
-```
+```c linenums="1"
 SLONG IP_BOUND_CLIENT_OPEN
 
-    (INTEGER LocalPort,
+    (INTEGER LocalPort,
 
+
+    INTEGER LocalIPPort,
+
+    CHAR ServerAddress[ ],
+
+    LONG ServerPort,
+
+    INTEGER Protocol)
 ```
-
-    INTEGER LocalIPPort,
-
-    CHAR ServerAddress\[ \],
-
-    LONG ServerPort,
-
-    INTEGER Protocol)
 
 Parameters:
 
@@ -58,7 +58,7 @@ IP_UDP and IP_UDP_2WAY can be used to specify this parameter.
 Result:
 
 This function always returns 0. Errors are returned via the DATA_EVENT
-[ONERROR](ONERROR.md) method.
+[ONERROR](../ONERROR.md) method.
 
 The following errors may be returned:
 
@@ -89,4 +89,4 @@ See Also
 
 - [IP Keywords](IP_Keywords.md)
 
-- [IP Communication](Internet_Protocol_IP_Communication_Advanced_Programmers_.md)
+- [IP Communication](../../IP-Communication/index.md)

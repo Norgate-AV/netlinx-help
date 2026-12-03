@@ -10,4 +10,4 @@ number.
 See Also
 
 - [Port Keywords](Port_Keywords.md)
-- [Internet Protocol (IP) Communication](Internet_Protocol_IP_Communication_Advanced_Programmers_.md)
+- [Internet Protocol (IP) Communication](../IP-Communication/index.md)

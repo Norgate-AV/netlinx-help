@@ -6,10 +6,12 @@ title: FILE_RENAME
 
 Renames the specified file. The syntax:
 
-SLONG FILE_RENAME (CHAR FilePath\[ \], CHAR NewFileName\[ \])
+```c linenums="1"
+SLONG FILE_RENAME (CHAR FilePath[ ], CHAR NewFileName[ ])
+```
 
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 Parameters:
@@ -30,12 +32,12 @@ Result:
 
 Example:
 
-```
+```c linenums="1"
 // renames \CDLIST\OLDFILE.TXT to \CDLIST\NEWFILE.TXT
 
-```
 
 Result = FILE_RENAME ('\CDLIST\OLDFILE.TXT', 'NEWFILE.TXT')
+```
 
 See Also
 

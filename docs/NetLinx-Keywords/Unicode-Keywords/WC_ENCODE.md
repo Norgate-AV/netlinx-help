@@ -10,7 +10,7 @@ formats.
 Syntax:
 
 ```
-WIDECHAR\[ \] WC_ENCODE(WIDECHAR STRING\[\], INTEGER Format, LONG Start)
+WIDECHAR[ ] WC_ENCODE(WIDECHAR STRING[], INTEGER Format, LONG Start)
 
 ```
 

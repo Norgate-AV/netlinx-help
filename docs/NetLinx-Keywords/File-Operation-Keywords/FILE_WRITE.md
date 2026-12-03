@@ -9,12 +9,12 @@ Writes a block of data to the specified file.
 Syntax:
 
 ```
-SLONG FILE_WRITE (LONG HFile, CHAR Buffer\[ \], LONG BufLen)
+SLONG FILE_WRITE (LONG HFile, CHAR Buffer[ ], LONG BufLen)
 
 ```
 
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 Parameters:
@@ -39,12 +39,12 @@ Result:
 
 Example:
 
-```
-CHAR Buffer\[1024\]
+```c linenums="1"
+CHAR Buffer[1024]
 
-```
 
 Result = FILE_WRITE (HFile, Buffer, 1024)
+```
 
 Note: The data will overwrite or append to the current contents of the file
 depending on the current position of the file pointer.
@@ -55,4 +55,4 @@ See Also
 
 - [FILE_WRITE_LINE](FILE_WRITE_LINE.md)
 
-- [File Operations Example: Writing to a File](File_Operations_Example__Writing_to_a_File.md)
+- [File Operations Example: Writing to a File](../File_Operations_Example__Writing_to_a_File.md)

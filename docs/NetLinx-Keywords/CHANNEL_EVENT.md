@@ -8,36 +8,36 @@ This keyword defines a channel event handler.
 
 - This type of handler is invoked when an output change occurs on the specified
   device-channel.
-- It can only be used in the [DEFINE_EVENT](DEFINE_EVENT.md) section of the
+- It can only be used in the [DEFINE_EVENT](Define-Keywords/DEFINE_EVENT.md) section of the
   program.
 
 Example:
 
 ```c linenums="1"
 CHANNEL_EVENT[DEVICE,CHANNEL] or
-```
 
-CHANNEL_EVENT\[DEVCHAN[]\]
+CHANNEL_EVENT[DEVCHAN[]]
 
 {
 
- ON:
+ ON:
 
- {
+ {
 
-  // Channel ON event handling
+  // Channel ON event handling
 
- }
+ }
 
- OFF:
+ OFF:
 
- {
+ {
 
-  // Channel OFF event handling
+  // Channel OFF event handling
 
- }
+ }
 
 }
+```
 
 Where:
 
@@ -52,7 +52,7 @@ D:P:S – a constant device specification such as TP:1:0.
 
 See Also
 
-- [Event Handlers](Event_Handlers.md)
-- [Event Parameters](Event_Parameters.md)
-- [Channel Events](Channel_Events.md)
-- [Event Handler Keywords](Event_Handler_Keywords.md)
+- [Event Handlers](../Language-Elements/Event-Handlers/index.md)
+- [Event Parameters](../Language-Elements/Event-Handlers/Event_Parameters.md)
+- [Channel Events](../Language-Elements/Event-Handlers/Channel_Events.md)
+- [Event Handler Keywords](../Language-Elements/Event-Handlers/Event_Handler_Keywords.md)

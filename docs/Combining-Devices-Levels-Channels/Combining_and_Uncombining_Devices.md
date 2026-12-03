@@ -4,24 +4,24 @@ title: Combining and Uncombining Devices
 
 # Combining and Uncombining Devices
 
-The NetLinx functions [COMBINE_DEVICES](COMBINE_DEVICES.md) and
-[UNCOMBINE_DEVICES](UNCOMBINE_DEVICES.md) are used within events and mainline code to dynamically
-change the devices combined together. When devices are combined the combine list and [DEV](DEV.md)
+The NetLinx functions [COMBINE_DEVICES](../NetLinx-Keywords/COMBINE_DEVICES.md) and
+[UNCOMBINE_DEVICES](../NetLinx-Keywords/UNCOMBINE_DEVICES.md) are used within events and mainline code to dynamically
+change the devices combined together. When devices are combined the combine list and [DEV](../NetLinx-Keywords/DEV.md)
 set lists are reevaluated and updated during run time.
 
--   [COMBINE_DEVICES](COMBINE_DEVICES.md) and [UNCOMBINE_DEVICES](UNCOMBINE_DEVICES.md) are used as
+-   [COMBINE_DEVICES](../NetLinx-Keywords/COMBINE_DEVICES.md) and [UNCOMBINE_DEVICES](../NetLinx-Keywords/UNCOMBINE_DEVICES.md) are used as
     stand-alone statements in an event, mainline or in assignment statements.
--   [COMBINE_DEVICES](COMBINE_DEVICES.md) and [UNCOMBINE_DEVICES](UNCOMBINE_DEVICES.md) will return
+-   [COMBINE_DEVICES](../NetLinx-Keywords/COMBINE_DEVICES.md) and [UNCOMBINE_DEVICES](../NetLinx-Keywords/UNCOMBINE_DEVICES.md) will return
     a value of `0` or `-1`, depending on the success or failure of the operation.
 
-The first device in a [COMBINE_DEVICES](COMBINE_DEVICES.md) statement should be a virtual device.
+The first device in a [COMBINE_DEVICES](../NetLinx-Keywords/COMBINE_DEVICES.md) statement should be a virtual device.
 The devices, listed after the virtual device, are either a list of individual device numbers,
-[DEV](DEV.md) sets, or any combination of devices and [DEV](DEV.md) sets.
+[DEV](../NetLinx-Keywords/DEV.md) sets, or any combination of devices and [DEV](../NetLinx-Keywords/DEV.md) sets.
 
-The [UNCOMBINE_DEVICES](UNCOMBINE_DEVICES.md) statement requires only the first device in the
-[COMBINE_DEVICES](COMBINE_DEVICES.md) list, which should be a virtual device.
+The [UNCOMBINE_DEVICES](../NetLinx-Keywords/UNCOMBINE_DEVICES.md) statement requires only the first device in the
+[COMBINE_DEVICES](../NetLinx-Keywords/COMBINE_DEVICES.md) list, which should be a virtual device.
 
-The format for [COMBINE_DEVICES](COMBINE_DEVICES.md) and [UNCOMBINE_DEVICES](UNCOMBINE_DEVICES.md)
+The format for [COMBINE_DEVICES](../NetLinx-Keywords/COMBINE_DEVICES.md) and [UNCOMBINE_DEVICES](../NetLinx-Keywords/UNCOMBINE_DEVICES.md)
 is:
 
 ```c linenums="1"
@@ -29,12 +29,12 @@ SLONG COMBINE_DEVICES (<virtual device>, <device1>, <device2>…)
 SLONG UNCOMBINE_DEVICES (<virtual device>)
 ```
 
-Devices combined with [COMBINE_DEVICES](COMBINE_DEVICES.md) respond like devices combined using the
-[DEFINE_COMBINE](DEFINE_COMBINE.md) section. The central controller recognizes any input from the
+Devices combined with [COMBINE_DEVICES](../NetLinx-Keywords/COMBINE_DEVICES.md) respond like devices combined using the
+[DEFINE_COMBINE](../NetLinx-Keywords/Define-Keywords/DEFINE_COMBINE.md) section. The central controller recognizes any input from the
 devices in the combine list as the first device in the list.
 
 The following code illustrates combining and uncombining panels, utilizing the
-[COMBINE_DEVICES](COMBINE_DEVICES.md) and [UNCOMBINE_DEVICES](UNCOMBINE_DEVICES.md) keywords.
+[COMBINE_DEVICES](../NetLinx-Keywords/COMBINE_DEVICES.md) and [UNCOMBINE_DEVICES](../NetLinx-Keywords/UNCOMBINE_DEVICES.md) keywords.
 
 ```c linenums="1"
 DEFINE_DEVICE

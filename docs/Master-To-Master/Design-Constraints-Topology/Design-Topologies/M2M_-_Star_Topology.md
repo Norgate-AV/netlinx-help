@@ -8,11 +8,11 @@ The figure below shows the M2M system configured in a star topology to take
 advantage of the fact that each NetLinx master supports multiple connections to
 masters:
 
-![](M2M%20-%20StarTopology.jpg)
+![](../../../assets/img/M2M%20-%20StarTopology.jpg)
 
 In a Star topology, the URL Lists would be configured as shown below:
 
-![](M2M%20-%20StarTopology%20URL%20Lists.jpg)
+![](../../../assets/img/M2M%20-%20StarTopology%20URL%20Lists.jpg)
 
 Note: The system number is being used here for readability, the actual URL/IP
 address must be entered into the URL List.
@@ -37,10 +37,10 @@ topology of the interconnections!
 
 See Also
 
-- [M2M -](M2M_-_Design_Considerations,_Constraints,_and_Topologies.md)
-  [Design Considerations, Constraints, and Topologies](M2M_-_Design_Topologies.md)
+- [M2M -](../index.md)
+  [Design Considerations, Constraints, and Topologies](index.md)
 
-- [M2M - Design Topologies](M2M_-_Design_Topologies.md)
+- [M2M - Design Topologies](index.md)
 
 - [M2M - Cascade Topology](M2M_-_Cascade_Topology.md)
 

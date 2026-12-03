@@ -9,7 +9,7 @@ Creates a specified directory path.
 Syntax:
 
 ```
-SLONG FILE_CREATEDIR (CHAR DirPath\[ \])
+SLONG FILE_CREATEDIR (CHAR DirPath[ ])
 
 ```
 
@@ -18,8 +18,8 @@ SLONG FILE_CREATEDIR (CHAR DirPath\[ \])
 
 - The subdirectories must be created one level at a time.
 
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 Parameters:
@@ -38,12 +38,10 @@ Result:
 
 Example:
 
+```c linenums="1"
+FILE_CREATEDIR('\CDLIST\')
+FILE_CREATEDIR('\CDLIST\TEMP\')
 ```
-FILE_CREATEDIR'\CDLIST\\)
-
-```
-
-FILE_CREATEDIR'\\ CDLIST\TEMP\\)
 
 Creates both \CDLIST and \CDLIST\TEMP subdirectories.
 

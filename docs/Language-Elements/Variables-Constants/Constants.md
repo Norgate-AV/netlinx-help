@@ -4,7 +4,7 @@ title: Constants
 
 # Constants
 
-Constants are defined in the [DEFINE_CONSTANT](DEFINE_CONSTANT.md) section.
+Constants are defined in the [DEFINE_CONSTANT](../../NetLinx-Keywords/Define-Keywords/DEFINE_CONSTANT.md) section.
 
 ```c linenums="1"
 DEFINE_CONSTANT
@@ -41,7 +41,7 @@ The value assigned to a constant can be specified in one the formats listed belo
 
 ## See Also
 
--   [Variables & Constants](Variables_&_Constants.md)
+-   [Variables & Constants](index.md)
 -   [Variables](Variables.md)
 -   [Local Variables](Local_Variables.md)
 -   [Global Variables](Global_Variables.md)

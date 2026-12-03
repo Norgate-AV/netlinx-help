@@ -17,7 +17,7 @@ reached).
 Syntax:
 
 ```
-SLONG WC_FILE_READ (LONG HFile, WIDECHAR Buffer\[ \], LONG BufLen)
+SLONG WC_FILE_READ (LONG HFile, WIDECHAR Buffer[ ], LONG BufLen)
 
 ```
 
@@ -43,12 +43,12 @@ Result:
 
 Example:
 
-```
-WIDECHAR wcBuffer\[1024\]
+```c linenums="1"
+WIDECHAR wcBuffer[1024]
 
-```
 
 nBytes = WC_FILE_READ (HFile, wcBuffer, 1024)
+```
 
 See Also
 
@@ -58,6 +58,6 @@ See Also
 
 - [WC_FILE_WRITE_LINE](WC_FILE_WRITE_LINE.md)
 
-- [Reading and Writing to Files](Reading_and_Writing_to_Files.md)
+- [Reading and Writing to Files](../../Unicode/Reading_and_Writing_to_Files.md)
 
 - [Unicode Keywords](Unicode_Keywords.md)

@@ -14,7 +14,7 @@ CLKMGR_GET_DAYLIGHTSAVINGS_OFFSET ( CLKMGR_TIMEOFFSET_STRUCT T)
 
 ```
 
-The function returns a negative [SLONG](SLONG.md) value if it encounters an
+The function returns a negative [SLONG](../SLONG.md) value if it encounters an
 error.
 
 See Also

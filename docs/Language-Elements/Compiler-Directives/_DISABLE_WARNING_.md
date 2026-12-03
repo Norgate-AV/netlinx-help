@@ -4,7 +4,7 @@ title: "#DISABLE_WARNING"
 
 # \#DISABLE_WARNING
 
-This [Compiler Directive](Compiler_Directives.md) disables a specified warning message from being
+This [Compiler Directive](index.md) disables a specified warning message from being
 displayed after the program is compiled.
 
 ## Syntax
@@ -42,5 +42,5 @@ Add the following to the AXS file to disable the `C10571` warning:
 -   [\#IF_NOT_DEFINED](_IF_NOT_DEFINED.md)
 -   [\#INCLUDE](_INCLUDE.md)
 -   [\#WARN](_WARN.md)
--   [Compiler Keywords](Compiler_Keywords.md)
--   [Compilation Warnings](Compiler_Warnings.md)
+-   [Compiler Keywords](../../NetLinx-Keywords/Compiler_Keywords.md)
+-   [Compilation Warnings](../../Compiler-Warnings-Errors/Compiler-Warnings/Compiler_Warnings.md)

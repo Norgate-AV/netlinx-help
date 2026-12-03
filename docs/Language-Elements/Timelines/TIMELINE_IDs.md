@@ -4,7 +4,7 @@ title: TIMELINE IDs
 
 # TIMELINE IDs
 
-When creating a [TIMELINE_EVENT](TIMELINE_EVENT.md),  the timeline ID must be a user defined long
+When creating a [TIMELINE_EVENT](../../NetLinx-Keywords/Timeline-Keywords/TIMELINE_EVENT.md),  the timeline ID must be a user defined long
 constant.
 
 -   The NetLinx compiler will not semantic check the type of the timeline ID, and the NetLinx

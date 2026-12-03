@@ -12,7 +12,7 @@ macro.
 Example:
 
 ```
-WIDECHAR wcData\[\] = WC('Unicode String')
+WIDECHAR wcData[] = WC('Unicode String')
 
 ```
 

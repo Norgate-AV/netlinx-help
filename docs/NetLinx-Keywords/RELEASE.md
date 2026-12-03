@@ -7,15 +7,17 @@ title: RELEASE
 The RELEASE keyword is used to declare a block of code to be executed when a
 release event is received for the associated device and channel.
 
-RELEASE \[DEVICE,CHANNEL\]
+```c linenums="1"
+RELEASE [DEVICE,CHANNEL]
 
-RELEASE \[DEVCHAN[]\]
+RELEASE [DEVCHAN[]]
 
 {
 
- // statements
+ // statements
 
 }
+```
 
 Parameters:
 

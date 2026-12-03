@@ -20,9 +20,11 @@ primary device cannot be taken off-line or be removed from the system.
 
 An example of virtual devices is shown below:
 
+```c linenums="1"
 DEFINE_COMBINE
 
 (VDevice, Panel1, Panel2, Panel3)
+```
 
 The example above combines the three touch panel devices: Panel1, Panel2 and
 Panel3. Whenever an input change occurs on any of the three devices, NetLinx
@@ -41,9 +43,11 @@ and Panel3). Any input events for any device in the array will appear to the
 program as coming from the virtual device. Output changes directed to the
 virtual device or any device in the set is sent to all devices in the array.
 
+```c linenums="1"
 DEFINE_COMBINE
 
-(VDevice, DEV\[ \])
+(VDevice, DEV[ ])
+```
 
 An advantage of using a device array is that the set can be manipulated at
 run-time to add or remove devices. A device that is added to the set is combined
@@ -57,8 +61,8 @@ effect on said events.
 
 See Also
 
-- [Combining Devices, Levels and Channels](Combining_Devices_Levels_and_Channels.md)
+- [Combining Devices, Levels and Channels](../../Combining-Devices-Levels-Channels/index.md)
 
-- [Combine & Uncombine Keywords](COMBINE_&_UNCOMBINE_Keywords.md)
+- [Combine & Uncombine Keywords](../COMBINE_&_UNCOMBINE_Keywords.md)
 
 - [DEFINE Keywords](DEFINE_Keywords.md)

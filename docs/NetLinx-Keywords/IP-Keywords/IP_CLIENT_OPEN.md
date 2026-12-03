@@ -8,21 +8,21 @@ Opens a port for IP communication with a server.
 
 Syntax:
 
-```
+```c linenums="1"
 SLONG IP_CLIENT_OPEN
 
-    (INTEGER LocalPort,
+    (INTEGER LocalPort,
 
+
+    CHAR ServerAddress[ ],
+
+    LONG ServerPort,
+
+    INTEGER Protocol)
 ```
 
-    CHAR ServerAddress\[ \],
-
-    LONG ServerPort,
-
-    INTEGER Protocol)
-
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 Parameters:
@@ -50,7 +50,7 @@ If this parameter is not specified, TCP (1) is assumed. The constants IP_TCP,
 IP_UDP and IP_UDP_2WAY can be used to specify this parameter.
 
 Result: This function always returns 0. Errors are returned via the DATA_EVENT
-[ONERROR](ONERROR.md) method.
+[ONERROR](../ONERROR.md) method.
 
 The following errors may be returned:
 
@@ -85,4 +85,4 @@ See Also
 
 - [IP_CLIENT_CLOSE](IP_CLIENT_CLOSE.md)
 
-- [IP Communication](Internet_Protocol_IP_Communication_Advanced_Programmers_.md)
+- [IP Communication](../../IP-Communication/index.md)

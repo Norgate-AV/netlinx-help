@@ -13,6 +13,7 @@ distribute the information to multiple devices on other masters.
 
 Code Example: Tracking Online/Offline State In a Remote Master
 
+```c linenums="1"
 DEFINE_DEVICE
 
 SYSTEM4 = 0:1:4
@@ -21,33 +22,34 @@ DEFINE_VARIABLE
 
 INTEGER SYSTEM4_STATUS
 
-DEFINE_EVENT   
+DEFINE_EVENT
 
-DATA_EVENT\[SYSTEM4\]
+DATA_EVENT[SYSTEM4]
 
- {
+ {
 
-     ONLINE:
+     ONLINE:
 
-     {
+     {
 
-      SYSTEM4_STATUS = 1
+      SYSTEM4_STATUS = 1
 
-     }
+     }
 
-     OFFLINE:
+     OFFLINE:
 
-    {
+    {
 
-      SYSTEM4_STATUS = 0
+      SYSTEM4_STATUS = 0
 
-     }
+     }
 
- }
+ }
+```
 
 See Also
 
-- [Master-To-Master (M2M)](<Master-To-Master_(M2M).htm>)
+- [Master-To-Master (M2M)](../index.md)
 
 - [Configuring and Programming M2M Systems](Configuring_and_Programming_M2M_Systems.md)
 
@@ -55,6 +57,6 @@ See Also
 
 - [Using Telnet with M2M Systems](Using_Telnet_with_M2M_Systems.md)
 
-- [M2M - Design Considerations, Constraints, and Topologies](M2M_-_Design_Considerations,_Constraints,_and_Topologies.md)
+- [M2M - Design Considerations, Constraints, and Topologies](../Design-Constraints-Topology/index.md)
 
 - [M2M - Processing Queues and Troubleshooting](M2M_-_Processing_Queues_and_Troubleshooting.md)

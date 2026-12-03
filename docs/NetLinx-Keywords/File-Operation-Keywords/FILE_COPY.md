@@ -9,12 +9,12 @@ Copies the specified file.
 Syntax:
 
 ```
-SLONG FILE_COPY (CHAR SrcFilePath\[ \], CHAR DstFilePath\[ \])
+SLONG FILE_COPY (CHAR SrcFilePath[ ], CHAR DstFilePath[ ])
 
 ```
 
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 Parameters:
@@ -35,12 +35,12 @@ Result:
 
 Example:
 
-```
+```c linenums="1"
 // copy OLDFILE.TXT in the current directory to NEWFILE.TXT
 
-```
 
 Result = File_Copy('OLDFILE.TXT', 'NEWFILE.TXT')
+```
 
 Note: If either path name fails to specify a directory, the current directory is
 assumed. The current directory is either the top-level directory or the

@@ -14,7 +14,7 @@ WAIT_UNTIL <condition> ['<name>']
 
 {
 
- (\* wait statements \*)
+ (* wait statements *)
 
 }
 ```
@@ -24,6 +24,6 @@ no parameters.
 
 See Also
 
-- [Waits](Waits.md)
+- [Waits](../Language-Elements/Waits/index.md)
 - [TIMED_WAIT_UNTIL](TIMED_WAIT_UNTIL.md)
-- [WAIT Keywords](WAIT_Keywords.md)
+- [WAIT Keywords](../Language-Elements/Waits/WAIT_Keywords.md)

@@ -16,8 +16,8 @@ The Bitwise Operators are listed below:
 | \|       | Bitwise Or  | [BOR](BOR_.md)              |
 | ^        | Bitwise XOR | [BXOR](BXOR_.md)            |
 | ~        | Bitwise Not | [BNOT](BNOT_.md)            |
-| \<\<     | Shift Left  | [LSHIFT](<LSHIFT_(__).htm>) |
-| \>\>     | Shift Right | [RSHIFT](<RSHIFT_(_).htm>)  |
+| \<\<     | Shift Left  | [LSHIFT](<LSHIFT_(__).md>) |
+| \>\>     | Shift Right | [RSHIFT](<RSHIFT_(_).md>)  |
 
 See Also
 

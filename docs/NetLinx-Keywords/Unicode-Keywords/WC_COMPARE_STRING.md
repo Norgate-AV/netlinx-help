@@ -13,7 +13,9 @@ Note: The '?' is equivalent to a wildcard.
 
 Syntax::
 
-INTEGER WC_COMPARE_STRING(WIDECHAR STR1\[\], WIDECHAR STR2\[\])
+```c linenums="1"
+INTEGER WC_COMPARE_STRING(WIDECHAR STR1[], WIDECHAR STR2[])
+```
 
 Parameters:
 

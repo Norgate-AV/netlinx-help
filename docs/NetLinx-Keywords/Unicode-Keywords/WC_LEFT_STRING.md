@@ -10,7 +10,7 @@ string.
 Syntax:
 
 ```
-WIDECHAR\[ \] WC_LEFT_STRING (WIDECHAR STRING\[ \], LONG Count)
+WIDECHAR[ ] WC_LEFT_STRING (WIDECHAR STRING[ ], LONG Count)
 
 ```
 
@@ -26,14 +26,14 @@ Result:
 
 Example:
 
-```
-wcSTRING = \_WC('ABCDEFG')
+```c linenums="1"
+wcSTRING = _WC('ABCDEFG')
 
-```
 
 wcSubstr = WC_LEFT_STRING(wcSTRING, 3)
 
 // wcSubstr = 'ABC'
+```
 
 See Also
 

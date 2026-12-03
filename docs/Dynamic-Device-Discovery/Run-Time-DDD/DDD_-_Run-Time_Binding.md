@@ -39,7 +39,7 @@ one-to-one correspondence.
   the master’s Web interface.
 
 - Static bindings, as defined in the NetLinx program via
-  [STATIC_PORT_BINDING()](<STATIC_PORT_BINDING().htm>) calls, are not affected
+  [STATIC_PORT_BINDING()](<../../NetLinx-Keywords/STATIC_PORT_BINDING().md>) calls, are not affected
   by automatic or manual binding.
 
 DDD - Binding Persistence
@@ -76,12 +76,12 @@ manually via the Web interface.
 
 See Also
 
-- [Dynamic Device Discovery (DDD)](<Dynamic_Device_Discovery_(DDD).htm>)
+- [Dynamic Device Discovery (DDD)](<../Dynamic_Device_Discovery_(DDD).md>)
 
 - [DDD - Run-Time Dynamic Device Discovery](DDD_-_Run-Time_Dynamic_Device_Discovery.md)
 
-- [DDD - Static Binding vs Dynamic Binding](DDD_-_Static_Binding_vs_Dynamic_Binding.md)
+- [DDD - Static Binding vs Dynamic Binding](../Static-Dynamic-Binding/DDD_-_Static_Binding_vs_Dynamic_Binding.md)
 
-- [DDD - Duet Module Download and Resolution](DDD_-_Duet_Module_Download_and_Resolution.md)
+- [DDD - Duet Module Download and Resolution](../DDD_-_Duet_Module_Download_and_Resolution.md)
 
-- [DDD - Device SDK Classes and Constants](DDD_-_Device_SDK_Classes_and_Constants.md)
+- [DDD - Device SDK Classes and Constants](../DDD_-_Device_SDK_Classes_and_Constants.md)

@@ -12,17 +12,23 @@ Note: The symbol \<\< is equivalent to LSHIFT.
 
 For example,
 
+```c linenums="1"
 INT2 = INT1 LSHIFT 2
+```
 
 is equivalent to
 
-INT2 = INT1 \<\< 2
+```c linenums="1"
+INT2 = INT1 << 2
+```
 
 Both statements shift INT1 left 2 positions.
 
 Either statement could be replaced with the following:
 
-INT2 = INT1 \* 4
+```c linenums="1"
+INT2 = INT1 * 4
+```
 
 See Also
 

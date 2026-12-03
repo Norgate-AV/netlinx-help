@@ -22,7 +22,7 @@ WAIT time ['<name>']
     restarted.
 
 The NetLinx interpreter accepts any type of number (including Floats and Doubles) for
-[WAIT](WAIT.md) times but it casts them to an unsigned 32-bit number, i.e. a long.
+[WAIT](../../NetLinx-Keywords/WAIT.md) times but it casts them to an unsigned 32-bit number, i.e. a long.
 
 So the max wait time `2^32` or `4294967295` 100th's of a second, as written in code:
 

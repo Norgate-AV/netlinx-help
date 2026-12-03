@@ -10,7 +10,7 @@ as the active time server entry.
 Syntax:
 
 ```
-CLKMGR_SET_ACTIVE_TIMESERVER (CONSTANT CHAR IP\[\])
+CLKMGR_SET_ACTIVE_TIMESERVER (CONSTANT CHAR IP[])
 
 ```
 

@@ -24,9 +24,9 @@ Result:
 Example:
 
 ```c linenums="1"
-Num = RANDOM_NUMBER(1000) // 0 \<= Num \< 1000
+Num = RANDOM_NUMBER(1000) // 0 <= Num < 1000
 ```
 
 See Also
 
-- [Variables Keywords](Variables_Keywords.md)
+- [Variables Keywords](../Language-Elements/Variables-Constants/Variables_Keywords.md)

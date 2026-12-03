@@ -11,19 +11,19 @@ Syntax:
 ```c linenums="1"
 IP_SET_OPTION
 
-    (INTEGER LocalPort,
+    (INTEGER LocalPort,
+
+    INTEGER OptionID,
+
+    INTEGER OptionValue)
 ```
-
-    INTEGER OptionID,
-
-    INTEGER OptionValue)
 
 Parameters:
 
 - LocalPort - a user-defined (non-zero) integer value representing the local
   port on the client machine to use for this conversation. This local port
-  number was previously specified in an [IP_CLIENT_OPEN](IP_CLIENT_OPEN.md) or
-  [IP_SERVER_OPEN](IP_SERVER_OPEN.md) call.
+  number was previously specified in an [IP_CLIENT_OPEN](IP-Keywords/IP_CLIENT_OPEN.md) or
+  [IP_SERVER_OPEN](IP-Keywords/IP_SERVER_OPEN.md) call.
 - OptionID - Identifier value for the option to be set.
 
 Valid option IDs are:
@@ -61,5 +61,5 @@ IP_SET_OPTION(PORT1, IP_MULTICAST_TTL_OPTION,IP_TTL_REGION)
 
 See Also
 
-- [Internet Protocol (IP) Communication](Internet_Protocol_IP_Communication_Advanced_Programmers_.md)
-- [IP Keywords](IP_Keywords.md)
+- [Internet Protocol (IP) Communication](../IP-Communication/index.md)
+- [IP Keywords](IP-Keywords/IP_Keywords.md)

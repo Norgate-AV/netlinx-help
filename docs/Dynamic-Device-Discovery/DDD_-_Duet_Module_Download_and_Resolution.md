@@ -54,10 +54,10 @@ re-retrieve the module.
 
 See Also
 
-- [Dynamic Device Discovery (DDD)](<Dynamic_Device_Discovery_(DDD).htm>)
+- [Dynamic Device Discovery (DDD)](<Dynamic_Device_Discovery_(DDD).md>)
 
-- [DDD - Run-Time Dynamic Device Discovery](DDD_-_Run-Time_Dynamic_Device_Discovery.md)
+- [DDD - Run-Time Dynamic Device Discovery](Run-Time-DDD/DDD_-_Run-Time_Dynamic_Device_Discovery.md)
 
-- [DDD - Static Binding vs Dynamic Binding](DDD_-_Static_Binding_vs_Dynamic_Binding.md)
+- [DDD - Static Binding vs Dynamic Binding](Static-Dynamic-Binding/DDD_-_Static_Binding_vs_Dynamic_Binding.md)
 
 - [DDD - Device SDK Classes and Constants](DDD_-_Device_SDK_Classes_and_Constants.md)

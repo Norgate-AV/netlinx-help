@@ -4,7 +4,7 @@ title: "#IF_NOT_DEFINED"
 
 # \#IF_NOT_DEFINED
 
-This [Compiler Directive](Compiler_Directives.md)  is used to define conditional compilation similar
+This [Compiler Directive](index.md)  is used to define conditional compilation similar
 to [\#IF_DEFINED](_IF_DEFINED.md).
 
 -   The code following the [\#IF_NOT_DEFINED](_IF_NOT_DEFINED.md) and before [\#ELSE](_ELSE.md) (or
@@ -32,5 +32,5 @@ to [\#IF_DEFINED](_IF_DEFINED.md).
 -   [\#IF_DEFINED](_IF_DEFINED.md)
 -   [\#INCLUDE](_INCLUDE.md)
 -   [\#WARN](_WARN.md)
--   [Compiler Keywords](Compiler_Keywords.md)
--   [Compilation Warnings](Compiler_Warnings.md)
+-   [Compiler Keywords](../../NetLinx-Keywords/Compiler_Keywords.md)
+-   [Compilation Warnings](../../Compiler-Warnings-Errors/Compiler-Warnings/Compiler_Warnings.md)

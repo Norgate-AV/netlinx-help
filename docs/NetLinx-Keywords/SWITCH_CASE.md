@@ -15,6 +15,7 @@ CASE value (a numeric constant or a string literal).
 
 Structure:
 
+```c linenums="1"
 SWITCH (x)
 
 {
@@ -38,9 +39,11 @@ default : // do stuff when x is not 1 or 2
 }
 
 }
+```
 
 This is programmatically the same as:
 
+```c linenums="1"
 If (x = 1) //do stuff when x = 1
 
 {
@@ -54,6 +57,7 @@ else if (x=2) //do stuff when x = 2
 }
 
 else // do stuff when x is not 1 or 2
+```
 
 Rules:
 
@@ -76,53 +80,55 @@ Rules:
 
 For example:
 
+```c linenums="1"
 SWITCH (var)
 
 {
 
-     CASE 1:
+     CASE 1:
 
-     {
+     {
 
-               (\*statements go here\*)
+               (*statements go here*)
 
-     BREAK
+     BREAK
 
-     }
+     }
 
-     CASE 3:
+     CASE 3:
 
-     {
+     {
 
-               (\*statements go here\*)
+               (*statements go here*)
 
-     BREAK
+     BREAK
 
-     }
+     }
 
-     CASE 5:
+     CASE 5:
 
-     {
+     {
 
-               (\*statements go here\*)
+               (*statements go here*)
 
-     BREAK
+     BREAK
 
-     }
+     }
 
-     DEFAULT:
+     DEFAULT:
 
-     {
+     {
 
-               (\*statements go here\*)
+               (*statements go here*)
 
-     BREAK
+     BREAK
 
-     }
+     }
 
 }
+```
 
 See Also:
 
-- [Conditional Keywords](Conditional_Keywords.md)
+- [Conditional Keywords](../Language-Elements/Loops/Conditional_Keywords.md)
 - [BREAK](BREAK.md)

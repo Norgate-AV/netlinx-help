@@ -20,4 +20,4 @@ The NetLinx language supports the following Compiler Directives:
 
 See Also
 
-- [Compiler Keywords](Compiler_Keywords.md)
+- [Compiler Keywords](../../NetLinx-Keywords/Compiler_Keywords.md)

@@ -14,8 +14,8 @@ SLONG SET_SYSTEM_NUMBER(INTEGER newSystemNum)
 
 ```
 
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 Parameters:
@@ -47,6 +47,6 @@ See Also
 
 - [SET Keywords](SET_Keywords.md)
 
-- [GET_SYSTEM_NUMBER](GET_SYSTEM_NUMBER.md)
+- [GET_SYSTEM_NUMBER](../Get-Keywords/GET_SYSTEM_NUMBER.md)
 
-- [GET Keywords](GET_Keywords.md)
+- [GET Keywords](../Get-Keywords/GET_Keywords.md)

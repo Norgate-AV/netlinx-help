@@ -25,11 +25,11 @@ UNCOMBINE_XXXX function is invoked).
 
 For program code examples demonstrating the use of
 [COMBINE_CHANNELS](COMBINE_CHANNELS.md) and UNCOMBINE_CHANNELS, refer to the
-[Combining and Uncombining Channels](Combining_and_Uncombining_Channels.md)
+[Combining and Uncombining Channels](../Combining-Devices-Levels-Channels/Combining_and_Uncombining_Channels.md)
 topic.
 
 See Also
 
 - [Combine & Uncombine Keywords](COMBINE_&_UNCOMBINE_Keywords.md)
 - [COMBINE_CHANNELS](COMBINE_CHANNELS.md)
-- [Combining and Uncombining Channels](Combining_and_Uncombining_Channels.md)
+- [Combining and Uncombining Channels](../Combining-Devices-Levels-Channels/Combining_and_Uncombining_Channels.md)

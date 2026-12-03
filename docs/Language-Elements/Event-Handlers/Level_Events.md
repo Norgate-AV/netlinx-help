@@ -26,16 +26,16 @@ It contains the information shown in the table below:
 
 | Property Name               | Type                  | Description                                   |
 | --------------------------- | --------------------- | --------------------------------------------- |
-| `Level.Input`               | [DEVLEV](DEVLEV.md)   | Device + Level that caused the event to occur |
-| `Level.Input.Device`        | [DEV](DEV.md)         | Device                                        |
-| `Level.Input.Device.Number` | [INTEGER](INTEGER.md) | Device number                                 |
-| `Level.Input.Device.Port`   | [INTEGER](INTEGER.md) | Device port                                   |
-| `Level.Input.Device.System` | [INTEGER](INTEGER.md) | System number                                 |
-| `Level.Input.Level`         | [INTEGER](INTEGER.md) | Level number                                  |
-| `Level.SourceDev`           | [DEV](DEV.md)         | Source Device of Level Event                  |
-| `Level.SourceDev.Number`    | [INTEGER](INTEGER.md) | Source Device Number                          |
-| `Level.SourceDev.Port`      | [INTEGER](INTEGER.md) | Source Device Port                            |
-| `Level.SourceDev.System`    | [INTEGER](INTEGER.md) | Source Device System                          |
+| `Level.Input`               | [DEVLEV](../../NetLinx-Keywords/DEVLEV.md)   | Device + Level that caused the event to occur |
+| `Level.Input.Device`        | [DEV](../../NetLinx-Keywords/DEV.md)         | Device                                        |
+| `Level.Input.Device.Number` | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | Device number                                 |
+| `Level.Input.Device.Port`   | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | Device port                                   |
+| `Level.Input.Device.System` | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | System number                                 |
+| `Level.Input.Level`         | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | Level number                                  |
+| `Level.SourceDev`           | [DEV](../../NetLinx-Keywords/DEV.md)         | Source Device of Level Event                  |
+| `Level.SourceDev.Number`    | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | Source Device Number                          |
+| `Level.SourceDev.Port`      | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | Source Device Port                            |
+| `Level.SourceDev.System`    | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | Source Device System                          |
 | `Level.Value`               | Numeric               | Level value                                   |
 
 The numeric value is stored either as a floating-point number or integer as appropriate, but the
@@ -59,7 +59,7 @@ LEVEL_EVENT[TEMP, 1]
 
 ## See Also
 
--   [Event Handlers](Event_Handlers.md)
+-   [Event Handlers](index.md)
 -   [Button Events](Button_Events.md)
 -   [Channel Events](Channel_Events.md)
 -   [Data Events](Data_Events.md)

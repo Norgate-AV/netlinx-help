@@ -17,5 +17,5 @@ device is initialized anytime the device comes online.
 See Also
 
 - [OFFLINE](OFFLINE.md)
-- [Data Events](Data_Events.md)
+- [Data Events](../Language-Elements/Event-Handlers/Data_Events.md)
 - [Data Event Keywords](Data_Event_Keywords.md)

@@ -9,13 +9,15 @@ Sets the Timezone.
 Syntax:
 
 ```
-CLKMGR_SET_TIMEZONE (CONSTANT CHAR TIMEZONE\[\])
+CLKMGR_SET_TIMEZONE (CONSTANT CHAR TIMEZONE[])
 
 ```
 
 Input string must have the correct format:
 
- UTC\[+\|-\]HH:MM
+```c linenums="1"
+ UTC[+|-]HH:MM
+```
 
 See Also
 

@@ -7,7 +7,7 @@ title: Arrays
 An _array_ is data structure that stores a collection of individual values that are of the same data
 type.
 
-The NetLinx language allows arrays of any of the [Intrinsic Data Types](Intrinsic_Data_Types.md), as
+The NetLinx language allows arrays of any of the [Intrinsic Data Types](../Data-Types/Intrinsic_Data_Types.md), as
 well as arrays of user-defined structures and classes.
 
 -   If an initialization statement is included in the variable declaration, the array dimension is
@@ -61,18 +61,18 @@ be greater than or equal to the corresponding array being assigned; otherwise th
 array being assigned is truncated to fit into the destination array. If a type mismatch is detected
 the compiler will issue an appropriate warning.
 
-The lengths of an array are determined by calling [LENGTH_ARRAY](LENGTH_ARRAY.md) and
-[MAX_LENGTH_ARRAY](MAX_LENGTH_ARRAY.md):
+The lengths of an array are determined by calling [LENGTH_ARRAY](../../NetLinx-Keywords/Array-Keywords/LENGTH_ARRAY.md) and
+[MAX_LENGTH_ARRAY](../../NetLinx-Keywords/Array-Keywords/MAX_LENGTH_ARRAY.md):
 
--   [LENGTH_ARRAY](LENGTH_ARRAY.md) returns the effective length of a dimension of an array: the
+-   [LENGTH_ARRAY](../../NetLinx-Keywords/Array-Keywords/LENGTH_ARRAY.md) returns the effective length of a dimension of an array: the
     length set implicitly through array initialization or explicitly through a call to
-    [SET_LENGTH_ARRAY](SET_LENGTH_ARRAY.md).
--   [MAX_LENGTH_ARRAY](MAX_LENGTH_ARRAY.md) is used to determine the maximum length of a dimension
+    [SET_LENGTH_ARRAY](../../NetLinx-Keywords/Array-Keywords/SET_LENGTH_ARRAY.md).
+-   [MAX_LENGTH_ARRAY](../../NetLinx-Keywords/Array-Keywords/MAX_LENGTH_ARRAY.md) is used to determine the maximum length of a dimension
     of an array.
 
-Changing an element in array does not change its length. [SET_LENGTH_ARRAY](SET_LENGTH_ARRAY.md) is
+Changing an element in array does not change its length. [SET_LENGTH_ARRAY](../../NetLinx-Keywords/Array-Keywords/SET_LENGTH_ARRAY.md) is
 used to change the effective length of an array when necessary, such as when you've added elements
-via a [FOR](FOR_loops.md) loop:
+via a [FOR](../Loops/FOR_loops.md) loop:
 
 ```c linenums="1"
 DEFINE_VARIABLE
@@ -99,7 +99,7 @@ SET_LENGTH_ARRAY(Array2,Len2 + Len1) // Set Array2 length to new length
 // end
 ```
 
-Multi-dimension arrays cannot be copied directly to another. Use [FOR](FOR.md) or [WHILE](WHILE.md)
+Multi-dimension arrays cannot be copied directly to another. Use [FOR](../../NetLinx-Keywords/FOR.md) or [WHILE](../../NetLinx-Keywords/WHILE.md)
 loops to copy them at the lowest dimension:
 
 ```c linenums="1"

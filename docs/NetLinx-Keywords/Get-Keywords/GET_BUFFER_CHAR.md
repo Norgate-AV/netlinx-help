@@ -23,7 +23,7 @@ Result = GET_BUFFER_CHAR (Array)
 - Array may be either a character array or wide character array; the operation
   is identical in either case.
 
-- Result is a [CHAR](CHAR.md) or [WIDECHAR](WIDECHAR.md) value depending on the
+- Result is a [CHAR](../CHAR.md) or [WIDECHAR](../WIDECHAR.md) value depending on the
   variable type of Array.
 
 See Also
@@ -32,8 +32,8 @@ See Also
 
 - [GET_BUFFER_STRING](GET_BUFFER_STRING.md)
 
-- [CREATE_BUFFER](CREATE_BUFFER.md)
+- [CREATE_BUFFER](../CREATE_BUFFER.md)
 
-- [CREATE_MULTI_BUFFER](CREATE_MULTI_BUFFER.md)
+- [CREATE_MULTI_BUFFER](../CREATE_MULTI_BUFFER.md)
 
-- [CLEAR_BUFFER](CLEAR_BUFFER.md)
+- [CLEAR_BUFFER](../CLEAR_BUFFER.md)

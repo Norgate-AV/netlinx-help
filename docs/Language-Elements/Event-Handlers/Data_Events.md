@@ -52,12 +52,12 @@ The following table lists the information contained in Data Objects:
 
 | Property Name        | Type                  | Description                    |
 | -------------------- | --------------------- | ------------------------------ |
-| `Data.Device`        | [DEV](DEV.md)         | Device                         |
-| `Data.Device.Number` | [INTEGER](INTEGER.md) | Device number                  |
-| `Data.Device.Port`   | [INTEGER](INTEGER.md) | Device port                    |
-| `Data.Device.System` | [INTEGER](INTEGER.md) | System number                  |
-| `Data.Number`        | [LONG](LONG.md)       | Event number                   |
-| `Data.Text`          | [CHAR](CHAR.md) Array | Text associated with the event |
+| `Data.Device`        | [DEV](../../NetLinx-Keywords/DEV.md)         | Device                         |
+| `Data.Device.Number` | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | Device number                  |
+| `Data.Device.Port`   | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | Device port                    |
+| `Data.Device.System` | [INTEGER](../../NetLinx-Keywords/INTEGER.md) | System number                  |
+| `Data.Number`        | [LONG](../../NetLinx-Keywords/LONG.md)       | Event number                   |
+| `Data.Text`          | [CHAR](../../NetLinx-Keywords/CHAR.md) Array | Text associated with the event |
 
 -   The _event number_ is a number associated with a command or error condition or the device ID
     associated with an online/offline event.
@@ -72,8 +72,8 @@ received via Internet protocol (IP):
 
 | Property Name     | Type                       | Description                                                                                                       |
 | ----------------- | -------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `Data.SourceIP`   | [CHAR](CHAR.md) <br> Array | IP address of the client/source application <br> **_Note_**: _The returned IP address appears as an IPv6 address_ |
-| `Data.SourcePort` | [LONG](LONG.md)            | Server/source port number                                                                                         |
+| `Data.SourceIP`   | [CHAR](../../NetLinx-Keywords/CHAR.md) <br> Array | IP address of the client/source application <br> **_Note_**: _The returned IP address appears as an IPv6 address_ |
+| `Data.SourcePort` | [LONG](../../NetLinx-Keywords/LONG.md)            | Server/source port number                                                                                         |
 
 Not all fields in the `DATA` object apply to all types of events. The following table shows which
 fields apply to which events.
@@ -91,7 +91,7 @@ An ‘X’ indicates that the field applies (or could apply) to the given event.
 
 NetLinx processes data received by a `DATA_EVENT` in real time. When data is received, it enters the
 message queue and triggers a data event. If a buffer has been created for the device, the data is
-placed within the buffer and can be used by either the `DATA_EVENT` or [mainline](MAINLINE.md).
+placed within the buffer and can be used by either the `DATA_EVENT` or [mainline](../Mainline.md).
 
 The data can be evaluated in two ways:
 
@@ -107,12 +107,12 @@ The data can be evaluated in two ways:
     `{STX,'The quick gray fox jumps over the lazy brown dog',ETX}`. By evaluating the buffer value,
     you can evaluate the entire string at once.
 
-Two other important aspects of the `DATA_EVENT` are the [ONLINE](ONLINE.md) and
-[OFFLINE](OFFLINE.md) event handlers. [ONLINE](ONLINE.md) and [OFFLINE](OFFLINE.md) events are
+Two other important aspects of the `DATA_EVENT` are the [ONLINE](../../NetLinx-Keywords/ONLINE.md) and
+[OFFLINE](../../NetLinx-Keywords/OFFLINE.md) event handlers. [ONLINE](../../NetLinx-Keywords/ONLINE.md) and [OFFLINE](../../NetLinx-Keywords/OFFLINE.md) events are
 triggered when the master recognizes a device has come on the bus or has dropped off the bus.
 
 NetLinx handles all device initializations and offline warning through the `DATA_EVENT`. Since every
-device triggers an [ONLINE](ONLINE.md) event when the master is reset, this not only ensures that
+device triggers an [ONLINE](../../NetLinx-Keywords/ONLINE.md) event when the master is reset, this not only ensures that
 the device will be initialized on startup, but also insures that the device will be initialized any
 time the device comes online.
 
@@ -123,9 +123,9 @@ The `DATA_EVENT` is evaluated on a need to know basis, rather than on each pass 
 The following example shows basic code for tracking a touch panel page.
 
 -   Assume that the variables have been properly defined in the
-    [DEFINE_VARIABLE](DEFINE_VARIABLE.md) section.
--   The [DEFINE_START](DEFINE_START.md) section contains the creation of the buffer and the
-    [DEFINE_PROGRAM](DEFINE_PROGRAM.md) section contains the string evaluation.
+    [DEFINE_VARIABLE](../../NetLinx-Keywords/Define-Keywords/DEFINE_VARIABLE.md) section.
+-   The [DEFINE_START](../../NetLinx-Keywords/Define-Keywords/DEFINE_START.md) section contains the creation of the buffer and the
+    [DEFINE_PROGRAM](../../NetLinx-Keywords/Define-Keywords/DEFINE_PROGRAM.md) section contains the string evaluation.
 
 ```c linenums="1"
 DEFINE_START

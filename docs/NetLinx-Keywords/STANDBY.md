@@ -4,7 +4,7 @@ title: STANDBY
 
 # STANDBY
 
-This keyword defines a section in a [DATA event handler](Data_Events.md) for
+This keyword defines a section in a [DATA event handler](../Language-Elements/Event-Handlers/Data_Events.md) for
 processing STANDBY notifications.
 
 This event is triggered when the master recognizes that a device on the bus has
@@ -15,5 +15,5 @@ dropped.
 
 See Also
 
-- [Data Events](Data_Events.md)
+- [Data Events](../Language-Elements/Event-Handlers/Data_Events.md)
 - [Data Event Keywords](Data_Event_Keywords.md)

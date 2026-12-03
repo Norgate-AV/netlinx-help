@@ -8,10 +8,12 @@ Returns the domain name and list of DNS server IP addresses that the specified
 device is programmed to utilize. The order of the returned list is the preferred
 server order.
 
+```c linenums="1"
 SLONG GET_DNS_LIST(DEV Device,DNS_STRUCT DnsList )
+```
 
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 Parameters:
@@ -32,33 +34,35 @@ Remarks:
 
 - The function requires a DNS_STRUCT. The DNS_STRUCT is predefined as follows:
 
+```c linenums="1"
 STRUCTURE DNS_STRUCT
 
 {
 
- CHAR  DomainName\[68\] // domain suffix (e.g. AMX.com)
+ CHAR  DomainName[68] // domain suffix (e.g. AMX.com)
 
- CHAR DNS1\[15\]  // IP address of 1st DNS server
+ CHAR DNS1[15]  // IP address of 1st DNS server
 
- CHAR DNS2\[15\]  // IP address of 2nd DNS server
+ CHAR DNS2[15]  // IP address of 2nd DNS server
 
- CHAR DNS3\[15\]  // IP address of 3rd DNS server
+ CHAR DNS3[15]  // IP address of 3rd DNS server
 
 }
+```
 
 Example:
 
-```
+```c linenums="1"
 DNS_STRUCT DnsList
 
-```
 
 result = GET_DNS_LIST(0:0:0,DnsList)
+```
 
 See Also
 
 - [GET Keywords](GET_Keywords.md)
 
-- [SET_DNS_LIST](SET_DNS_LIST.md)
+- [SET_DNS_LIST](../Set-Keywords/SET_DNS_LIST.md)
 
-- [SET Keywords](SET_Keywords.md)
+- [SET Keywords](../Set-Keywords/SET_Keywords.md)

@@ -13,7 +13,7 @@ Syntax:
 ```
 INTEGER TIMELINE_CREATE
 
-(LONG Id, LONG Times\[ \],LONG Length, LONG Relative, LONG Repeat)
+(LONG Id, LONG Times[ ],LONG Length, LONG Relative, LONG Repeat)
 
 ```
 
@@ -45,10 +45,10 @@ Parameters:
 
 See Also
 
-- [Timeline Functions](Timeline_Functions.md)
+- [Timeline Functions](../../Language-Elements/Timelines/Timeline_Functions.md)
 
 - [TIMELINE IDs](TIMELINE_IDs.md)
 
-- [TIMELINE example](TIMELINE_example.md)
+- [TIMELINE example](../../Language-Elements/Timelines/TIMELINE_example.md)
 
 - [TIMELINE Keywords](TIMELINE_Keywords.md)

@@ -19,53 +19,53 @@ particular channel).
 
 There are five different types of events:
 
-- [Button Events](Button_Events.md)
+- [Button Events](../../Language-Elements/Event-Handlers/Button_Events.md)
 
-- [Channel Events](Channel_Events.md)
+- [Channel Events](../../Language-Elements/Event-Handlers/Channel_Events.md)
 
-- [Data Events](Data_Events.md)
+- [Data Events](../../Language-Elements/Event-Handlers/Data_Events.md)
 
-- [Level Events](Level_Events.md)
+- [Level Events](../../Language-Elements/Event-Handlers/Level_Events.md)
 
-- [Time line Events](TIMELINE_EVENT.md)
+- [Time line Events](../Timeline-Keywords/TIMELINE_EVENT.md)
 
 Example:
 
-```
+```c linenums="1"
 DEFINE_EVENT
 
-```
 
-BUTTON_EVENT\[TP,21\]
+BUTTON_EVENT[TP,21]
 
-   (\* KC REPEAT 'A' \*)
+   (* KC REPEAT 'A' *)
 
 {
 
-   PUSH:
+   PUSH:
 
-   {SEND_STRING KC, 'A'
+   {SEND_STRING KC, 'A'
 
-   }
+   }
 
-   RELEASE:
+   RELEASE:
 
-   {
+   {
 
-   }
+   }
 
-   HOLD\[5,REPEAT\]:
+   HOLD[5,REPEAT]:
 
-   {
+   {
 
-   SEND_STRING KC, 'A'
+   SEND_STRING KC, 'A'
 
-   }
+   }
 
 }
+```
 
 See Also
 
 - [DEFINE Keywords](DEFINE_Keywords.md)
 
-- [Event Handler Keywords](Event_Handler_Keywords.md)
+- [Event Handler Keywords](../../Language-Elements/Event-Handlers/Event_Handler_Keywords.md)

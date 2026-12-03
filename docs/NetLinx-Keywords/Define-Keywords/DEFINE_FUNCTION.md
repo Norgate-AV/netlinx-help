@@ -6,13 +6,15 @@ title: DEFINE_FUNCTION
 
 This keyword defines the implementation of a NetLinx function.
 
-DEFINE_FUNCTION \[\<return type\>\] FnName(P1,P2,...)
+```c linenums="1"
+DEFINE_FUNCTION [<return type>] FnName(P1,P2,...)
 
 {
 
-     // function statements
+     // function statements
 
 }
+```
 
 The return type is optional and can be any intrinsic data type or array of
 intrinsic types that NetLinx supports except a structure or an array of
@@ -28,48 +30,52 @@ DEFINE_CALL must be used as a standalone statement.
 
 The basic structure is:
 
-DEFINE_FUNCTION \[\<return type\>\]\<name\>\[(\<param1\>,\<param2\>, … \<
-parameN\>)\]
+```c linenums="1"
+DEFINE_FUNCTION [<return type>]<name>[(<param1>,<param2>, … <
+parameN>)]
 
 {
 
-     (\*  statements  \*)
+     (*  statements  *)
 
 }
+```
 
 The following DEFINE_FUNCTION creates a subroutine to cube a number and returns
 a LONG integer value:
 
+```c linenums="1"
 DEFINE_FUNCTION LONG CUBEIT (LONG VALUE)
 
 {
 
-     STACK_VAR RESULT
+     STACK_VAR RESULT
 
-     RESULT = VALUE \* VALUE \* VALUE
+     RESULT = VALUE * VALUE * VALUE
 
-     RETURN RESULT
+     RETURN RESULT
 
 }
 
 DEFINE_PROGRAM
 
-PUSH\[TP1, 1\]
+PUSH[TP1, 1]
 
 {
 
-     CUBED_VAL = CUBEIT ( 3 )
+     CUBED_VAL = CUBEIT ( 3 )
 
-     (\* CUBED_VAL = 27 \*)
+     (* CUBED_VAL = 27 *)
 
 }
+```
 
 See Also
 
-- [Subroutines](Subroutines.md)
+- [Subroutines](../../Language-Elements/Subroutines-Functions/index.md)
 
-- [Subroutines - Calling Parameters](Subroutines_-_Calling_Parameters.md)
+- [Subroutines - Calling Parameters](../../Language-Elements/Subroutines-Functions/Subroutines_-_Calling_Parameters.md)
 
-- [Subroutines - Return Statements](Subroutines_-_Return_Statements.md)
+- [Subroutines - Return Statements](../../Language-Elements/Subroutines-Functions/Subroutines_-_Return_Statements.md)
 
-- [SYSTEM_CALL Subroutines](System_Call_Subroutines.md)
+- [SYSTEM_CALL Subroutines](../../Language-Elements/Subroutines-Functions/System_Call_Subroutines.md)

@@ -15,13 +15,13 @@ Example:
 STRUCTURE DEVLEV
 
 {
-```
 
- DEV  Device
+ DEV  Device
 
- INTEGER Level
+ INTEGER Level
 
 }
+```
 
 See Also:
 

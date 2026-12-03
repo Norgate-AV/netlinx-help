@@ -19,7 +19,6 @@ Example:
 
 ```c linenums="1"
 DEFINE_VARIABLE
-```
 
 SLONG Var1, Var2, VarMin
 
@@ -31,10 +30,11 @@ Var2 = 200
 
 DEFINE_PROGRAM
 
-VarMin = MIN_VALUE(Var1,Var2)  // VarMin = 100
+VarMin = MIN_VALUE(Var1,Var2)  // VarMin = 100
+```
 
 See Also
 
 - [MAX_VALUE](MAX_VALUE.md)
-- [Variables](Variables.md)
-- [Variables Keywords](Variables_Keywords.md)
+- [Variables](../Language-Elements/Assignments/Variables.md)
+- [Variables Keywords](../Language-Elements/Variables-Constants/Variables_Keywords.md)

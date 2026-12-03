@@ -9,12 +9,12 @@ Reads a line of data from the specified file.
 Syntax:
 
 ```
-SLONG FILE_READ_LINE (LONG HFile, CHAR Buffer\[ \], LONG BufLen)
+SLONG FILE_READ_LINE (LONG HFile, CHAR Buffer[ ], LONG BufLen)
 
 ```
 
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 Parameters:
@@ -50,12 +50,12 @@ last line was read.
 
 Example:
 
-```
-CHAR Buffer\[80\]
+```c linenums="1"
+CHAR Buffer[80]
 
-```
 
 nBytes = FILE_READ_LINE (HFile, Buffer, 80)
+```
 
 See Also
 
@@ -63,4 +63,4 @@ See Also
 
 - [FILE_READ](FILE_READ.md)
 
-- [File Operations Example: Reading to a File](File_Operations_Example__Reading_to_a_File.md)
+- [File Operations Example: Reading to a File](../File_Operations_Example__Reading_to_a_File.md)

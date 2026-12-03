@@ -9,7 +9,7 @@ This function opens a server port to listen for UDP multicast messages.
 Syntax:
 
 ```
-SINTEGER IP_MC_SERVER_OPEN(INTEGER LocalPort, CHAR MultiCastIP\[\], LONG ServerPort)
+SINTEGER IP_MC_SERVER_OPEN(INTEGER LocalPort, CHAR MultiCastIP[], LONG ServerPort)
 
 ```
 
@@ -51,4 +51,4 @@ See Also
 
 - [IP Keywords](IP_Keywords.md)
 
-- [IP Communication](Internet_Protocol_IP_Communication_Advanced_Programmers_.md)
+- [IP Communication](../../IP-Communication/index.md)

@@ -6,7 +6,7 @@ title: Reading and Writing to Files
 
 The [NetLinx Unicode library](Working_With_UniCode.md) supports reading and writing of WIDECHAR
 arrays.  The WC_FILE functions operate the same as FILE routines, with the exception of FILE_OPEN:  
-[WC_FILE_OPEN](WC_FILE_OPEN.md) takes an additional parameter; the file format.
+[WC_FILE_OPEN](../NetLinx-Keywords/Unicode-Keywords/WC_FILE_OPEN.md) takes an additional parameter; the file format.
 
 The WC_FILE_OPEN returns a special file handle so it is important to only use the file handle
 returned by WC_FILE_OPEN with other WC_FILE functions and the file handle used with WC_FILE
@@ -40,12 +40,12 @@ UTF-8 encoding, the number of bytes for every character varies depending on the 
 
 The following file functions support WIDECHAR arrays:
 
--   [WC_FILE_OPEN](WC_FILE_OPEN.md)
--   [WC_FILE_CLOSE](WC_FILE_CLOSE.md)
--   [WC_FILE_READ](WC_FILE_READ.md)
--   [WC_FILE_READ_LINE](WC_FILE_READ_LINE.md)
--   [WC_FILE_WRITE](WC_FILE_WRITE.md)
--   [WC_FILE_WRITE_LINE](WC_FILE_WRITE_LINE.md)
+-   [WC_FILE_OPEN](../NetLinx-Keywords/Unicode-Keywords/WC_FILE_OPEN.md)
+-   [WC_FILE_CLOSE](../NetLinx-Keywords/Unicode-Keywords/WC_FILE_CLOSE.md)
+-   [WC_FILE_READ](../NetLinx-Keywords/Unicode-Keywords/WC_FILE_READ.md)
+-   [WC_FILE_READ_LINE](../NetLinx-Keywords/Unicode-Keywords/WC_FILE_READ_LINE.md)
+-   [WC_FILE_WRITE](../NetLinx-Keywords/Unicode-Keywords/WC_FILE_WRITE.md)
+-   [WC_FILE_WRITE_LINE](../NetLinx-Keywords/Unicode-Keywords/WC_FILE_WRITE_LINE.md)
 
 ## See Also
 

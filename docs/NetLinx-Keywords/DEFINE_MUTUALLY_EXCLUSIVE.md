@@ -25,11 +25,11 @@ Example:
 DEFINE_MUTUALLY_EXCLUSIVE
 
 ([RELAY,SCREEN_UP], [RELAY,SCREEN_DOWN])
-```
 
 DEFINE_TOGGLING
 
-\[RELAY,SCREEN_UP\]\[RELAY,SCREEN_DOWN\]
+[RELAY,SCREEN_UP][RELAY,SCREEN_DOWN]
+```
 
 The last entry specifies a set of mutually exclusive variables – VCR_SELECT,
 CD_SELECT, and CASS_SELECT. If any one of the three variables is turned on
@@ -49,13 +49,13 @@ set.
 Note: If you have a set of variables that are mutually exclusive and you set one
 of the variables to a non-zero value by assignment, e.g. Var1 = 1 or the Studio
 Debug window, then the other variables in the set stay "on" i.e. non-zero. See
-[DEFINE_MUTUALLY_EXCLUSIVE and Variables](DEFINE_MUTUALLY_EXCLUSIVE_and_Variables.md)
+[DEFINE_MUTUALLY_EXCLUSIVE and Variables](../Language-Elements/Variables-Constants/DEFINE_MUTUALLY_EXCLUSIVE_and_Variables.md)
 for details.
 
 See Also
 
-- [DEFINE_LATCHING](DEFINE_LATCHING.md)
-- [DEFINE_TOGGLING](DEFINE_TOGGLING.md)
+- [DEFINE_LATCHING](Define-Keywords/DEFINE_LATCHING.md)
+- [DEFINE_TOGGLING](Define-Keywords/DEFINE_TOGGLING.md)
 - [ON](ON.md)
 - [OFF](OFF.md)
 - [TOTAL_OFF](TOTAL_OFF.md)
@@ -64,6 +64,6 @@ See Also
 - [PUSH_DEVCHAN](PUSH_DEVCHAN.md)
 - [RELEASE_DEVCHAN](RELEASE_DEVCHAN.md)
 - [PULSE](PULSE.md)
-- [SET_VIRTUAL_CHANNEL_COUNT](SET_VIRTUAL_CHANNEL_COUNT.md)
+- [SET_VIRTUAL_CHANNEL_COUNT](Set-Keywords/SET_VIRTUAL_CHANNEL_COUNT.md)
 - [COMBINE_CHANNELS](COMBINE_CHANNELS.md)
 - [UNCOMBINE_CHANNELS](UNCOMBINE_CHANNELS.md)

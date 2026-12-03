@@ -30,9 +30,9 @@ Result = COMBINE_LEVELS (VDL, DLSet)
 .
 
 .
-```
 
 Result = UNCOMBINE_LEVELS (VDL)
+```
 
 Note: When using COMBINE_XXXX and UNCOMBINE_XXXX functions dynamically based
 upon a button event, the combining and combining must be done on the release of
@@ -43,4 +43,4 @@ See Also
 
 - [Combine & Uncombine Keywords](COMBINE_&_UNCOMBINE_Keywords.md)
 - [COMBINE_LEVELS](COMBINE_LEVELS.md)
-- [Combining and Uncombining Levels](Combining_and_Uncombining_Levels.md)
+- [Combining and Uncombining Levels](../Combining-Devices-Levels-Channels/Combining_and_Uncombining_Levels.md)

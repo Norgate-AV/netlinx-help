@@ -4,7 +4,7 @@ title: "#ELSE"
 
 # \#ELSE
 
-This [Compiler Directive](Compiler_Directives.md) is used optionally in conjunction with
+This [Compiler Directive](index.md) is used optionally in conjunction with
 [\#IF_DEFINED](_IF_DEFINED.md) and [\#IF_NOT_DEFINED](_IF_NOT_DEFINED.md) directives to specify a
 counter condition.
 
@@ -17,5 +17,5 @@ counter condition.
 -   [\#IF_NOT_DEFINED](_IF_NOT_DEFINED.md)
 -   [\#INCLUDE](_INCLUDE.md)
 -   [\#WARN](_WARN.md)
--   [Compiler Keywords](Compiler_Keywords.md)
--   [Compilation Warnings](Compiler_Warnings.md)
+-   [Compiler Keywords](../../NetLinx-Keywords/Compiler_Keywords.md)
+-   [Compilation Warnings](../../Compiler-Warnings-Errors/Compiler-Warnings/Compiler_Warnings.md)

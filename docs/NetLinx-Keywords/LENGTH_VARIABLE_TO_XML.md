@@ -4,7 +4,9 @@ title: LENGTH_VARIABLE_TO_XML
 
 # LENGTH_VARIABLE_TO_XML
 
+```c linenums="1"
 CHAR LENGTH_VARIABLE_TO_XML(CONSTANT VARIANTARRAY A, LONG B)
+```
 
 Where:
 
@@ -29,8 +31,8 @@ See Also
 - [FTOA](FTOA.md)
 - [ITOHEX](ITOHEX.md)
 - [HEXTOI](HEXTOI.md)
-- [CH_TO_WC](CH_TO_WC.md)
-- [WC_TO_CH](WC_TO_CH.md)
+- [CH_TO_WC](Unicode-Keywords/CH_TO_WC.md)
+- [WC_TO_CH](Unicode-Keywords/WC_TO_CH.md)
 - [RAW_BE](RAW_BE.md)
 - [RAW_LE](RAW_LE.md)
 - [STRING_TO_VARIABLE](STRING_TO_VARIABLE.md)
@@ -39,4 +41,4 @@ See Also
 - [XML_TO_VARIABLE](XML_TO_VARIABLE.md)
 - [VARIABLE_TO_XML](VARIABLE_TO_XML.md)
 - [FORMAT](FORMAT.md)
-- [Intrinsic Data Types](Intrinsic_Data_Types.md)
+- [Intrinsic Data Types](../Language-Elements/Data-Types/Intrinsic_Data_Types.md)

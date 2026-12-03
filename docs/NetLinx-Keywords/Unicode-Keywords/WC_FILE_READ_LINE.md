@@ -20,7 +20,7 @@ carriage return or to the end-of-file (EOF), whichever comes first.
 Syntax:
 
 ```
-SLONG WC_FILE_READ_LINE (LONG HFile, WIDECHAR Buffer\[ \], LONG BufLen)
+SLONG WC_FILE_READ_LINE (LONG HFile, WIDECHAR Buffer[ ], LONG BufLen)
 
 ```
 
@@ -46,12 +46,12 @@ Result:
 
 Example:
 
-```
-WIDECHAR wcBuffer\[80\]
+```c linenums="1"
+WIDECHAR wcBuffer[80]
 
-```
 
 nBytes = WC_FILE_READ_LINE (HFile, wcBuffer, 80)
+```
 
 See Also
 
@@ -59,6 +59,6 @@ See Also
 
 - [WC_FILE_READ](WC_FILE_READ.md)
 
-- [Reading and Writing to Files](Reading_and_Writing_to_Files.md)
+- [Reading and Writing to Files](../../Unicode/Reading_and_Writing_to_Files.md)
 
 - [Unicode Keywords](Unicode_Keywords.md)

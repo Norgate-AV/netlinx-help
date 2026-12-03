@@ -44,16 +44,16 @@ names.  
 
 See Also
 
-- [Dynamic Device Discovery (DDD)](<Dynamic_Device_Discovery_(DDD).htm>)
+- [Dynamic Device Discovery (DDD)](<../Dynamic_Device_Discovery_(DDD).md>)
 
 - [DDD - Static Binding](DDD_-_Static_Binding.md)
 
 - [DDD - Dynamic Binding](DDD_-_Dynamic_Binding.md)
 
-- [DDD - Run-Time Dynamic Device Discovery](DDD_-_Run-Time_Dynamic_Device_Discovery.md)
+- [DDD - Run-Time Dynamic Device Discovery](../Run-Time-DDD/DDD_-_Run-Time_Dynamic_Device_Discovery.md)
 
-- [DDD - Run-Time Binding](DDD_-_Run-Time_Binding.md)
+- [DDD - Run-Time Binding](../Run-Time-DDD/DDD_-_Run-Time_Binding.md)
 
-- [DDD - Duet Module Download and Resolution](DDD_-_Duet_Module_Download_and_Resolution.md)
+- [DDD - Duet Module Download and Resolution](../DDD_-_Duet_Module_Download_and_Resolution.md)
 
-- [DDD - Device SDK Classes and Constants](DDD_-_Device_SDK_Classes_and_Constants.md)
+- [DDD - Device SDK Classes and Constants](../DDD_-_Device_SDK_Classes_and_Constants.md)

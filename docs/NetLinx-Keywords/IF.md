@@ -17,16 +17,15 @@ IF (<conditional expression 1>)
 
 {
 
-(\* statements for condition 1 \*)
+(* statements for condition 1 *)
 
 }
-```
 
 ELSE IF (<conditional expression 2>)
 
 {
 
-(\* statements for condition 2 \*)
+(* statements for condition 2 *)
 
 }
 
@@ -34,9 +33,10 @@ ELSE
 
 {
 
-(\* statements for all other conditions \*)
+(* statements for all other conditions *)
 
 }
+```
 
 Regarding IF statements:
 
@@ -47,11 +47,13 @@ Regarding IF statements:
 
 For example, the following syntax is correct:
 
-IF (X \> 0)
+```c linenums="1"
+IF (X > 0)
 
- X = X – 1
+ X = X - 1
+```
 
 See Also
 
-- [Conditional Keywords](Conditional_Keywords.md)
+- [Conditional Keywords](../Language-Elements/Loops/Conditional_Keywords.md)
 - [ELSE](ELSE.md)

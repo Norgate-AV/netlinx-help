@@ -10,7 +10,7 @@ The NetLinx language supports the following SET keywords:
 
 - [SET_IP_ADDRESS](SET_IP_ADDRESS.md)
 
-- [SET_LENGTH_ARRAY](SET_LENGTH_ARRAY.md)
+- [SET_LENGTH_ARRAY](../Array-Keywords/SET_LENGTH_ARRAY.md)
 
 - [SET_LENGTH_STRING](SET_LENGTH_STRING.md)
 
@@ -30,4 +30,4 @@ The NetLinx language supports the following SET keywords:
 
 See Also
 
-- [GET Keywords](GET_Keywords.md)
+- [GET Keywords](../Get-Keywords/GET_Keywords.md)

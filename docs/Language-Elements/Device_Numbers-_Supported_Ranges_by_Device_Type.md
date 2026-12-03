@@ -56,9 +56,9 @@ with specific ranges for virtual device subcategories:
 ## See Also
 
 -   [Devices](Devices.md)
--   [Identifiers](Identifiers.md)
--   [Device Arrays](Device_Arrays.md)
--   [Device-Channels and Device-Channel Arrays](Device_Channels_and_Device_Channel_Arrays.md)
--   [Device-Level Arrays](Device_Level_Arrays.md)
--   [Data Sets](Data_Set_Structures.md)
+-   [Identifiers](Identifiers/index.md)
+-   [Device Arrays](Identifiers/Device_Arrays.md)
+-   [Device-Channels and Device-Channel Arrays](Identifiers/Device_Channels_and_Device_Channel_Arrays.md)
+-   [Device-Level Arrays](Identifiers/Device_Level_Arrays.md)
+-   [Data Sets](Structures/Data_Set_Structures.md)
 -   [Virtual Devices](Virtual_Devices.md)

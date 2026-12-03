@@ -27,11 +27,11 @@ Example:
 
 ```c linenums="1"
 CHAR TimeStr[] = '9:30:08'
-```
 
 SINTEGER nHour
 
 nHour = TIME_TO_HOUR (TimeStr) // nHour = 9
+```
 
 See Also
 

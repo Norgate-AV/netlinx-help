@@ -20,7 +20,7 @@ LONG_WHILE (<conditional expression>)
 
 {
 
- (\* conditional statements \*)
+ (* conditional statements *)
 
 }
 ```
@@ -29,11 +29,11 @@ Notes:
 
 - DEFINE_EVENTs events are still processed even if mainline is in a LONG_WHILE.
 - Special care should be taken to avoid spawning concurrent LONG_WHILEs via
-  [DEFINE_EVENT](DEFINE_EVENT.md) code. This can cause excessive drag on system
+  [DEFINE_EVENT](Define-Keywords/DEFINE_EVENT.md) code. This can cause excessive drag on system
   resources.
 
 See Also
 
-- [Conditional Keywords](Conditional_Keywords.md)
+- [Conditional Keywords](../Language-Elements/Loops/Conditional_Keywords.md)
 - [WHILE](WHILE.md)
 - [MEDIUM_WHILE](MEDIUM_WHILE.md)

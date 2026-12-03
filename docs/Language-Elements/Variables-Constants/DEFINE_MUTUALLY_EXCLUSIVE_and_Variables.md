@@ -32,7 +32,7 @@ In the NetLinx code example above, all elements of **`var`** will eventually be 
 !!! note
 
     <!-- markdownlint-disable-line -->
-    Axcess does not support making elements of an [INTEGER](INTEGER.md) array mutually exclusive.
+    Axcess does not support making elements of an [INTEGER](../../NetLinx-Keywords/INTEGER.md) array mutually exclusive.
 
 ## Cause
 
@@ -59,7 +59,7 @@ WAIT 20
 }
 ```
 
-This issue does not occur with [DEVCHAN](DEVCHAN.md)'s. Using `ON` or assigning them a non-zero
+This issue does not occur with [DEVCHAN](../../NetLinx-Keywords/DEVCHAN.md)'s. Using `ON` or assigning them a non-zero
 value will work as expected:
 
 ```c linenums="1"
@@ -87,8 +87,8 @@ WAIT 20
 
 ## See Also
 
--   [DEFINE_MUTUALLY_EXCLUSIVE](DEFINE_MUTUALLY_EXCLUSIVE.md)
--   [Variables & Constants](Variables_&_Constants.md)
+-   [DEFINE_MUTUALLY_EXCLUSIVE](../../NetLinx-Keywords/DEFINE_MUTUALLY_EXCLUSIVE.md)
+-   [Variables & Constants](index.md)
 -   [Variables](Variables.md)
 -   [Local Variables](Local_Variables.md)
 -   [Global Variables](Global_Variables.md)

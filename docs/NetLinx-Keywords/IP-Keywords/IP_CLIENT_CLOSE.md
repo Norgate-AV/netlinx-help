@@ -19,7 +19,7 @@ Parameters:
   machine to close.
 
 Result: This function always returns 0. Errors are returned via the DATA_EVENT
-[ONERROR](ONERROR.md) method.
+[ONERROR](../ONERROR.md) method.
 
 The following error may be returned:
 
@@ -40,4 +40,4 @@ See Also
 
 - [IP_CLIENT_CLOSE](IP_CLIENT_CLOSE.md)
 
-- [IP Communication](Internet_Protocol_IP_Communication_Advanced_Programmers_.md)
+- [IP Communication](../../IP-Communication/index.md)

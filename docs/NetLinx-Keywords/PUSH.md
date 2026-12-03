@@ -11,15 +11,15 @@ Example:
 
 ```c linenums="1"
 PUSH [DEVICE,CHANNEL]
-```
 
-PUSH \[DEVCHAN[]\]
+PUSH [DEVCHAN[]]
 
 {
 
- // statements
+ // statements
 
 }
+```
 
 Parameters:
 
@@ -40,7 +40,7 @@ Channel – a single channel number.
 CHAN[] – a channel array.
 
 - [DEVCHAN](DEVCHAN.md)[]:  a device-channel array.
-- Variable: a variable defined under the [DEFINE_VARIABLE](DEFINE_VARIABLE.md)
+- Variable: a variable defined under the [DEFINE_VARIABLE](Define-Keywords/DEFINE_VARIABLE.md)
   section.
 
 Note: This keyword also defines a section in a [BUTTON_EVENT](BUTTON_EVENT.md)

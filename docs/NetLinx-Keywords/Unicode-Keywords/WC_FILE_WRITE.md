@@ -12,7 +12,7 @@ on the current position of the file pointer.
 Syntax:
 
 ```
-SLONG WC_FILE_WRITE (LONG HFile, WIDECHAR Buffer\[ \], LONG BufLen)
+SLONG WC_FILE_WRITE (LONG HFile, WIDECHAR Buffer[ ], LONG BufLen)
 
 ```
 
@@ -38,17 +38,17 @@ Result:
 
 Example:
 
-```
-WIDECHAR wcBuffer\[1024\]
+```c linenums="1"
+WIDECHAR wcBuffer[1024]
 
-```
 
 Result = WC_FILE_WRITE (HFile, wcBuffer, 1024)
+```
 
 See Also
 
 - [WC_FILE_READ](WC_FILE_READ.md)
 
-- [Reading and Writing to Files](Reading_and_Writing_to_Files.md)
+- [Reading and Writing to Files](../../Unicode/Reading_and_Writing_to_Files.md)
 
 - [Unicode Keywords](Unicode_Keywords.md)

@@ -5,50 +5,50 @@ title: GET_LAST
 # GET_LAST
 
 This function returns the index of the array element that most recently caused
-an [Event Handler](Event_Handlers.md) to be triggered.
+an [Event Handler](../../Language-Elements/Event-Handlers/index.md) to be triggered.
 
 Example:
 
-```
+```c linenums="1"
 DEFINE_VARIABLE
 
-```
 
-DEVCHAN dcMyDCSet\[\] = { {TP,5}, {TP,4}, {TP,3}, {TP,2},
+DEVCHAN dcMyDCSet[] = { {TP,5}, {TP,4}, {TP,3}, {TP,2},
 
 {TP,1}}
 
 INTEGER Index
 
-BUTTON_EVENT\[dcMyDCSet\]
+BUTTON_EVENT[dcMyDCSet]
 
 {
 
-   PUSH:
+   PUSH:
 
-   {
+   {
 
-   Index = GET_LAST(dcMyDCSet)
+   Index = GET_LAST(dcMyDCSet)
 
-   Switch (Index)
+   Switch (Index)
 
-   {
+   {
 
-      Case 1: {} (\* Button 5 was pressed \*)
+      Case 1: {} (* Button 5 was pressed *)
 
-      Case 2: {} (\* Button 4 was pressed \*)
+      Case 2: {} (* Button 4 was pressed *)
 
-      Case 3: {} (\* Button 3 was pressed \*)
+      Case 3: {} (* Button 3 was pressed *)
 
-      Case 4: {} (\* Button 2 was pressed \*)
+      Case 4: {} (* Button 2 was pressed *)
 
-      Case 5: {} (\* Button 1 was pressed \*)
+      Case 5: {} (* Button 1 was pressed *)
 
-   }
+   }
 
-   }
+   }
 
 }
+```
 
 Result:
 
@@ -56,8 +56,8 @@ Result:
 
 - \>0: The index that causes an event to be triggered.
 
-Since the [PUSH](PUSH.md) and [RELEASE](RELEASE.md) keywords can be written
-using [DEVCHAN](DEVCHAN.md) arrays, this function can also be used to determine
+Since the [PUSH](../PUSH.md) and [RELEASE](../RELEASE.md) keywords can be written
+using [DEVCHAN](../DEVCHAN.md) arrays, this function can also be used to determine
 which element causes a push or release to be triggered.
 
 - The function can be called anywhere in code but is usually called from within
@@ -69,8 +69,8 @@ which element causes a push or release to be triggered.
 
 See Also
 
-- [Event Parameters](Event_Parameters.md)
+- [Event Parameters](../../Language-Elements/Event-Handlers/Event_Parameters.md)
 
 - [GET Keywords](GET_Keywords.md)
 
-- [DEFINE_VARIABLE](DEFINE_VARIABLE.md)
+- [DEFINE_VARIABLE](../Define-Keywords/DEFINE_VARIABLE.md)

@@ -22,6 +22,6 @@ See Also
 
 - [GET Keywords](GET_Keywords.md)
 
-- [SET_TIMER](SET_TIMER.md)
+- [SET_TIMER](../Set-Keywords/SET_TIMER.md)
 
-- [SET Keywords](SET_Keywords.md)
+- [SET Keywords](../Set-Keywords/SET_Keywords.md)

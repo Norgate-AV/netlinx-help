@@ -7,12 +7,12 @@ title: WC_SET_LENGTH_STRING
 This function sets the length of a WIDECHAR string.
 
 Note: This function provides the same functionality as
-[SET_LENGTH_ARRAY](SET_LENGTH_ARRAY.md).
+[SET_LENGTH_ARRAY](../Array-Keywords/SET_LENGTH_ARRAY.md).
 
 Syntax:
 
 ```
-LONG WC_SET_LENGTH_STRING (WIDECHAR STRING\[ \], LONG Len)
+LONG WC_SET_LENGTH_STRING (WIDECHAR STRING[ ], LONG Len)
 
 ```
 

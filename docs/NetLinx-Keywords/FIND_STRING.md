@@ -6,9 +6,11 @@ title: FIND_STRING
 
 Searches through a string for a specified sequence of characters. The syntax:
 
+```c linenums="1"
 INTEGER FIND_STRING (CHAR STRING[], CHAR Seq[], INTEGER Start)
 
 INTEGER FIND_STRING (WIDECHAR STRING[], WIDECHAR Seq[], INTEGER Start)
+```
 
 Parameters:
 
@@ -32,4 +34,4 @@ POS = FIND_STRING(STRING, 'ABC', 1)
 
 See Also
 
-- [STRING Keywords](STRING_Keywords.md)
+- [STRING Keywords](../Language-Elements/Strings/STRING_Keywords.md)

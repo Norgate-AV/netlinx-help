@@ -4,7 +4,7 @@ title: Conditional Waits
 
 # Conditional Waits
 
-[WAIT_UNTIL](WAIT_UNTIL.md) is a conditional Wait request.
+[WAIT_UNTIL](../../NetLinx-Keywords/WAIT_UNTIL.md) is a conditional Wait request.
 
 Syntax:
 

@@ -20,9 +20,9 @@ INCLUDE '<filename>'
 -  An INCLUDE statement can appear anywhere in a program.
 
 Note: There is no difference in functionality between the INCLUDE reserved
-identifier and the [\#INCLUDE](_INCLUDE.md) compiler directive. INCLUDE is
+identifier and the [\#INCLUDE](../Language-Elements/Compiler-Directives/_INCLUDE.md) compiler directive. INCLUDE is
 supported for backward-compatibility to Axcess.
 
 See Also
 
-- [File Operation Keywords](File_Operation_Keywords.md)
+- [File Operation Keywords](File-Operation-Keywords/File_Operation_Keywords.md)

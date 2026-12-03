@@ -9,5 +9,5 @@ processing HOLD events.
 
 See Also
 
-- [Button Events](Button_Events.md)
+- [Button Events](../Language-Elements/Event-Handlers/Button_Events.md)
 - [Data Event Keywords](Data_Event_Keywords.md)

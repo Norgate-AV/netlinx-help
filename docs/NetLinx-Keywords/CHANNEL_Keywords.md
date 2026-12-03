@@ -6,9 +6,9 @@ title: CHANNEL_Keywords
 
 The NetLinx programming language supports the following CHANNEL keywords:
 
-- [DEFINE_LATCHING](DEFINE_LATCHING.md)
+- [DEFINE_LATCHING](Define-Keywords/DEFINE_LATCHING.md)
 - [DEFINE_MUTUALLY_EXCLUSIVE](DEFINE_MUTUALLY_EXCLUSIVE.md)
-- [DEFINE_TOGGLING](DEFINE_TOGGLING.md)
+- [DEFINE_TOGGLING](Define-Keywords/DEFINE_TOGGLING.md)
 - [ON](ON.md)
 - [OFF](OFF.md)
 - [TOTAL_OFF](TOTAL_OFF.md)
@@ -17,7 +17,7 @@ The NetLinx programming language supports the following CHANNEL keywords:
 - [PUSH_DEVCHAN](PUSH_DEVCHAN.md)
 - [RELEASE_DEVCHAN](RELEASE_DEVCHAN.md)
 - [PULSE](PULSE.md)
-- [SET_VIRTUAL_CHANNEL_COUNT](SET_VIRTUAL_CHANNEL_COUNT.md)
+- [SET_VIRTUAL_CHANNEL_COUNT](Set-Keywords/SET_VIRTUAL_CHANNEL_COUNT.md)
 
 See Also
 

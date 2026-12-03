@@ -10,7 +10,7 @@ either the Fixed-Date format or the occurrence-of-day format.
 Syntax:
 
 ```
-CLKMGR_SET_END_DAYLIGHTSAVINGS_RULE (CONSTANT CHAR RECORD\[\])
+CLKMGR_SET_END_DAYLIGHTSAVINGS_RULE (CONSTANT CHAR RECORD[])
 
 ```
 
@@ -18,14 +18,18 @@ The function returns a negative SLONG value if it encounters an error.
 
 The fixed-date rules have the form:
 
+```c linenums="1"
 "fixed:DAY,MONTH,HH:MM:SS"
+```
 
 with all fields as numeric except for the word "fixed" (e.g.:
 "fixed:21,3,02:00:00" ===\> March 21 @ 02:00:00AM).
 
 The occurrence-of-day rules have the form:
 
+```c linenums="1"
 "occurrence:OCCURRENCE,DAY-OF-WEEK,MONTH,HH:MM:SS"
+```
 
 with all fields as numeric except for the word "occurrence"
 

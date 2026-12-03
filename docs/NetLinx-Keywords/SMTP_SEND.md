@@ -40,27 +40,27 @@ Example:
 
 ```c linenums="1"
 MAIL_IDX1 = SMTP_SEND (0:3:0, 'john.doe@acme.com','Mail Subject','This is the mail text','attachment.txt')
-```
 
 MAIL_IDX2 = SMTP_SEND(0:3:0,'jane.doe@acme.com','Mail Alert','This is an email
 alert!',NULL_STR)
 
 DEFINE_EVENT
 
-   DATA_EVENT \[0:3:0\]
+   DATA_EVENT [0:3:0]
 
-   {
+   {
 
-       ONERROR
+       ONERROR
 
-      {
+      {
 
-         SEND_STRING 0,"'Email send failed:
+         SEND_STRING 0,"'Email send failed:
 idx=',DATA.TEXT,'error=',ITOA(DATA.NUMBER)"
 
-      }
+      }
 
-   }
+   }
+```
 
 See Also
 

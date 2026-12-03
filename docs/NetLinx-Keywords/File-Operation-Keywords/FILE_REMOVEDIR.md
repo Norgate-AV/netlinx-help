@@ -15,7 +15,7 @@ only if it is empty.
 Syntax:
 
 ```
-SLONG FILE_REMOVEDIR (CHAR DirPath\[ \])
+SLONG FILE_REMOVEDIR (CHAR DirPath[ ])
 
 ```
 
@@ -38,10 +38,12 @@ The following code will delete the \CDLIST\TEMP directory, assuming that there a
 
 ```
 
+```c linenums="1"
 FILE_REMOVEDIR('\CDLIST\TEMP')
+```
 
-Note: The [LONG](LONG.md) command cannot pass negative numbers, so if you have
-errors these will never be recognized. [SLONG](SLONG.md) must be assigned or
+Note: The [LONG](../LONG.md) command cannot pass negative numbers, so if you have
+errors these will never be recognized. [SLONG](../SLONG.md) must be assigned or
 errors will be typecast to positive numbers.
 
 See Also

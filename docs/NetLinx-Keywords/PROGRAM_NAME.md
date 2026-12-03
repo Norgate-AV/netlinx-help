@@ -17,4 +17,4 @@ PROGRAM_NAME = '<program name>'
 
 See Also
 
-- [DEFINE Keywords](DEFINE_Keywords.md)
+- [DEFINE Keywords](Define-Keywords/DEFINE_Keywords.md)

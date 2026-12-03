@@ -8,11 +8,11 @@ Another possible connection topology is to establish communication hubs by
 combining other topologies that optimize the traffic with adjacent masters but
 still allow connections to all other masters, as shown below:
 
-![](M2M%20-%20Clustered%20Topology.jpg)
+![](../../../assets/img/M2M%20-%20Clustered%20Topology.jpg)
 
 In a Cluster topology, the URL Lists would be configured as shown below:
 
-![](M2M%20-%20Cluster%20Topology%20URL%20Lists.jpg)
+![](../../../assets/img/M2M%20-%20Cluster%20Topology%20URL%20Lists.jpg)
 
 Note: The system number is being used here for readability, the actual URL/IP
 address must be entered into the URL List.
@@ -49,9 +49,9 @@ topology of the interconnections!
 
 See Also
 
-- [M2M - Design Considerations, Constraints, and Topologies](M2M_-_Design_Considerations,_Constraints,_and_Topologies.md)
+- [M2M - Design Considerations, Constraints, and Topologies](../index.md)
 
-- [M2M - Design Topologies](M2M_-_Design_Topologies.md)
+- [M2M - Design Topologies](index.md)
 
 - [M2M - Cascade Topology](M2M_-_Cascade_Topology.md)
 

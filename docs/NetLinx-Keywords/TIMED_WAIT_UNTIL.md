@@ -17,14 +17,14 @@ TIMED_WAIT_UNTIL <condition> timeout ['<name>']
 
 {
 
-(\* wait statements \*)
+(* wait statements *)
 
 }
 ```
 
 See Also
 
-- [Waits](Waits.md)
-- [Timed Waits](Timed_Waits.md)
-- [Timed Conditional Waits](Timed_Conditional_Waits.md)
-- [WAIT Keywords](WAIT_Keywords.md)
+- [Waits](../Language-Elements/Waits/index.md)
+- [Timed Waits](../Language-Elements/Waits/Timed_Waits.md)
+- [Timed Conditional Waits](../Language-Elements/Waits/Timed_Conditional_Waits.md)
+- [WAIT Keywords](../Language-Elements/Waits/WAIT_Keywords.md)

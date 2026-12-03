@@ -6,7 +6,9 @@ title: CLKMGR_GET_TIMEZONE
 
 Returns Timezone as a string in the format:
 
- UTC\[+\|-\]HH:MM
+```c linenums="1"
+ UTC[+|-]HH:MM
+```
 
 See Also
 

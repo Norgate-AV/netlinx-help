@@ -9,25 +9,25 @@ and classes.
 
 Example:
 
-```
+```c linenums="1"
 DEFINE_TYPE
 
-```
 
- 
+
 
 STRUCTURE MyStruct
 
 {
 
- LONG Num
+ LONG Num
 
- CHAR Name\[30\]
+ CHAR Name[30]
 
 }
+```
 
 See Also
 
 - [DEFINE Keywords](DEFINE_Keywords.md)
 
-- [Structure Keywords](Structure_Keywords.md)
+- [Structure Keywords](../Structure_Keywords.md)

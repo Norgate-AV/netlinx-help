@@ -9,7 +9,7 @@ This keyword concatenates two WIDECHAR arrays.
 Syntax:
 
 ```
-WIDECHAR\[\] WD_CONCAT_STRING(WIDECHAR STR1\[\], WIDECHAR STR2\[\])
+WIDECHAR[] WD_CONCAT_STRING(WIDECHAR STR1[], WIDECHAR STR2[])
 
 ```
 

@@ -8,13 +8,17 @@ Gets a string representation of when Daylight Savings is supposed to end.
 
 The fixed-date rules have the form:
 
+```c linenums="1"
 "fixed:DAY,MONTH,HH:MM:SS"
+```
 
 with all fields as numeric except for the word "fixed".
 
 The occurrence-of-day rules have the form:
 
+```c linenums="1"
 "occurrence:OCCURRENCE,DAY-OF-WEEK,MONTH,HH:MM:SS"
+```
 
 with all fields as numeric except for the word "occurrence".
 

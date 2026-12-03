@@ -27,9 +27,9 @@ Example:
 
 ```c linenums="1"
 SINTEGER nMonth
-```
 
 nMonth = DATE_TO_MONTH ('2/9/1999') // nMonth = 2
+```
 
 See Also
 

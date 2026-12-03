@@ -9,7 +9,7 @@ This function opens a file for reading or writing.
 Syntax:
 
 ```
-SLONG FILE_OPEN (CHAR FilePath\[ \], LONG IOFlag, LONG Format)
+SLONG FILE_OPEN (CHAR FilePath[ ], LONG IOFlag, LONG Format)
 
 ```
 
@@ -72,10 +72,9 @@ handles available.
 
 Example:
 
-```
+```c linenums="1"
 // Open MYFILE.TXT for reading
 
-```
 
 INTEGER nFormat
 
@@ -84,6 +83,7 @@ SLONG HFile
 HFile = WC_FILE_OPEN('MYFILE.TXT', FILE_READ_ONLY,nFormat)
 
 // nFormat will be set to detected file type
+```
 
 See Also
 
@@ -91,4 +91,4 @@ See Also
 
 - [Unicode Keywords](Unicode_Keywords.md)
 
-- [Reading and Writing to Files](Reading_and_Writing_to_Files.md)
+- [Reading and Writing to Files](../../Unicode/Reading_and_Writing_to_Files.md)

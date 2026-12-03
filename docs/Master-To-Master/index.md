@@ -28,7 +28,7 @@ The first port on the MVP-8400i could be defined on system 1 using 10001:1:7, an
 
 ## Select a Help Topic
 
--   [M2M - Master Routing](M2M_-_Master_Routing.md)
--   [M2M - Route Modes (Normal and Direct)](<M2M_-_Route_Modes_(Normal_and_Direct).htm>)
--   [M2M - Design Considerations, Constraints, and Topologies](M2M_-_Design_Considerations,_Constraints,_and_Topologies.md)
--   [Configuring and Programming M2M Systems](Configuring_and_Programming_M2M_Systems.md)
+-   [M2M - Master Routing](Master-Routing/M2M_-_Master_Routing.md)
+-   [M2M - Route Modes (Normal and Direct)](<Master-Routing/M2M_-_Route_Modes_(Normal_and_Direct).md>)
+-   [M2M - Design Considerations, Constraints, and Topologies](Design-Constraints-Topology/index.md)
+-   [Configuring and Programming M2M Systems](Configuring-Programming/Configuring_and_Programming_M2M_Systems.md)

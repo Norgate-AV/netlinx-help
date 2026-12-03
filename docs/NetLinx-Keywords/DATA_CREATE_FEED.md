@@ -38,7 +38,6 @@ STACK_VAR DATA_FEED datafeed
 // CREATE A NEW DATA FEED
 
 // --------------------------------------------------
-```
 
 datafeed.name = 'phonelist'
 
@@ -47,6 +46,7 @@ datafeed.description = 'Employees'
 datafeed.source = 'netlinx Listview Example code'
 
 DATA_CREATE_FEED(datafeed)
+```
 
 See Also
 
@@ -54,5 +54,5 @@ See Also
 - [DATA_DELETE_FEED](DATA_DELETE_FEED.md)
 - [DATA_PUBLISH_FEED](DATA_PUBLISH_FEED.md)
 - [DATA_GET_PUBLISHED_FEED](DATA_GET_PUBLISHED_FEED.md)
-- [WC_DATA_FEED](WC_DATA_FEED.md)
-- \_[WC_DATA_CREATE_FEED](WC_DATA_CREATE_FEED.md)
+- [WC_DATA_FEED](Unicode-Keywords/WC_DATA_FEED.md)
+- \_[WC_DATA_CREATE_FEED](Unicode-Keywords/WC_DATA_CREATE_FEED.md)

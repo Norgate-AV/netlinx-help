@@ -9,7 +9,7 @@ This function searches through a string for a specified sequence of characters.
 Syntax:
 
 ```
-INTEGER WC_FIND_STRING (WIDECHAR STRING\[ \], WIDECHAR Seq\[ \], INTEGER Start)
+INTEGER WC_FIND_STRING (WIDECHAR STRING[ ], WIDECHAR Seq[ ], INTEGER Start)
 
 ```
 
@@ -28,7 +28,7 @@ function returns 1; any error condition returns 0.
 Example:
 
 ```
-POS = WC_FIND_STRING(STRING, \_WC('ABC'), 1)
+POS = WC_FIND_STRING(STRING, _WC('ABC'), 1)
 
 ```
 

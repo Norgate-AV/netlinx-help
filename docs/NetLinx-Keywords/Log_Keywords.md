@@ -7,8 +7,8 @@ title: Log_Keywords
 The NetLinx programming language supports the following Log keywords:
 
 - [AMX_LOG](AMX_LOG.md)
-- [SET_LOG_LEVEL](SET_LOG_LEVEL.md)
-- [GET_LOG_LEVEL](GET_LOG_LEVEL.md)
+- [SET_LOG_LEVEL](Set-Keywords/SET_LOG_LEVEL.md)
+- [GET_LOG_LEVEL](Get-Keywords/GET_LOG_LEVEL.md)
 
 Where LOG_LEVEL is one of the following built-in constants:
 
