@@ -22046,7 +22046,7 @@ of event parameters is a device and channel reference.</p>
 <p>In the following example, the device, <code>dvTp</code>, was defined in the <a href="../../../NetLinx-Keywords/Define-Keywords/DEFINE_DEVICE/">DEFINE_DEVICE</a>
 section, which has the effect of making it an initialized variable of type <a href="../../../NetLinx-Keywords/DEV/">DEV</a>, and the
 channel number was a hard-coded value of <code>1</code>:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
 <span class="normal"><a href="#__codelineno-0-2">2</a></span>
 <span class="normal"><a href="#__codelineno-0-3">3</a></span>
 <span class="normal"><a href="#__codelineno-0-4">4</a></span>
@@ -22054,14 +22054,14 @@ channel number was a hard-coded value of <code>1</code>:</p>
 <span class="normal"><a href="#__codelineno-0-6">6</a></span>
 <span class="normal"><a href="#__codelineno-0-7">7</a></span>
 <span class="normal"><a href="#__codelineno-0-8">8</a></span>
-<span class="normal"><a href="#__codelineno-0-9">9</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">DEFINE_DEVICE</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="n">dvTp</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">128</span><span class="o">:</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span>
+<span class="normal"><a href="#__codelineno-0-9">9</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="kn">DEFINE_DEVICE</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="n">dvTp</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">128</span><span class="p">:</span><span class="mi">1</span><span class="p">:</span><span class="mi">0</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3"></a>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="n">DEFINE_EVENT</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="n">BUTTON_EVENT</span><span class="p">[</span><span class="n">dvTp</span><span class="p">,</span><span class="mi">1</span><span class="p">]</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="kn">DEFINE_EVENT</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="k">BUTTON_EVENT</span><span class="p">[</span><span class="n">dvTp</span><span class="p">,</span><span class="mi">1</span><span class="p">]</span>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6"></a><span class="p">{</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7"></a><span class="w">    </span><span class="nl">PUSH</span><span class="p">:</span>
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8"></a><span class="w">        </span><span class="n">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="err">&#39;</span><span class="n">Button</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="n">of</span><span class="w"> </span><span class="n">dvTp</span><span class="w"> </span><span class="n">was</span><span class="w"> </span><span class="n">pushed</span><span class="err">&#39;</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7"></a><span class="w">    </span><span class="k">PUSH</span><span class="p">:</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8"></a><span class="w">        </span><span class="k">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s1">&#39;Button 1 of dvTp was pushed&#39;</span>
 </span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <p>Since both of these value were defined at compile time, the event is entered into the event table
@@ -22070,7 +22070,7 @@ correctly.</p>
 compiled, the event parameters are <code>dvTp</code>, which is already assigned, and <code>nMyChannel</code>, which has a
 value of <code>0</code>. <code>nMyChannel</code> does not get assigned a value of <code>1</code> until
 <a href="../../../NetLinx-Keywords/Define-Keywords/DEFINE_START/">DEFINE_START</a>, at which time the event has already been added to the event table.</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
 <span class="normal"><a href="#__codelineno-1-4"> 4</a></span>
@@ -22084,20 +22084,20 @@ value of <code>0</code>. <code>nMyChannel</code> does not get assigned a value o
 <span class="normal"><a href="#__codelineno-1-12">12</a></span>
 <span class="normal"><a href="#__codelineno-1-13">13</a></span>
 <span class="normal"><a href="#__codelineno-1-14">14</a></span>
-<span class="normal"><a href="#__codelineno-1-15">15</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">DEFINE_DEVICE</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="n">dvTp</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">128</span><span class="o">:</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span>
+<span class="normal"><a href="#__codelineno-1-15">15</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="kn">DEFINE_DEVICE</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="n">dvTp</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">128</span><span class="p">:</span><span class="mi">1</span><span class="p">:</span><span class="mi">0</span>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="n">DEFINE_VARIABLE</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="n">Integer</span><span class="w"> </span><span class="n">nMyChannel</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="kn">DEFINE_VARIABLE</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="kt">Integer</span><span class="w"> </span><span class="nv">nMyChannel</span>
 </span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6"></a>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7"></a><span class="n">DEFINE_START</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7"></a><span class="kn">DEFINE_START</span>
 </span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8"></a><span class="n">nMyChannel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span>
 </span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9"></a>
-</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10"></a><span class="n">DEFINE_EVENT</span>
-</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11"></a><span class="n">BUTTON_EVENT</span><span class="p">[</span><span class="n">dvTp</span><span class="p">,</span><span class="n">nMyChannel</span><span class="p">]</span>
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10"></a><span class="kn">DEFINE_EVENT</span>
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11"></a><span class="k">BUTTON_EVENT</span><span class="p">[</span><span class="n">dvTp</span><span class="p">,</span><span class="n">nMyChannel</span><span class="p">]</span>
 </span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12"></a><span class="p">{</span>
-</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13"></a><span class="w">    </span><span class="nl">PUSH</span><span class="p">:</span>
-</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14"></a><span class="w">        </span><span class="n">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s">&quot;&#39;Button &#39;,ITOA(nMyChannel),&#39; of dvTp was pushed&#39;&quot;</span>
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13"></a><span class="w">    </span><span class="k">PUSH</span><span class="p">:</span>
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14"></a><span class="w">        </span><span class="k">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s2">&quot;</span><span class="s1">&#39;Button &#39;</span><span class="p">,</span><span class="nf">ITOA</span><span class="p">(</span><span class="n">nMyChannel</span><span class="p">),</span><span class="s1">&#39; of dvTp was pushed&#39;</span><span class="s2">&quot;</span>
 </span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <p>If you were to run this code, you would discover that it did in fact run when button 1 was pushed,
@@ -22112,7 +22112,7 @@ all buttons, channel or levels of a device without having to define a <a href=".
 <p>To make the example 2 behave like the example 1, we simply need to make sure the value of
 <code>nMyChannel</code> contains a value of <code>1</code> at compile time. This is simply done by initializing
 <code>nMyChannel</code> a value of <code>1</code> in the <a href="../../../NetLinx-Keywords/Define-Keywords/DEFINE_VARIABLE/">DEFINE_VARIABLE</a> section, as shown below:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-2-3"> 3</a></span>
 <span class="normal"><a href="#__codelineno-2-4"> 4</a></span>
@@ -22123,17 +22123,17 @@ all buttons, channel or levels of a device without having to define a <a href=".
 <span class="normal"><a href="#__codelineno-2-9"> 9</a></span>
 <span class="normal"><a href="#__codelineno-2-10">10</a></span>
 <span class="normal"><a href="#__codelineno-2-11">11</a></span>
-<span class="normal"><a href="#__codelineno-2-12">12</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="n">DEFINE_DEVICE</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="n">dvTp</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">128</span><span class="o">:</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span>
+<span class="normal"><a href="#__codelineno-2-12">12</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="kn">DEFINE_DEVICE</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="n">dvTp</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">128</span><span class="p">:</span><span class="mi">1</span><span class="p">:</span><span class="mi">0</span>
 </span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3"></a>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="n">DEFINE_VARIABLE</span>
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5"></a><span class="n">Integer</span><span class="w"> </span><span class="n">nMyChannel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="kn">DEFINE_VARIABLE</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5"></a><span class="kt">Integer</span><span class="w"> </span><span class="nv">nMyChannel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span>
 </span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6"></a>
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="n">DEFINE_EVENT</span>
-</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8"></a><span class="n">BUTTON_EVENT</span><span class="p">[</span><span class="n">dvTp</span><span class="p">,</span><span class="n">nMyChannel</span><span class="p">]</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="kn">DEFINE_EVENT</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8"></a><span class="k">BUTTON_EVENT</span><span class="p">[</span><span class="n">dvTp</span><span class="p">,</span><span class="n">nMyChannel</span><span class="p">]</span>
 </span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9"></a><span class="p">{</span>
-</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10"></a><span class="w">    </span><span class="nl">PUSH</span><span class="p">:</span>
-</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11"></a><span class="w">        </span><span class="n">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s">&quot;&#39;Button &#39;,ITOA(nMyChannel),&#39; of dvTp was pushed&#39;&quot;</span>
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10"></a><span class="w">    </span><span class="k">PUSH</span><span class="p">:</span>
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11"></a><span class="w">        </span><span class="k">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s2">&quot;</span><span class="s1">&#39;Button &#39;</span><span class="p">,</span><span class="nf">ITOA</span><span class="p">(</span><span class="n">nMyChannel</span><span class="p">),</span><span class="s1">&#39; of dvTp was pushed&#39;</span><span class="s2">&quot;</span>
 </span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <p>You may be tempted to use a more traditional variable as the channel number, mainly
@@ -22142,26 +22142,26 @@ realize that the identifiers are nothing more than global (system) variable.  A
 values are defined and contain a value of <code>0</code>.</p>
 <p>So, the following code will have the effect you expect but probably for a different reason than you
 expect.</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1">1</a></span>
 <span class="normal"><a href="#__codelineno-3-2">2</a></span>
 <span class="normal"><a href="#__codelineno-3-3">3</a></span>
 <span class="normal"><a href="#__codelineno-3-4">4</a></span>
 <span class="normal"><a href="#__codelineno-3-5">5</a></span>
 <span class="normal"><a href="#__codelineno-3-6">6</a></span>
 <span class="normal"><a href="#__codelineno-3-7">7</a></span>
-<span class="normal"><a href="#__codelineno-3-8">8</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1"></a><span class="n">DEFINE_EVENT</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2"></a><span class="n">BUTTON_EVENT</span><span class="p">[</span><span class="n">dvTp</span><span class="p">,</span><span class="n">PUSH_CHANNEL</span><span class="p">]</span>
+<span class="normal"><a href="#__codelineno-3-8">8</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1"></a><span class="kn">DEFINE_EVENT</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2"></a><span class="k">BUTTON_EVENT</span><span class="p">[</span><span class="n">dvTp</span><span class="p">,</span><span class="n">PUSH_CHANNEL</span><span class="p">]</span>
 </span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3"></a><span class="p">{</span>
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4"></a><span class="w">    </span><span class="nl">PUSH</span><span class="p">:</span>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5"></a><span class="w">        </span><span class="n">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s">&quot;&#39;Button &#39;,ITOA(BUTTON.INPUT.CHANNEL),&#39; of dvTp was pushed&#39;&quot;</span>
-</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6"></a><span class="w">    </span><span class="nl">RELEASE</span><span class="p">:</span>
-</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7"></a><span class="w">        </span><span class="n">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s">&quot;&#39;Button &#39;,ITOA(BUTTON.INPUT.CHANNEL),&#39; of dvTp was released&#39;&quot;</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4"></a><span class="w">    </span><span class="k">PUSH</span><span class="p">:</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5"></a><span class="w">        </span><span class="k">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s2">&quot;</span><span class="s1">&#39;Button &#39;</span><span class="p">,</span><span class="nf">ITOA</span><span class="p">(</span><span class="nb">BUTTON</span><span class="p">.</span><span class="na">INPUT</span><span class="p">.</span><span class="na">CHANNEL</span><span class="p">),</span><span class="s1">&#39; of dvTp was pushed&#39;</span><span class="s2">&quot;</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6"></a><span class="w">    </span><span class="k">RELEASE</span><span class="p">:</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7"></a><span class="w">        </span><span class="k">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s2">&quot;</span><span class="s1">&#39;Button &#39;</span><span class="p">,</span><span class="nf">ITOA</span><span class="p">(</span><span class="nb">BUTTON</span><span class="p">.</span><span class="na">INPUT</span><span class="p">.</span><span class="na">CHANNEL</span><span class="p">),</span><span class="s1">&#39; of dvTp was released&#39;</span><span class="s2">&quot;</span>
 </span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <p>Although the event will run for both the push and release of all buttons for <code>dvTp</code>, you may also be
 tempted to think that you need to make sure the event runs for <a href="../../../NetLinx-Keywords/RELEASE_CHANNEL/">RELEASE_CHANNEL</a>
 by adding the following:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1">1</a></span>
 <span class="normal"><a href="#__codelineno-4-2">2</a></span>
 <span class="normal"><a href="#__codelineno-4-3">3</a></span>
 <span class="normal"><a href="#__codelineno-4-4">4</a></span>
@@ -22169,14 +22169,14 @@ by adding the following:</p>
 <span class="normal"><a href="#__codelineno-4-6">6</a></span>
 <span class="normal"><a href="#__codelineno-4-7">7</a></span>
 <span class="normal"><a href="#__codelineno-4-8">8</a></span>
-<span class="normal"><a href="#__codelineno-4-9">9</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1"></a><span class="n">DEFINE_EVENT</span>
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2"></a><span class="n">BUTTON_EVENT</span><span class="p">[</span><span class="n">dvTp</span><span class="p">,</span><span class="n">PUSH_CHANNEL</span><span class="p">]</span>
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3"></a><span class="n">BUTTON_EVENT</span><span class="p">[</span><span class="n">dvTp</span><span class="p">,</span><span class="n">RELEASE_CHANNEL</span><span class="p">]</span>
+<span class="normal"><a href="#__codelineno-4-9">9</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1"></a><span class="kn">DEFINE_EVENT</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2"></a><span class="k">BUTTON_EVENT</span><span class="p">[</span><span class="n">dvTp</span><span class="p">,</span><span class="n">PUSH_CHANNEL</span><span class="p">]</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3"></a><span class="k">BUTTON_EVENT</span><span class="p">[</span><span class="n">dvTp</span><span class="p">,</span><span class="n">RELEASE_CHANNEL</span><span class="p">]</span>
 </span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4"></a><span class="p">{</span>
-</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5"></a><span class="w">    </span><span class="nl">PUSH</span><span class="p">:</span>
-</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6"></a><span class="w">        </span><span class="n">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s">&quot;&#39;Button &#39;,ITOA(BUTTON.INPUT.CHANNEL),&#39; of dvTp was pushed&#39;&quot;</span>
-</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7"></a><span class="w">    </span><span class="nl">RELEASE</span><span class="p">:</span>
-</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8"></a><span class="w">        </span><span class="n">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s">&quot;&#39;Button &#39;,ITOA(BUTTON.INPUT.CHANNEL),&#39; of dvTp was released&#39;&quot;</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5"></a><span class="w">    </span><span class="k">PUSH</span><span class="p">:</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6"></a><span class="w">        </span><span class="k">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s2">&quot;</span><span class="s1">&#39;Button &#39;</span><span class="p">,</span><span class="nf">ITOA</span><span class="p">(</span><span class="nb">BUTTON</span><span class="p">.</span><span class="na">INPUT</span><span class="p">.</span><span class="na">CHANNEL</span><span class="p">),</span><span class="s1">&#39; of dvTp was pushed&#39;</span><span class="s2">&quot;</span>
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7"></a><span class="w">    </span><span class="k">RELEASE</span><span class="p">:</span>
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8"></a><span class="w">        </span><span class="k">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s2">&quot;</span><span class="s1">&#39;Button &#39;</span><span class="p">,</span><span class="nf">ITOA</span><span class="p">(</span><span class="nb">BUTTON</span><span class="p">.</span><span class="na">INPUT</span><span class="p">.</span><span class="na">CHANNEL</span><span class="p">),</span><span class="s1">&#39; of dvTp was released&#39;</span><span class="s2">&quot;</span>
 </span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <p>However, since both <a href="../../../NetLinx-Keywords/PUSH_CHANNEL/">PUSH_CHANNEL</a> and <a href="../../../NetLinx-Keywords/RELEASE_CHANNEL/">RELEASE_CHANNEL</a> have a
@@ -22198,7 +22198,7 @@ again.</p>
 </ul>
 <p>The above rules can let you write some interesting event handler. Let's say you wanted to handle 4
 buttons from 6 panels all with one button event. You could write:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-5-1"> 1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-5-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-5-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-5-3"> 3</a></span>
 <span class="normal"><a href="#__codelineno-5-4"> 4</a></span>
@@ -22221,28 +22221,28 @@ buttons from 6 panels all with one button event. You could write:</p>
 <span class="normal"><a href="#__codelineno-5-21">21</a></span>
 <span class="normal"><a href="#__codelineno-5-22">22</a></span>
 <span class="normal"><a href="#__codelineno-5-23">23</a></span>
-<span class="normal"><a href="#__codelineno-5-24">24</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1"></a><span class="n">DEFINE_DEVICE</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2"></a><span class="n">dvPanel1</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">128</span><span class="o">:</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span>
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3"></a><span class="n">dvPanel2</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">129</span><span class="o">:</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span>
-</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4"></a><span class="n">dvPanel3</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">130</span><span class="o">:</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span>
-</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5"></a><span class="n">dvPanel4</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">131</span><span class="o">:</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span>
-</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6"></a><span class="n">dvPanel5</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">132</span><span class="o">:</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span>
-</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7"></a><span class="n">dvPanel6</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">133</span><span class="o">:</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span>
+<span class="normal"><a href="#__codelineno-5-24">24</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1"></a><span class="kn">DEFINE_DEVICE</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2"></a><span class="n">dvPanel1</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">128</span><span class="p">:</span><span class="mi">1</span><span class="p">:</span><span class="mi">0</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3"></a><span class="n">dvPanel2</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">129</span><span class="p">:</span><span class="mi">1</span><span class="p">:</span><span class="mi">0</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4"></a><span class="n">dvPanel3</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">130</span><span class="p">:</span><span class="mi">1</span><span class="p">:</span><span class="mi">0</span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5"></a><span class="n">dvPanel4</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">131</span><span class="p">:</span><span class="mi">1</span><span class="p">:</span><span class="mi">0</span>
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6"></a><span class="n">dvPanel5</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">132</span><span class="p">:</span><span class="mi">1</span><span class="p">:</span><span class="mi">0</span>
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7"></a><span class="n">dvPanel6</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">133</span><span class="p">:</span><span class="mi">1</span><span class="p">:</span><span class="mi">0</span>
 </span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8"></a>
-</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9"></a><span class="n">DEFINE_VARIABLE</span>
-</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10"></a><span class="n">DEV</span><span class="w"> </span><span class="n">dvMyPanels</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">dvPanel1</span><span class="p">,</span><span class="w"> </span><span class="n">dvPanel2</span><span class="p">,</span><span class="w"> </span><span class="n">dvPanel3</span><span class="p">,</span><span class="w"> </span><span class="n">dvPanel4</span><span class="p">,</span><span class="w"> </span><span class="n">dvPanel5</span><span class="p">,</span><span class="w"> </span><span class="n">dvPanel6</span><span class="w"> </span><span class="p">}</span>
-</span><span id="__span-5-11"><a id="__codelineno-5-11" name="__codelineno-5-11"></a><span class="n">INTEGER</span><span class="w"> </span><span class="n">nMyButtons</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="p">}</span>
-</span><span id="__span-5-12"><a id="__codelineno-5-12" name="__codelineno-5-12"></a><span class="n">INTEGER</span><span class="w"> </span><span class="n">nPanelIndex</span>
-</span><span id="__span-5-13"><a id="__codelineno-5-13" name="__codelineno-5-13"></a><span class="n">INTEGER</span><span class="w"> </span><span class="n">nButtonIndex</span>
+</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9"></a><span class="kn">DEFINE_VARIABLE</span>
+</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10"></a><span class="kt">DEV</span><span class="w"> </span><span class="nv">dvMyPanels</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">dvPanel1</span><span class="p">,</span><span class="w"> </span><span class="n">dvPanel2</span><span class="p">,</span><span class="w"> </span><span class="n">dvPanel3</span><span class="p">,</span><span class="w"> </span><span class="n">dvPanel4</span><span class="p">,</span><span class="w"> </span><span class="n">dvPanel5</span><span class="p">,</span><span class="w"> </span><span class="n">dvPanel6</span><span class="w"> </span><span class="p">}</span>
+</span><span id="__span-5-11"><a id="__codelineno-5-11" name="__codelineno-5-11"></a><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">nMyButtons</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="p">}</span>
+</span><span id="__span-5-12"><a id="__codelineno-5-12" name="__codelineno-5-12"></a><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">nPanelIndex</span>
+</span><span id="__span-5-13"><a id="__codelineno-5-13" name="__codelineno-5-13"></a><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">nButtonIndex</span>
 </span><span id="__span-5-14"><a id="__codelineno-5-14" name="__codelineno-5-14"></a>
-</span><span id="__span-5-15"><a id="__codelineno-5-15" name="__codelineno-5-15"></a><span class="n">DEFINE_EVENT</span>
-</span><span id="__span-5-16"><a id="__codelineno-5-16" name="__codelineno-5-16"></a><span class="n">BUTTON_EVENT</span><span class="p">[</span><span class="n">dvMyPanels</span><span class="p">,</span><span class="n">nMyButtons</span><span class="p">]</span>
+</span><span id="__span-5-15"><a id="__codelineno-5-15" name="__codelineno-5-15"></a><span class="kn">DEFINE_EVENT</span>
+</span><span id="__span-5-16"><a id="__codelineno-5-16" name="__codelineno-5-16"></a><span class="k">BUTTON_EVENT</span><span class="p">[</span><span class="n">dvMyPanels</span><span class="p">,</span><span class="n">nMyButtons</span><span class="p">]</span>
 </span><span id="__span-5-17"><a id="__codelineno-5-17" name="__codelineno-5-17"></a><span class="p">{</span>
-</span><span id="__span-5-18"><a id="__codelineno-5-18" name="__codelineno-5-18"></a><span class="w">    </span><span class="nl">PUSH</span><span class="p">:</span>
+</span><span id="__span-5-18"><a id="__codelineno-5-18" name="__codelineno-5-18"></a><span class="w">    </span><span class="k">PUSH</span><span class="p">:</span>
 </span><span id="__span-5-19"><a id="__codelineno-5-19" name="__codelineno-5-19"></a><span class="w">    </span><span class="p">{</span>
-</span><span id="__span-5-20"><a id="__codelineno-5-20" name="__codelineno-5-20"></a><span class="w">        </span><span class="n">nPanelIndex</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">GET_LAST</span><span class="p">(</span><span class="n">dvMyPanels</span><span class="p">)</span>
-</span><span id="__span-5-21"><a id="__codelineno-5-21" name="__codelineno-5-21"></a><span class="w">        </span><span class="n">nButtonIndex</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">GET_LAST</span><span class="p">(</span><span class="n">nMyButtons</span><span class="p">)</span>
-</span><span id="__span-5-22"><a id="__codelineno-5-22" name="__codelineno-5-22"></a><span class="w">        </span><span class="n">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s">&quot;&#39;Button Index=&#39;,ITOA(nButtonIndex),&#39; was pushed on Panel Index=&#39;,ITOA(nPanelIndex)&quot;</span>
+</span><span id="__span-5-20"><a id="__codelineno-5-20" name="__codelineno-5-20"></a><span class="w">        </span><span class="n">nPanelIndex</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">GET_LAST</span><span class="p">(</span><span class="n">dvMyPanels</span><span class="p">)</span>
+</span><span id="__span-5-21"><a id="__codelineno-5-21" name="__codelineno-5-21"></a><span class="w">        </span><span class="n">nButtonIndex</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">GET_LAST</span><span class="p">(</span><span class="n">nMyButtons</span><span class="p">)</span>
+</span><span id="__span-5-22"><a id="__codelineno-5-22" name="__codelineno-5-22"></a><span class="w">        </span><span class="k">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="s2">&quot;</span><span class="s1">&#39;Button Index=&#39;</span><span class="p">,</span><span class="nf">ITOA</span><span class="p">(</span><span class="n">nButtonIndex</span><span class="p">),</span><span class="s1">&#39; was pushed on Panel Index=&#39;</span><span class="p">,</span><span class="nf">ITOA</span><span class="p">(</span><span class="n">nPanelIndex</span><span class="p">)</span><span class="s2">&quot;</span>
 </span><span id="__span-5-23"><a id="__codelineno-5-23" name="__codelineno-5-23"></a><span class="w">    </span><span class="p">}</span>
 </span><span id="__span-5-24"><a id="__codelineno-5-24" name="__codelineno-5-24"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>

@@ -22008,9 +22008,9 @@ that use 16-bit character codes (and most Far-eastern fonts).</p>
 array.  The <a href="../Unicode-Keywords/WC_TO_CH/">WC_TO_CH</a> function can be used to accomplish this
 conversion.</p>
 <p>Example:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
-<span class="normal"><a href="#__codelineno-0-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">cMyString</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">WC_TO_CH</span><span class="p">(</span><span class="n">_WC</span><span class="p">(</span><span class="err">&#39;</span><span class="n">Any</span><span class="w"> </span><span class="n">Unicode</span><span class="w"> </span><span class="n">string</span><span class="err">&#39;</span><span class="p">))</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="n">cMyString</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">WC_TO_CH</span><span class="w"> </span><span class="p">(</span><span class="n">wcMyString</span><span class="p">)</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
+<span class="normal"><a href="#__codelineno-0-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">cMyString</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">WC_TO_CH</span><span class="p">(</span><span class="nf">_WC</span><span class="p">(</span><span class="s1">&#39;Any Unicode string&#39;</span><span class="p">))</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="n">cMyString</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">WC_TO_CH</span><span class="w"> </span><span class="p">(</span><span class="n">wcMyString</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <ul>
 <li>When converting from WIDECHAR to CHAR, Unicode characters are converted to

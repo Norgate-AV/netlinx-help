@@ -21994,17 +21994,17 @@ are not part of the actual program code, in that they are not compiled. Comments
 nested. The compiler recognizes nested comments by pairing up sets of comment delimiters similar to
 the way <code>IF</code> nesting is resolved by pairing up <code>IF…ELSE</code> keywords.</p>
 <p>For example:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
-<span class="normal"><a href="#__codelineno-0-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="p">(</span><span class="o">*</span><span class="w"> </span><span class="n">The</span><span class="w"> </span><span class="n">section</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="n">follow</span><span class="w"> </span><span class="n">contains</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="n">all</span><span class="w"> </span><span class="n">variable</span><span class="w"> </span><span class="n">declarations</span><span class="p">.</span><span class="w"> </span><span class="o">*</span><span class="p">)</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
+<span class="normal"><a href="#__codelineno-0-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="cm">(* The section to follow contains</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="cm">all variable declarations. *)</span>
 </span></code></pre></div></td></tr></table></div>
 <p>Single line comments can also be specified using the double forward slash (<code>//</code>) notation. When a
 pair of forward slash characters is encountered, all text on the same line following the slash pair,
 except the <code>*)</code> end comment sequence, is considered a comment and is ignored by the compiler.</p>
 <p>For example,</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
-<span class="normal"><a href="#__codelineno-1-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="p">(</span><span class="o">*</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="n">INTEGER</span><span class="w"> </span><span class="n">Vol1</span><span class="w"> </span><span class="c1">// volume for room 1 *)</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<span class="normal"><a href="#__codelineno-1-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="cm">(*</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="cm">INTEGER Vol1 // volume for room 1 *)</span>
 </span></code></pre></div></td></tr></table></div>
 <p>The <code>*)</code> in the line above terminates the open <code>(*</code> command even though it appears after a double
 slash comment command.</p>

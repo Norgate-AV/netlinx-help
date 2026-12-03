@@ -21975,7 +21975,7 @@
 <h1 id="file_delete">FILE_DELETE</h1>
 <p>Deletes a specified file.</p>
 <p>Syntax:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>SLONG FILE_DELETE (CHAR FilePath[ ])
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kt">SLONG</span><span class="w"> </span><span class="nv">FILE_DELETE</span><span class="w"> </span><span class="p">(</span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">FilePath</span><span class="p">[</span><span class="w"> </span><span class="p">])</span>
 </span></code></pre></div>
 <p>Parameters:</p>
 <ul>
@@ -21996,13 +21996,13 @@ must use actual filenames to avoid a disk I/O error.</p>
 </li>
 </ul>
 <p>Example:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
 <span class="normal"><a href="#__codelineno-1-2">2</a></span>
 <span class="normal"><a href="#__codelineno-1-3">3</a></span>
 <span class="normal"><a href="#__codelineno-1-4">4</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="c1">// delete &#39;myFile.txt&#39; in the directory \CDLIST\TEMP\</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="n">Result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">FILE_DELETE</span><span class="p">(</span><span class="err">&#39;\</span><span class="n">CDLIST</span><span class="err">\</span><span class="n">TEMP</span><span class="err">\</span><span class="n">myFile</span><span class="p">.</span><span class="n">txt</span><span class="err">&#39;</span><span class="p">)</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="n">Result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">FILE_DELETE</span><span class="p">(</span><span class="s1">&#39;\CDLIST\TEMP\myFile.txt&#39;</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <p>Note: The <a href="../../LONG/">LONG</a> command cannot pass negative numbers, so if you have
 errors these will never be recognized. <a href="../../SLONG/">SLONG</a> must be assigned or

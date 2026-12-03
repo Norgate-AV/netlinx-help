@@ -21985,7 +21985,7 @@ device but having the effect of operating on each physical device. Furthermore,
 since a virtual device is not an actual physical device, the primary device
 cannot be taken off-line or be removed from the system. An example of virtual
 devices is shown below:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">COMBINE_DEVICES</span><span class="w"> </span><span class="p">(</span><span class="n">VIRTUAL1</span><span class="p">,</span><span class="w"> </span><span class="n">TP1</span><span class="p">,</span><span class="w"> </span><span class="n">TP2</span><span class="p">,</span><span class="w"> </span><span class="n">TP3</span><span class="p">)</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="k">COMBINE_DEVICES</span><span class="w"> </span><span class="p">(</span><span class="n">VIRTUAL1</span><span class="p">,</span><span class="w"> </span><span class="n">TP1</span><span class="p">,</span><span class="w"> </span><span class="n">TP2</span><span class="p">,</span><span class="w"> </span><span class="n">TP3</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <p>The example above combines the three touch panel devices: TP1, TP2 and TP3.
 Whenever an input change occurs on any of the three devices, NetLinx detects the
@@ -22001,11 +22001,11 @@ array (DEV ]) instead of specifying the individual devices (TP1, TP2, and TP3).
 Any input events for any device in the array will appear to the program as
 coming from the virtual device. Output changes directed to the virtual device or
 any device in the array is sent to all devices in the array.</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
 <span class="normal"><a href="#__codelineno-1-2">2</a></span>
-<span class="normal"><a href="#__codelineno-1-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">COMBINE_DEVICES</span>
+<span class="normal"><a href="#__codelineno-1-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="k">COMBINE_DEVICES</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="p">(</span><span class="n">VIRTUAL1</span><span class="p">,</span><span class="w"> </span><span class="n">DEV</span><span class="w"> </span><span class="p">[])</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="p">(</span><span class="n">VIRTUAL1</span><span class="p">,</span><span class="w"> </span><span class="kt">DEV</span><span class="w"> </span><span class="p">[])</span>
 </span></code></pre></div></td></tr></table></div>
 <p>An advantage of using a device array is that the array can be manipulated at
 run-time to add or remove devices. A device that is added to the array is

@@ -22152,7 +22152,7 @@
 <h1 id="file_seek">FILE_SEEK</h1>
 <p>Sets the file pointer to the specified position.</p>
 <h2 id="syntax">Syntax</h2>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">SLONG</span><span class="w"> </span><span class="n">FILE_SEEK</span><span class="w"> </span><span class="p">(</span><span class="n">LONG</span><span class="w"> </span><span class="n">HFile</span><span class="p">,</span><span class="w"> </span><span class="n">LONG</span><span class="w"> </span><span class="n">Pos</span><span class="p">)</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="kt">SLONG</span><span class="w"> </span><span class="nv">FILE_SEEK</span><span class="w"> </span><span class="p">(</span><span class="kt">LONG</span><span class="w"> </span><span class="nv">HFile</span><span class="p">,</span><span class="w"> </span><span class="kt">LONG</span><span class="w"> </span><span class="nv">Pos</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <blockquote>
 <p>Note: The <a href="../../LONG/">LONG</a> command cannot pass negative numbers, so if you have errors these will
@@ -22179,11 +22179,11 @@ numbers.</p>
     number specified by <code>Pos</code>.</li>
 </ul>
 <h2 id="example">Example</h2>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
 <span class="normal"><a href="#__codelineno-1-2">2</a></span>
 <span class="normal"><a href="#__codelineno-1-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="c1">// Sets the file pointer to byte number 1000. Subsequent</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="c1">// read or write operations will begin at byte number 1000.</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="n">Result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">FILE_SEEK</span><span class="w"> </span><span class="p">(</span><span class="n">HFile</span><span class="p">,</span><span class="w"> </span><span class="mi">1000</span><span class="p">)</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="n">Result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">FILE_SEEK</span><span class="w"> </span><span class="p">(</span><span class="n">HFile</span><span class="p">,</span><span class="w"> </span><span class="mi">1000</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <h2 id="see-also">See Also</h2>
 <ul>

@@ -22079,16 +22079,16 @@
 <p>This <a href="../">Compiler Directive</a> disables a specified warning message from being
 displayed after the program is compiled.</p>
 <h2 id="syntax">Syntax</h2>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="cp">#DISABLE_WARNING warning#</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="cp">#DISABLE_WARNING</span><span class="w"> </span><span class="n">warning</span><span class="p">#</span>
 </span></code></pre></div></td></tr></table></div>
 <h2 id="example">Example</h2>
 <p>To disable the following warning:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
-<span class="normal"><a href="#__codelineno-1-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="nl">WARNING</span><span class="p">:</span><span class="w"> </span><span class="n">C</span><span class="o">:</span><span class="err">\</span><span class="n">Temp</span><span class="err">\</span><span class="n">AMXLoader</span><span class="err">\</span><span class="n">AMX</span><span class="w"> </span><span class="n">home</span><span class="w"> </span><span class="n">Autopatch</span><span class="w"> </span><span class="n">Switcher</span><span class="p">.</span><span class="n">axi</span><span class="p">(</span><span class="mi">1191</span><span class="p">)</span><span class="o">:</span><span class="w"> </span><span class="n">C10571</span><span class="o">:</span><span class="w"> </span><span class="n">Converting</span><span class="w"> </span><span class="n">type</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="p">[</span><span class="n">INTEGER</span><span class="p">]</span><span class="w"> </span><span class="n">to</span><span class="w"> </span><span class="p">[</span><span class="n">SINTEGER</span><span class="p">]</span>
+<div class="language-text highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<span class="normal"><a href="#__codelineno-1-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a>WARNING: C:\Temp\AMXLoader\AMX home Autopatch Switcher.axi(1191): C10571: Converting type
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a>[INTEGER] to [SINTEGER]
 </span></code></pre></div></td></tr></table></div>
 <p>Add the following to the AXS file to disable the <code>C10571</code> warning:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="cp">#DISABLE_WARNING 10571</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="cp">#DISABLE_WARNING</span><span class="w"> </span><span class="mi">10571</span>
 </span></code></pre></div></td></tr></table></div>
 <div class="admonition note">
 <p class="admonition-title">Note</p>

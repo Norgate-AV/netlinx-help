@@ -21975,7 +21975,7 @@
 <h1 id="file_createdir">FILE_CREATEDIR</h1>
 <p>Creates a specified directory path.</p>
 <p>Syntax:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>SLONG FILE_CREATEDIR (CHAR DirPath[ ])
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kt">SLONG</span><span class="w"> </span><span class="nv">FILE_CREATEDIR</span><span class="w"> </span><span class="p">(</span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">DirPath</span><span class="p">[</span><span class="w"> </span><span class="p">])</span>
 </span></code></pre></div>
 <ul>
 <li>
@@ -22009,9 +22009,9 @@ errors will be typecast to positive numbers.</p>
 </li>
 </ul>
 <p>Example:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
-<span class="normal"><a href="#__codelineno-1-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">FILE_CREATEDIR</span><span class="p">(</span><span class="err">&#39;\</span><span class="n">CDLIST</span><span class="err">\&#39;</span><span class="p">)</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="n">FILE_CREATEDIR</span><span class="p">(</span><span class="err">&#39;\</span><span class="n">CDLIST</span><span class="err">\</span><span class="n">TEMP</span><span class="err">\&#39;</span><span class="p">)</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<span class="normal"><a href="#__codelineno-1-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="nf">FILE_CREATEDIR</span><span class="p">(</span><span class="s1">&#39;\CDLIST\&#39;</span><span class="p">)</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="nf">FILE_CREATEDIR</span><span class="p">(</span><span class="s1">&#39;\CDLIST\TEMP\&#39;</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <p>Creates both \CDLIST and \CDLIST\TEMP subdirectories.</p>
 <p>See Also</p>

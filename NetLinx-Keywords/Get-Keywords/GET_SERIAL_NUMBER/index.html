@@ -21976,7 +21976,7 @@
 <p>Returns the 16-character serial number of the specified device.</p>
 <p>The serial number of every device is established when it is manufactured.</p>
 <p>Example:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>SLONG GET_SERIAL_NUMBER(DEV Device,CHAR SerialNumber[ ] )
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kt">SLONG</span><span class="w"> </span><span class="nv">GET_SERIAL_NUMBER</span><span class="p">(</span><span class="kt">DEV</span><span class="w"> </span><span class="nv">Device</span><span class="p">,</span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">SerialNumber</span><span class="p">[</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="p">)</span>
 </span></code></pre></div>
 <p>Note: GET_SERIAL_NUMBER only returns the serial number of the local master, not
 other masters or devices.</p>
@@ -22002,7 +22002,7 @@ errors will be typecast to positive numbers.</p>
 </li>
 </ul>
 <p>Example:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>result = GET_SERIAL_NUMBER(128:1:0,serialNum)
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">GET_SERIAL_NUMBER</span><span class="p">(</span><span class="mi">128</span><span class="p">:</span><span class="mi">1</span><span class="p">:</span><span class="mi">0</span><span class="p">,</span><span class="n">serialNum</span><span class="p">)</span>
 </span></code></pre></div>
 <p>See Also</p>
 <ul>

@@ -21976,7 +21976,7 @@
 <p>Sets the system number of the NetLinx master. The new system number will take
 effect after the system has been rebooted.</p>
 <p>Syntax:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>SLONG SET_SYSTEM_NUMBER(INTEGER newSystemNum)
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kt">SLONG</span><span class="w"> </span><span class="nv">SET_SYSTEM_NUMBER</span><span class="p">(</span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">newSystemNum</span><span class="p">)</span>
 </span></code></pre></div>
 <p>Note: The <a href="../../LONG/">LONG</a> command cannot pass negative numbers, so if you have
 errors these will never be recognized. <a href="../../SLONG/">SLONG</a> must be assigned or
@@ -22002,7 +22002,7 @@ errors will be typecast to positive numbers.</p>
 any attached devices. Therefore, any devices with pre-programmed system numbers
 will no longer communicate with this master.</p>
 <p>Example:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>SET_SYSTEM_NUMBER(3) // set new system number
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nf">SET_SYSTEM_NUMBER</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="w"> </span><span class="c1">// set new system number</span>
 </span></code></pre></div>
 <p>See Also</p>
 <ul>

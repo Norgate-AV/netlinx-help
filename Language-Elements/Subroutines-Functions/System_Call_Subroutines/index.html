@@ -22101,16 +22101,16 @@
 <p>A <a href="../../../NetLinx-Keywords/SYSTEM_CALL/">SYSTEM_CALL</a> is a special type of <a href="../">subroutine</a> that is defined in
 a separate program file called a <em>LIB</em> (library) file with a <a href="../../../NetLinx-Keywords/PROGRAM_NAME/">PROGRAM_NAME</a> entry
 matching the subroutine name, as shown below:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
 <span class="normal"><a href="#__codelineno-0-2">2</a></span>
 <span class="normal"><a href="#__codelineno-0-3">3</a></span>
 <span class="normal"><a href="#__codelineno-0-4">4</a></span>
 <span class="normal"><a href="#__codelineno-0-5">5</a></span>
-<span class="normal"><a href="#__codelineno-0-6">6</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">PROGRAM_NAME</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="err">&#39;</span><span class="n">COSX</span><span class="err">&#39;</span>
+<span class="normal"><a href="#__codelineno-0-6">6</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="kn">PROGRAM_NAME</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;COSX&#39;</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2"></a>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="n">DEFINE_CALL</span><span class="w"> </span><span class="err">&#39;</span><span class="n">COSX</span><span class="err">&#39;</span><span class="w"> </span><span class="p">(</span><span class="n">FLOAT</span><span class="w"> </span><span class="n">X</span><span class="p">)</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="kn">DEFINE_CALL</span><span class="w"> </span><span class="s1">&#39;COSX&#39;</span><span class="w"> </span><span class="p">(</span><span class="kt">FLOAT</span><span class="w"> </span><span class="nv">X</span><span class="p">)</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="p">{</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="w">    </span><span class="p">(</span><span class="o">*</span><span class="w"> </span><span class="n">body</span><span class="w"> </span><span class="n">of</span><span class="w"> </span><span class="n">subroutine</span><span class="w"> </span><span class="o">*</span><span class="p">)</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="w">    </span><span class="cm">(* body of subroutine *)</span>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <p>The compiler generates a call to the subroutine in the library file and automatically includes the
@@ -22118,7 +22118,7 @@ library file for compilation. System Calls are resolved automatically at compile
 requiring an <a href="../../../NetLinx-Keywords/INCLUDE/">INCLUDE</a> instruction to include the System Call source file.</p>
 <p>To invoke a System Call, use the <a href="../../../NetLinx-Keywords/SYSTEM_CALL/">SYSTEM_CALL</a> keyword followed by the Program Name
 defined in the LIB file, in single quotes and any calling parameters, as shown below:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">SYSTEM_CALL</span><span class="w"> </span><span class="err">&#39;</span><span class="n">COSX</span><span class="err">&#39;</span><span class="w"> </span><span class="p">(</span><span class="mi">45</span><span class="p">)</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="k">SYSTEM_CALL</span><span class="w"> </span><span class="s1">&#39;COSX&#39;</span><span class="w"> </span><span class="p">(</span><span class="mi">45</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <h2 id="see-also">See Also</h2>
 <ul>

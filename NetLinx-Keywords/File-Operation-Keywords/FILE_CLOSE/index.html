@@ -21976,7 +21976,7 @@
 <p>Closes a file opened with <a href="../FILE_OPEN/">FILE_OPEN</a>. This function should be
 called when all reading or writing to the file is completed.</p>
 <p>Syntax:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>SLONG FILE_CLOSE (LONG HFile)
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kt">SLONG</span><span class="w"> </span><span class="nv">FILE_CLOSE</span><span class="w"> </span><span class="p">(</span><span class="kt">LONG</span><span class="w"> </span><span class="nv">HFile</span><span class="p">)</span>
 </span></code></pre></div>
 <p>Note: The <a href="../../LONG/">LONG</a> command cannot pass negative numbers, so if you have
 errors these will never be recognized. <a href="../../SLONG/">SLONG</a> must be assigned or
@@ -22001,7 +22001,7 @@ errors will be typecast to positive numbers.</p>
 </li>
 </ul>
 <p>Example:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Result = File_Close(hFile)
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">Result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">File_Close</span><span class="p">(</span><span class="n">hFile</span><span class="p">)</span>
 </span></code></pre></div>
 <p>Note: There is a limit to the number of file handles available from the system.
 If files are not closed, it may not be possible to open a file.</p>

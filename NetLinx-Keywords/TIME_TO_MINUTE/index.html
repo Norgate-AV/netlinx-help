@@ -21975,7 +21975,7 @@
 <h1 id="time_to_minute">TIME_TO_MINUTE</h1>
 <p>Returns an integer representing the minute portion of a time string.</p>
 <p>Syntax:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">SINTEGER</span><span class="w"> </span><span class="n">TIME_TO_MINUTE</span><span class="w"> </span><span class="p">(</span><span class="n">CHAR</span><span class="w"> </span><span class="n">TimeStr</span><span class="p">[])</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="kt">SINTEGER</span><span class="w"> </span><span class="nv">TIME_TO_MINUTE</span><span class="w"> </span><span class="p">(</span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">TimeStr</span><span class="p">[])</span>
 </span></code></pre></div></td></tr></table></div>
 <p>Note: The S in SINTEGER allows a negative value to be returned.</p>
 <p>Parameters:</p>
@@ -21988,15 +21988,15 @@
   portion of the time string. If the specified time is invalid, –1 is returned.</li>
 </ul>
 <p>Example:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
 <span class="normal"><a href="#__codelineno-1-2">2</a></span>
 <span class="normal"><a href="#__codelineno-1-3">3</a></span>
 <span class="normal"><a href="#__codelineno-1-4">4</a></span>
-<span class="normal"><a href="#__codelineno-1-5">5</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">CHAR</span><span class="w"> </span><span class="n">TimeStr</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="err">&#39;</span><span class="mi">9</span><span class="o">:</span><span class="mi">30</span><span class="o">:</span><span class="mi">08</span><span class="err">&#39;</span>
+<span class="normal"><a href="#__codelineno-1-5">5</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="kt">CHAR</span><span class="w"> </span><span class="nv">TimeStr</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">&#39;9:30:08&#39;</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="n">SINTEGER</span><span class="w"> </span><span class="n">nMinute</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="kt">SINTEGER</span><span class="w"> </span><span class="nv">nMinute</span>
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="n">nMinute</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">TIME_TO_MINUTE</span><span class="w"> </span><span class="p">(</span><span class="n">TimeStr</span><span class="p">)</span><span class="w"> </span><span class="c1">// nMinute = 30</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="n">nMinute</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">TIME_TO_MINUTE</span><span class="w"> </span><span class="p">(</span><span class="n">TimeStr</span><span class="p">)</span><span class="w"> </span><span class="c1">// nMinute = 30</span>
 </span></code></pre></div></td></tr></table></div>
 <p>See Also</p>
 <ul>

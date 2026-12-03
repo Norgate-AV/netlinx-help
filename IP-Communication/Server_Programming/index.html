@@ -22133,7 +22133,7 @@ the associated port are routed.</p>
 A local port number may not be used in another call to <a href="../../NetLinx-Keywords/IP-Keywords/IP_SERVER_OPEN/">IP_SERVER_OPEN</a> until
 <a href="../../NetLinx-Keywords/IP-Keywords/IP_SERVER_CLOSE/">IP_SERVER_CLOSE</a> is called for that port number.</p>
 <p><strong>Syntax</strong></p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">IP_SERVER_OPEN</span><span class="p">(</span><span class="n">LocalPort</span><span class="p">,</span><span class="w"> </span><span class="n">ServerPort</span><span class="p">,</span><span class="w"> </span><span class="n">Protocol</span><span class="p">)</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="nf">IP_SERVER_OPEN</span><span class="p">(</span><span class="n">LocalPort</span><span class="p">,</span><span class="w"> </span><span class="n">ServerPort</span><span class="p">,</span><span class="w"> </span><span class="n">Protocol</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <p><strong>Parameters</strong></p>
 <ul>
@@ -22149,11 +22149,11 @@ A local port number may not be used in another call to <a href="../../NetLinx-Ke
 <p>With connection-oriented I/O (TCP), more than one client could request a connection with the server
 at the same time. To support concurrent requests, the server must call
 <a href="../../NetLinx-Keywords/IP-Keywords/IP_SERVER_OPEN/">IP_SERVER_OPEN</a> once for each simultaneous connection allowed. For example,</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
 <span class="normal"><a href="#__codelineno-1-2">2</a></span>
-<span class="normal"><a href="#__codelineno-1-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">IP_SERVER_OPEN</span><span class="w"> </span><span class="p">(</span><span class="n">PORT_80</span><span class="p">,</span><span class="w"> </span><span class="mi">10510</span><span class="p">,</span><span class="w"> </span><span class="n">PROTOCOL_TCP</span><span class="p">)</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="n">IP_SERVER_OPEN</span><span class="w"> </span><span class="p">(</span><span class="n">PORT_80</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">10510</span><span class="p">,</span><span class="w"> </span><span class="n">PROTOCOL_TCP</span><span class="p">)</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="n">IP_SERVER_OPEN</span><span class="w"> </span><span class="p">(</span><span class="n">PORT_80</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">10510</span><span class="p">,</span><span class="w"> </span><span class="n">PROTOCOL_TCP</span><span class="p">)</span>
+<span class="normal"><a href="#__codelineno-1-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="nf">IP_SERVER_OPEN</span><span class="w"> </span><span class="p">(</span><span class="n">PORT_80</span><span class="p">,</span><span class="w"> </span><span class="mi">10510</span><span class="p">,</span><span class="w"> </span><span class="n">PROTOCOL_TCP</span><span class="p">)</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="nf">IP_SERVER_OPEN</span><span class="w"> </span><span class="p">(</span><span class="n">PORT_80</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">10510</span><span class="p">,</span><span class="w"> </span><span class="n">PROTOCOL_TCP</span><span class="p">)</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="nf">IP_SERVER_OPEN</span><span class="w"> </span><span class="p">(</span><span class="n">PORT_80</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">10510</span><span class="p">,</span><span class="w"> </span><span class="n">PROTOCOL_TCP</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <p>This allows three simultaneous connections on port 80. Note that each call to
 <a href="../../NetLinx-Keywords/IP-Keywords/IP_SERVER_OPEN/">IP_SERVER_OPEN</a> uses a different local port number. Support for multiple client
@@ -22164,7 +22164,7 @@ commands will fail.</p>
 <a href="../../NetLinx-Keywords/IP-Keywords/IP_SERVER_CLOSE/">IP_SERVER_CLOSE</a> is called, no I/O can be handled using the specified local
 port.</p>
 <p><strong>Syntax</strong></p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="n">IP_SERVER_CLOSE</span><span class="p">(</span><span class="n">LocalPort</span><span class="p">)</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="nf">IP_SERVER_CLOSE</span><span class="p">(</span><span class="n">LocalPort</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <p><strong>Parameters</strong></p>
 <ul>
@@ -22177,11 +22177,11 @@ that is, TCP protocol. Opening multiple ports using UDP as the protocol serves n
 case, any additional open commands will fail.</p>
 <p>To support concurrent requests, the server must call <a href="../../NetLinx-Keywords/IP-Keywords/IP_SERVER_OPEN/">IP_SERVER_OPEN</a> once for
 each simultaneous connection allowed. For example:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1">1</a></span>
 <span class="normal"><a href="#__codelineno-3-2">2</a></span>
-<span class="normal"><a href="#__codelineno-3-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1"></a><span class="n">IP_SERVER_OPEN</span><span class="w"> </span><span class="p">(</span><span class="n">FIRST_LOCAL_PORT</span><span class="p">,</span><span class="w"> </span><span class="mi">10510</span><span class="p">,</span><span class="w"> </span><span class="n">IP_TCP</span><span class="p">)</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2"></a><span class="n">IP_SERVER_OPEN</span><span class="w"> </span><span class="p">(</span><span class="n">FIRST_LOCAL_PORT</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">10510</span><span class="p">,</span><span class="w"> </span><span class="n">IP_TCP</span><span class="p">)</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3"></a><span class="n">IP_SERVER_OPEN</span><span class="w"> </span><span class="p">(</span><span class="n">FIRST_LOCAL_PORT</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">10510</span><span class="p">,</span><span class="w"> </span><span class="n">IP_TCP</span><span class="p">)</span>
+<span class="normal"><a href="#__codelineno-3-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1"></a><span class="nf">IP_SERVER_OPEN</span><span class="w"> </span><span class="p">(</span><span class="n">FIRST_LOCAL_PORT</span><span class="p">,</span><span class="w"> </span><span class="mi">10510</span><span class="p">,</span><span class="w"> </span><span class="n">IP_TCP</span><span class="p">)</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2"></a><span class="nf">IP_SERVER_OPEN</span><span class="w"> </span><span class="p">(</span><span class="n">FIRST_LOCAL_PORT</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">10510</span><span class="p">,</span><span class="w"> </span><span class="n">IP_TCP</span><span class="p">)</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3"></a><span class="nf">IP_SERVER_OPEN</span><span class="w"> </span><span class="p">(</span><span class="n">FIRST_LOCAL_PORT</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">10510</span><span class="p">,</span><span class="w"> </span><span class="n">IP_TCP</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <p>This allows three simultaneous connections on port <code>10510</code>.</p>
 <div class="admonition note">
@@ -22193,7 +22193,7 @@ Each call to <a href="../../NetLinx-Keywords/IP-Keywords/IP_SERVER_OPEN/">IP_SER
 <p>To close a local port, the server application must call <a href="../../NetLinx-Keywords/IP-Keywords/IP_SERVER_CLOSE/">IP_SERVER_CLOSE</a>. Once
 that is called, no I/O can be handled using the specified local port.</p>
 <p><strong>Syntax</strong></p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1"></a><span class="n">IP_SERVER_CLOSE</span><span class="p">(</span><span class="n">LocalPort</span><span class="p">)</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1"></a><span class="nf">IP_SERVER_CLOSE</span><span class="p">(</span><span class="n">LocalPort</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <p><strong>Parameters</strong></p>
 <ul>
@@ -22206,7 +22206,7 @@ that is called, no I/O can be handled using the specified local port.</p>
 <p><!--markdownlint-disable-line-->
 The protocol in this case must be TCP.</p>
 </div>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-5-1"> 1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-5-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-5-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-5-3"> 3</a></span>
 <span class="normal"><a href="#__codelineno-5-4"> 4</a></span>
@@ -22216,13 +22216,13 @@ The protocol in this case must be TCP.</p>
 <span class="normal"><a href="#__codelineno-5-8"> 8</a></span>
 <span class="normal"><a href="#__codelineno-5-9"> 9</a></span>
 <span class="normal"><a href="#__codelineno-5-10">10</a></span>
-<span class="normal"><a href="#__codelineno-5-11">11</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1"></a><span class="n">DATA_EVENT</span><span class="p">[</span><span class="n">Device</span><span class="p">]</span>
+<span class="normal"><a href="#__codelineno-5-11">11</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1"></a><span class="k">DATA_EVENT</span><span class="p">[</span><span class="n">Device</span><span class="p">]</span>
 </span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2"></a><span class="p">{</span>
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3"></a><span class="w">    </span><span class="nl">ONLINE</span><span class="p">:</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3"></a><span class="w">    </span><span class="k">ONLINE</span><span class="p">:</span>
 </span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4"></a><span class="w">    </span><span class="p">{</span>
 </span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5"></a><span class="w">        </span><span class="c1">// client has connected</span>
 </span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6"></a><span class="w">    </span><span class="p">}</span>
-</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7"></a><span class="w">    </span><span class="nl">OFFLINE</span><span class="p">:</span>
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7"></a><span class="w">    </span><span class="k">OFFLINE</span><span class="p">:</span>
 </span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8"></a><span class="w">    </span><span class="p">{</span>
 </span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9"></a><span class="w">        </span><span class="c1">// client has disconnected</span>
 </span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10"></a><span class="w">    </span><span class="p">}</span>
@@ -22235,15 +22235,15 @@ The protocol in this case must be TCP.</p>
 <a href="../../NetLinx-Keywords/CREATE_BUFFER/">CREATE_BUFFER</a> or <a href="../../NetLinx-Keywords/CREATE_MULTI_BUFFER/">CREATE_MULTI_BUFFER</a>.</p>
 <p>If an event handler is used, the data is located in the <code>Text</code> field of the <code>DATA</code> object.</p>
 <p><strong>Syntax</strong></p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-6-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-6-1">1</a></span>
 <span class="normal"><a href="#__codelineno-6-2">2</a></span>
 <span class="normal"><a href="#__codelineno-6-3">3</a></span>
 <span class="normal"><a href="#__codelineno-6-4">4</a></span>
 <span class="normal"><a href="#__codelineno-6-5">5</a></span>
 <span class="normal"><a href="#__codelineno-6-6">6</a></span>
-<span class="normal"><a href="#__codelineno-6-7">7</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1"></a><span class="n">DATA_EVENT</span><span class="p">[</span><span class="mi">0</span><span class="o">:</span><span class="n">LocalPort</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span>
+<span class="normal"><a href="#__codelineno-6-7">7</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1"></a><span class="k">DATA_EVENT</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="n">LocalPort</span><span class="p">:</span><span class="mi">0</span><span class="p">]</span>
 </span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2"></a><span class="p">{</span>
-</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3"></a><span class="w">    </span><span class="nl">STRING</span><span class="p">:</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3"></a><span class="w">    </span><span class="k">STRING</span><span class="p">:</span>
 </span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4"></a><span class="w">    </span><span class="p">{</span>
 </span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5"></a><span class="w">        </span><span class="c1">// process incoming string (Data.Text)</span>
 </span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6"></a><span class="w">    </span><span class="p">}</span>
@@ -22257,7 +22257,7 @@ The protocol in this case must be TCP.</p>
 </ul>
 <h2 id="sending-data">Sending Data</h2>
 <p>To send data to the client, use the <a href="../../NetLinx-Keywords/Send-Keywords/SEND_STRING/">SEND_STRING</a> command.</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-7-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1"></a><span class="n">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="o">:</span><span class="n">LocalPort</span><span class="o">:</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="err">&#39;</span><span class="o">&lt;</span><span class="n">string</span><span class="o">&gt;</span><span class="err">&#39;</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-7-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1"></a><span class="k">SEND_STRING</span><span class="w"> </span><span class="mi">0</span><span class="p">:</span><span class="n">LocalPort</span><span class="p">:</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;&lt;string&gt;&#39;</span>
 </span></code></pre></div></td></tr></table></div>
 <p>The device specification (<code>0:LocalPort:0</code>) is interpreted as follows:</p>
 <ul>

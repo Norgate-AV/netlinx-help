@@ -21986,7 +21986,7 @@
 <p>This function decodes Unicode string from a character string using one of 4
 formats.</p>
 <p>Syntax:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>WIDECHAR[ ] WC_DECODE(CHAR cData[], INTEGER Format, LONG Start)
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kt">WIDECHAR</span><span class="p">[</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="nf">WC_DECODE</span><span class="p">(</span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">cData</span><span class="p">[],</span><span class="w"> </span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">Format</span><span class="p">,</span><span class="w"> </span><span class="kt">LONG</span><span class="w"> </span><span class="nv">Start</span><span class="p">)</span>
 </span></code></pre></div>
 <p>Parameters:</p>
 <ul>
@@ -22012,7 +22012,7 @@ WC_FORMAT_TP is defined as a value of 4 for specifying this format.</p>
 <p>Result:</p>
 <p>A WIDECHAR array containing the Unicode data.</p>
 <p>Example:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>wcMyString = WC_DECODE(cData, WC_FORMAT_UNICODE,1)
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">wcMyString</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">WC_DECODE</span><span class="p">(</span><span class="n">cData</span><span class="p">,</span><span class="w"> </span><span class="n">WC_FORMAT_UNICODE</span><span class="p">,</span><span class="mi">1</span><span class="p">)</span>
 </span></code></pre></div>
 <p>See Also</p>
 <ul>

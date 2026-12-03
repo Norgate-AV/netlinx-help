@@ -21995,18 +21995,18 @@ the effect of operating on each physical level.</p>
 device) cannot be taken off-line or be removed from the system.</p>
 <p>The example below combines the levels [DEVICE1, LEVEL1] and [DEVICE2,
 LEVEL2].</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
 <span class="normal"><a href="#__codelineno-0-2">2</a></span>
-<span class="normal"><a href="#__codelineno-0-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">DEFINE_CONNECT_LEVEL</span>
+<span class="normal"><a href="#__codelineno-0-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="kn">DEFINE_CONNECT_LEVEL</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2"></a>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="p">(</span><span class="n">VDevice</span><span class="p">,</span><span class="w"> </span><span class="n">LEVEL1</span><span class="p">,</span><span class="w"> </span><span class="n">DEVICE1</span><span class="p">,</span><span class="w"> </span><span class="n">LEVEL1</span><span class="p">,</span><span class="w"> </span><span class="n">DEVICE2</span><span class="p">,</span><span class="w"> </span><span class="n">LEVEL1</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <p>The second example combines all levels in the device-level array. Changes to any
 level listed in the connection will automatically be reflected in the other
 levels so that all level values are the same.</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
 <span class="normal"><a href="#__codelineno-1-2">2</a></span>
-<span class="normal"><a href="#__codelineno-1-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">DEFINE_CONNECT_LEVEL</span>
+<span class="normal"><a href="#__codelineno-1-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="kn">DEFINE_CONNECT_LEVEL</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="p">(</span><span class="n">VDevLev</span><span class="p">,</span><span class="w"> </span><span class="n">MyDL</span><span class="p">[</span><span class="w"> </span><span class="p">])</span>
 </span></code></pre></div></td></tr></table></div>

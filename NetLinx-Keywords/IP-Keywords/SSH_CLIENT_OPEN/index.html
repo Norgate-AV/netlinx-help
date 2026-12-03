@@ -21975,7 +21975,7 @@
 <h1 id="ssh_client_open">SSH_CLIENT_OPEN</h1>
 <p>This function opens a port for SSH communication with a server.</p>
 <p>Syntax:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>slong SSH_CLIENT_OPEN(INTEGER LocalPort, CHAR ServerAddress[], INTEGER remotePort, CHAR username[], char password[], char privateKeyPathname[], char privateKeyPassphrase[])
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kt">slong</span><span class="w"> </span><span class="nv">SSH_CLIENT_OPEN</span><span class="p">(</span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">LocalPort</span><span class="p">,</span><span class="w"> </span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">ServerAddress</span><span class="p">[],</span><span class="w"> </span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">remotePort</span><span class="p">,</span><span class="w"> </span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">username</span><span class="p">[],</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="nv">password</span><span class="p">[],</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="nv">privateKeyPathname</span><span class="p">[],</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="nv">privateKeyPassphrase</span><span class="p">[])</span>
 </span></code></pre></div>
 <p>Parameters:</p>
 <ul>
@@ -22038,7 +22038,7 @@ may be returned from the call:</p>
 </li>
 </ul>
 <p>Example:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>SSH_CLIENT_OPEN(5000, &#39;192.168.0.1&#39;, 22, &#39;user1&#39;, &#39;password&#39;, &#39;/certs/id_rsa&#39;, &#39;&#39;)
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nf">SSH_CLIENT_OPEN</span><span class="p">(</span><span class="mi">5000</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;192.168.0.1&#39;</span><span class="p">,</span><span class="w"> </span><span class="mi">22</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;user1&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;password&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;/certs/id_rsa&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;&#39;</span><span class="p">)</span>
 </span></code></pre></div>
 
 

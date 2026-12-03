@@ -21976,7 +21976,7 @@
 <p>This function adds a URL entry to the specified device. The function requires a
 pre-initialized URL_STRUCT  that will be sent to the specified device.</p>
 <p>Syntax:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>ADD_URL_ENTRY (DEV Device, URL_STRUCT URL)
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">ADD_URL_ENTRY</span><span class="w"> </span><span class="p">(</span><span class="kt">DEV</span><span class="w"> </span><span class="nv">Device</span><span class="p">,</span><span class="w"> </span><span class="n">URL_STRUCT</span><span class="w"> </span><span class="n">URL</span><span class="p">)</span>
 </span></code></pre></div>
 <p>Parameters:</p>
 <ul>
@@ -21989,7 +21989,7 @@ number of remote master&gt;.</p>
 <li>URL: URL_STRUCT that will be programmed into the device.</li>
 </ul>
 <p>The URL_STRUCT is predefined as follows:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
 <span class="normal"><a href="#__codelineno-1-4"> 4</a></span>
@@ -22003,25 +22003,25 @@ number of remote master&gt;.</p>
 <span class="normal"><a href="#__codelineno-1-12">12</a></span>
 <span class="normal"><a href="#__codelineno-1-13">13</a></span>
 <span class="normal"><a href="#__codelineno-1-14">14</a></span>
-<span class="normal"><a href="#__codelineno-1-15">15</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">STRUCTURE</span><span class="w"> </span><span class="n">URL_STRUCT</span>
+<span class="normal"><a href="#__codelineno-1-15">15</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="kd">STRUCTURE</span><span class="w"> </span><span class="nc">URL_STRUCT</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="p">{</span>
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="w">  </span><span class="n">CHAR</span><span class="w">     </span><span class="n">Flags</span><span class="p">;</span><span class="w">           </span><span class="c1">// Connection Type (normally 1)</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="w">  </span><span class="kt">CHAR</span><span class="w">     </span><span class="nv">Flags</span><span class="p">;</span><span class="w">           </span><span class="c1">// Connection Type (normally 1)</span>
 </span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6"></a>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7"></a><span class="w">  </span><span class="n">INTEGER</span><span class="w">  </span><span class="n">Port</span><span class="p">;</span><span class="w">            </span><span class="c1">// TCP port (normally 1319)</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7"></a><span class="w">  </span><span class="kt">INTEGER</span><span class="w">  </span><span class="nv">Port</span><span class="p">;</span><span class="w">            </span><span class="c1">// TCP port (normally 1319)</span>
 </span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8"></a>
-</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9"></a><span class="w">  </span><span class="n">CHAR</span><span class="w">     </span><span class="n">URL</span><span class="p">[</span><span class="mi">128</span><span class="p">];</span><span class="w">        </span><span class="c1">// string: URL or IP address</span>
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9"></a><span class="w">  </span><span class="kt">CHAR</span><span class="w">     </span><span class="nv">URL</span><span class="p">[</span><span class="mi">128</span><span class="p">];</span><span class="w">        </span><span class="c1">// string: URL or IP address</span>
 </span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10"></a>
-</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11"></a><span class="w">  </span><span class="n">CHAR</span><span class="w">     </span><span class="n">User</span><span class="p">[</span><span class="mi">20</span><span class="p">];</span><span class="w">        </span><span class="c1">// optional account info for ICSPS</span>
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11"></a><span class="w">  </span><span class="kt">CHAR</span><span class="w">     </span><span class="nv">User</span><span class="p">[</span><span class="mi">20</span><span class="p">];</span><span class="w">        </span><span class="c1">// optional account info for ICSPS</span>
 </span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12"></a>
-</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13"></a><span class="w">  </span><span class="n">CHAR</span><span class="w">     </span><span class="n">Password</span><span class="p">[</span><span class="mi">20</span><span class="p">];</span><span class="w">    </span><span class="c1">// optional account info for ICSPS</span>
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13"></a><span class="w">  </span><span class="kt">CHAR</span><span class="w">     </span><span class="nv">Password</span><span class="p">[</span><span class="mi">20</span><span class="p">];</span><span class="w">    </span><span class="c1">// optional account info for ICSPS</span>
 </span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14"></a>
 </span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <p>The following definitions exist for the Flags member of the URL_STRUCT
 structure.</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-2-3"> 3</a></span>
 <span class="normal"><a href="#__codelineno-2-4"> 4</a></span>
@@ -22035,21 +22035,21 @@ structure.</p>
 <span class="normal"><a href="#__codelineno-2-12">12</a></span>
 <span class="normal"><a href="#__codelineno-2-13">13</a></span>
 <span class="normal"><a href="#__codelineno-2-14">14</a></span>
-<span class="normal"><a href="#__codelineno-2-15">15</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="n">CONSTANT</span><span class="w"> </span><span class="n">CHAR</span><span class="w"> </span><span class="n">URL_Flg_TCP</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="c1">// TCP connection</span>
+<span class="normal"><a href="#__codelineno-2-15">15</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="kd">CONSTANT</span><span class="w"> </span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">URL_Flg_TCP</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="c1">// TCP connection</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2"></a>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="n">CONSTANT</span><span class="w"> </span><span class="n">CHAR</span><span class="w"> </span><span class="n">URL_Flg_Stat_PrgNetLinx</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">$20</span><span class="w"> </span><span class="c1">// URL set by</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="kd">CONSTANT</span><span class="w"> </span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">URL_Flg_Stat_PrgNetLinx</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">$20</span><span class="w"> </span><span class="c1">// URL set by</span>
 </span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4"></a>
 </span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5"></a><span class="w">                                            </span><span class="c1">// NetLinx ADD_URL_ENTRY</span>
 </span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6"></a>
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="n">CONSTANT</span><span class="w"> </span><span class="n">CHAR</span><span class="w"> </span><span class="n">URL_Flg_Stat_Mask</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">$C0</span><span class="w">       </span><span class="c1">// status mask</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="kd">CONSTANT</span><span class="w"> </span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">URL_Flg_Stat_Mask</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">$C0</span><span class="w">       </span><span class="c1">// status mask</span>
 </span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8"></a>
-</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9"></a><span class="n">CONSTANT</span><span class="w"> </span><span class="n">CHAR</span><span class="w"> </span><span class="n">URL_Flg_Stat_Lookup</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">$00</span><span class="w">     </span><span class="c1">// Looking up IP</span>
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9"></a><span class="kd">CONSTANT</span><span class="w"> </span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">URL_Flg_Stat_Lookup</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">$00</span><span class="w">     </span><span class="c1">// Looking up IP</span>
 </span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10"></a>
-</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11"></a><span class="n">CONSTANT</span><span class="w"> </span><span class="n">CHAR</span><span class="w"> </span><span class="n">URL_Flg_Stat_Connecting</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">$40</span><span class="w"> </span><span class="c1">// connecting</span>
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11"></a><span class="kd">CONSTANT</span><span class="w"> </span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">URL_Flg_Stat_Connecting</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">$40</span><span class="w"> </span><span class="c1">// connecting</span>
 </span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12"></a>
-</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13"></a><span class="n">CONSTANT</span><span class="w"> </span><span class="n">CHAR</span><span class="w"> </span><span class="n">URL_Flg_Stat_Waiting</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="n">$80</span><span class="w">   </span><span class="c1">// waiting</span>
+</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13"></a><span class="kd">CONSTANT</span><span class="w"> </span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">URL_Flg_Stat_Waiting</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mh">$80</span><span class="w">   </span><span class="c1">// waiting</span>
 </span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14"></a>
-</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15"></a><span class="n">CONSTANT</span><span class="w"> </span><span class="n">CHAR</span><span class="w"> </span><span class="n">URL_Flg_Stat_Connected</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">$C0</span><span class="w">  </span><span class="c1">// connected</span>
+</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15"></a><span class="kd">CONSTANT</span><span class="w"> </span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">URL_Flg_Stat_Connected</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">$C0</span><span class="w">  </span><span class="c1">// connected</span>
 </span></code></pre></div></td></tr></table></div>
 <p>The Flags member is a bit field that is used for several different purposes.
  Each bit is defined in the table below:</p>

@@ -22130,7 +22130,7 @@
 <h1 id="file_write_line">FILE_WRITE_LINE</h1>
 <p>Writes a line of data to the specified file.</p>
 <h2 id="syntax">Syntax</h2>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">SLONG</span><span class="w"> </span><span class="n">FILE_WRITE_LINE</span><span class="w"> </span><span class="p">(</span><span class="n">LONG</span><span class="w"> </span><span class="n">HFile</span><span class="p">,</span><span class="w"> </span><span class="n">CHAR</span><span class="w"> </span><span class="n">Line</span><span class="p">[],</span><span class="w"> </span><span class="n">LONG</span><span class="w"> </span><span class="n">LineLen</span><span class="p">)</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="kt">SLONG</span><span class="w"> </span><span class="nv">FILE_WRITE_LINE</span><span class="w"> </span><span class="p">(</span><span class="kt">LONG</span><span class="w"> </span><span class="nv">HFile</span><span class="p">,</span><span class="w"> </span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">Line</span><span class="p">[],</span><span class="w"> </span><span class="kt">LONG</span><span class="w"> </span><span class="nv">LineLen</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <blockquote>
 <p>Note: The <a href="../../LONG/">LONG</a> command cannot pass negative numbers, so if you have errors these will
@@ -22152,9 +22152,9 @@ numbers.</p>
 <li><code>-11</code> = disk full</li>
 </ul>
 <h2 id="example">Example</h2>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
-<span class="normal"><a href="#__codelineno-1-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">CHAR</span><span class="w"> </span><span class="n">Line</span><span class="p">[</span><span class="mi">80</span><span class="p">]</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="n">Result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">FILE_WRITE_LINE</span><span class="w"> </span><span class="p">(</span><span class="n">HFile</span><span class="p">,</span><span class="w"> </span><span class="n">Line</span><span class="p">,</span><span class="w"> </span><span class="mi">80</span><span class="p">)</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<span class="normal"><a href="#__codelineno-1-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="kt">CHAR</span><span class="w"> </span><span class="nv">Line</span><span class="p">[</span><span class="mi">80</span><span class="p">]</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="n">Result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">FILE_WRITE_LINE</span><span class="w"> </span><span class="p">(</span><span class="n">HFile</span><span class="p">,</span><span class="w"> </span><span class="n">Line</span><span class="p">,</span><span class="w"> </span><span class="mi">80</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <blockquote>
 <p>Note: A <code>&lt;CR&gt;&lt;LF&gt;</code> character string is automatically appended to the end of the line.</p>

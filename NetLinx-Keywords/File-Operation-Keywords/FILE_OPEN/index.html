@@ -21974,7 +21974,7 @@
 
 <h1 id="file_open">FILE_OPEN</h1>
 <p>Opens a file for reading or writing. The syntax:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">SLONG</span><span class="w"> </span><span class="n">FILE_OPEN</span><span class="w"> </span><span class="p">(</span><span class="n">CHAR</span><span class="w"> </span><span class="n">FilePath</span><span class="p">[</span><span class="w"> </span><span class="p">],</span><span class="w"> </span><span class="n">LONG</span><span class="w"> </span><span class="n">IOFlag</span><span class="p">)</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="kt">SLONG</span><span class="w"> </span><span class="nv">FILE_OPEN</span><span class="w"> </span><span class="p">(</span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">FilePath</span><span class="p">[</span><span class="w"> </span><span class="p">],</span><span class="w"> </span><span class="kt">LONG</span><span class="w"> </span><span class="nv">IOFlag</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <p>Note: The <a href="../../LONG/">LONG</a> command cannot pass negative numbers, so if you have
 errors these will never be recognized. <a href="../../SLONG/">SLONG</a> must be assigned or
@@ -22033,13 +22033,13 @@ writing is completed) by calling FILE_CLOSE. If files are not closed, subsequent
 file open operations may fail due to the limited number of file handles
 available.</p>
 <p>Example:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
 <span class="normal"><a href="#__codelineno-1-2">2</a></span>
 <span class="normal"><a href="#__codelineno-1-3">3</a></span>
 <span class="normal"><a href="#__codelineno-1-4">4</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="c1">// Open MYFILE.TXT for reading</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="n">HFile</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">FILE_OPEN</span><span class="p">(</span><span class="err">&#39;</span><span class="n">MYFILE</span><span class="p">.</span><span class="n">TXT</span><span class="err">&#39;</span><span class="p">,</span><span class="w"> </span><span class="n">FILE_READ_ONLY</span><span class="p">)</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="n">HFile</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">FILE_OPEN</span><span class="p">(</span><span class="s1">&#39;MYFILE.TXT&#39;</span><span class="p">,</span><span class="w"> </span><span class="n">FILE_READ_ONLY</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <p>See Also</p>
 <ul>

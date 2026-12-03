@@ -21979,7 +21979,7 @@ of NetLinx Masters.</p>
 purpose of providing system specific capability or limiting the functionality of
 a NetLinx program to operate on a specific master.</p>
 <p>Syntax:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>CHAR[6] GET_UNIQUE_ID ( )
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kt">CHAR</span><span class="p">[</span><span class="mi">6</span><span class="p">]</span><span class="w"> </span><span class="nf">GET_UNIQUE_ID</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="p">)</span>
 </span></code></pre></div>
 <p>Parameters:</p>
 <ul>
@@ -21988,7 +21988,7 @@ a NetLinx program to operate on a specific master.</p>
 <p>Result:</p>
 <p>A 48-bit constant returned as a 6-element character array.</p>
 <p>Example:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
 <span class="normal"><a href="#__codelineno-1-4"> 4</a></span>
@@ -21999,12 +21999,12 @@ a NetLinx program to operate on a specific master.</p>
 <span class="normal"><a href="#__codelineno-1-9"> 9</a></span>
 <span class="normal"><a href="#__codelineno-1-10">10</a></span>
 <span class="normal"><a href="#__codelineno-1-11">11</a></span>
-<span class="normal"><a href="#__codelineno-1-12">12</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">SYSID</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">GET_UNIQUE_ID</span><span class="p">()</span>
+<span class="normal"><a href="#__codelineno-1-12">12</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">SYSID</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">GET_UNIQUE_ID</span><span class="p">()</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="w">              </span><span class="c1">// get the master’s h/w ID</span>
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a>
 </span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5"></a>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6"></a><span class="n">Iffyness</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;$00,$01,$09,$73,$25,$01&quot;</span><span class="p">)</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6"></a><span class="n">Iffyness</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;</span><span class="mh">$00</span><span class="p">,</span><span class="mh">$01</span><span class="p">,</span><span class="mh">$09</span><span class="p">,</span><span class="mh">$73</span><span class="p">,</span><span class="mh">$25</span><span class="p">,</span><span class="mh">$01</span><span class="s2">&quot;</span><span class="p">)</span>
 </span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7"></a>
 </span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8"></a><span class="p">{</span>
 </span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9"></a>

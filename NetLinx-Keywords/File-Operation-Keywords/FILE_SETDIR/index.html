@@ -21975,7 +21975,7 @@
 <h1 id="file_setdir">FILE_SETDIR</h1>
 <p>Sets the current working directory to the specified path.</p>
 <p>Syntax:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>SLONG FILE_SETDIR (CHAR DirPath[ ])
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kt">SLONG</span><span class="w"> </span><span class="nv">FILE_SETDIR</span><span class="w"> </span><span class="p">(</span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">DirPath</span><span class="p">[</span><span class="w"> </span><span class="p">])</span>
 </span></code></pre></div>
 <p>Note: The <a href="../../LONG/">LONG</a> command cannot pass negative numbers, so if you have
 errors these will never be recognized. <a href="../../SLONG/">SLONG</a> must be assigned or
@@ -21997,7 +21997,7 @@ errors will be typecast to positive numbers.</p>
 </li>
 </ul>
 <p>Example:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Result = FILE_SETDIR (&#39;\CDLIST\TEMP\\)
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">Result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">FILE_SETDIR</span><span class="w"> </span><span class="p">(</span><span class="s1">&#39;\CDLIST\TEMP\\)</span>
 </span></code></pre></div>
 <p>See Also</p>
 <ul>

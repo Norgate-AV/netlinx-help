@@ -21975,7 +21975,7 @@
 <h1 id="wc_file_open">WC_FILE_OPEN</h1>
 <p>This function opens a file for reading or writing.</p>
 <p>Syntax:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>SLONG FILE_OPEN (CHAR FilePath[ ], LONG IOFlag, LONG Format)
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kt">SLONG</span><span class="w"> </span><span class="nv">FILE_OPEN</span><span class="w"> </span><span class="p">(</span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">FilePath</span><span class="p">[</span><span class="w"> </span><span class="p">],</span><span class="w"> </span><span class="kt">LONG</span><span class="w"> </span><span class="nv">IOFlag</span><span class="p">,</span><span class="w"> </span><span class="kt">LONG</span><span class="w"> </span><span class="nv">Format</span><span class="p">)</span>
 </span></code></pre></div>
 <p>Parameters:</p>
 <ul>
@@ -22039,7 +22039,7 @@ writing is completed, by calling WC_FILE_CLOSE. If files are not closed,
 subsequent file open operations may fail due to the limited number of file
 handles available.</p>
 <p>Example:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
 <span class="normal"><a href="#__codelineno-1-4"> 4</a></span>
@@ -22051,11 +22051,11 @@ handles available.</p>
 <span class="normal"><a href="#__codelineno-1-10">10</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="c1">// Open MYFILE.TXT for reading</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="n">INTEGER</span><span class="w"> </span><span class="n">nFormat</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">nFormat</span>
 </span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5"></a>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6"></a><span class="n">SLONG</span><span class="w"> </span><span class="n">HFile</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6"></a><span class="kt">SLONG</span><span class="w"> </span><span class="nv">HFile</span>
 </span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7"></a>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8"></a><span class="n">HFile</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">WC_FILE_OPEN</span><span class="p">(</span><span class="err">&#39;</span><span class="n">MYFILE</span><span class="p">.</span><span class="n">TXT</span><span class="err">&#39;</span><span class="p">,</span><span class="w"> </span><span class="n">FILE_READ_ONLY</span><span class="p">,</span><span class="n">nFormat</span><span class="p">)</span>
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8"></a><span class="n">HFile</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">WC_FILE_OPEN</span><span class="p">(</span><span class="s1">&#39;MYFILE.TXT&#39;</span><span class="p">,</span><span class="w"> </span><span class="n">FILE_READ_ONLY</span><span class="p">,</span><span class="n">nFormat</span><span class="p">)</span>
 </span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9"></a>
 </span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10"></a><span class="c1">// nFormat will be set to detected file type</span>
 </span></code></pre></div></td></tr></table></div>

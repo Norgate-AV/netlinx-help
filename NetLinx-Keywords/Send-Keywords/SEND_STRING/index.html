@@ -21985,14 +21985,14 @@
 <h1 id="send_string">SEND_STRING</h1>
 <p>This keyword sends a string to a NetLinx device/port.</p>
 <p>Syntax:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>SEND_STRING DEV, &#39;&lt;string&gt;&#39;
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">SEND_STRING</span><span class="w"> </span><span class="kt">DEV</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;&lt;string&gt;&#39;</span>
 </span></code></pre></div>
 <p>-or-</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">SEND_STRING</span><span class="w"> </span><span class="n">DEV</span><span class="p">[</span><span class="w"> </span><span class="p">],</span><span class="w"> </span><span class="err">&#39;</span><span class="o">&lt;</span><span class="n">string</span><span class="o">&gt;</span><span class="err">&#39;</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="k">SEND_STRING</span><span class="w"> </span><span class="kt">DEV</span><span class="p">[</span><span class="w"> </span><span class="p">],</span><span class="w"> </span><span class="s1">&#39;&lt;string&gt;&#39;</span>
 </span></code></pre></div></td></tr></table></div>
 <p>When sending to an IP socket, you may receive the following error (via
 <a href="../../ONERROR/">ONERROR</a> event):</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="mi">17</span><span class="w"> </span><span class="n">Local</span><span class="w"> </span><span class="n">Port</span><span class="w"> </span><span class="n">Not</span><span class="w"> </span><span class="n">Open</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="mi">17</span><span class="w"> </span><span class="n">Local</span><span class="w"> </span><span class="n">Port</span><span class="w"> </span><span class="ow">Not</span><span class="w"> </span><span class="n">Open</span>
 </span></code></pre></div></td></tr></table></div>
 <p>This error means you are trying to send a string to a local port on which
 <a href="../../IP-Keywords/IP_CLIENT_OPEN/">IP_CLIENT_OPEN</a> or <a href="../../IP-Keywords/IP_SERVER_OPEN/">IP_SERVER_OPEN</a> has

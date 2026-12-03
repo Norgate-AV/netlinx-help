@@ -22039,7 +22039,7 @@ following subroutines, functions, conditionals, loops, waits, and so on.</p>
 executable statement. To provide compatibility with the Axcess language, local variables may be
 declared right before the opening brace for <a href="../../../NetLinx-Keywords/Define-Keywords/DEFINE_CALL/">DEFINE_CALL</a> declarations only. For
 example, both formats shown below are legal in the NetLinx language:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
 <span class="normal"><a href="#__codelineno-0-4"> 4</a></span>
@@ -22049,16 +22049,16 @@ example, both formats shown below are legal in the NetLinx language:</p>
 <span class="normal"><a href="#__codelineno-0-8"> 8</a></span>
 <span class="normal"><a href="#__codelineno-0-9"> 9</a></span>
 <span class="normal"><a href="#__codelineno-0-10">10</a></span>
-<span class="normal"><a href="#__codelineno-0-11">11</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">DEFINE_CALL</span><span class="w"> </span><span class="err">&#39;</span><span class="n">My</span><span class="w"> </span><span class="n">Subroutine</span><span class="err">&#39;</span><span class="w"> </span><span class="p">(</span><span class="n">INTEGER</span><span class="w"> </span><span class="n">INT1</span><span class="p">)</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="n">LOCAL_VAR</span><span class="w"> </span><span class="n">INTEGER</span><span class="w"> </span><span class="n">INT2</span>
+<span class="normal"><a href="#__codelineno-0-11">11</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="kn">DEFINE_CALL</span><span class="w"> </span><span class="s1">&#39;My Subroutine&#39;</span><span class="w"> </span><span class="p">(</span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">INT1</span><span class="p">)</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="kd">LOCAL_VAR</span><span class="w"> </span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">INT2</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="p">{</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="w">    </span><span class="p">(</span><span class="o">*</span><span class="w"> </span><span class="n">body</span><span class="w"> </span><span class="n">of</span><span class="w"> </span><span class="n">subroutine</span><span class="w"> </span><span class="o">*</span><span class="p">)</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="w">    </span><span class="cm">(* body of subroutine *)</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="p">}</span>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6"></a>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7"></a><span class="n">DEFINE_CALL</span><span class="w"> </span><span class="err">&#39;</span><span class="n">My</span><span class="w"> </span><span class="n">Subroutine</span><span class="err">&#39;</span><span class="w"> </span><span class="p">(</span><span class="n">INTEGER</span><span class="w"> </span><span class="n">INT1</span><span class="p">)</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7"></a><span class="kn">DEFINE_CALL</span><span class="w"> </span><span class="s1">&#39;My Subroutine&#39;</span><span class="w"> </span><span class="p">(</span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">INT1</span><span class="p">)</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8"></a><span class="p">{</span>
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9"></a><span class="w">    </span><span class="n">LOCAL_VAR</span><span class="w"> </span><span class="n">INTEGER</span><span class="w"> </span><span class="n">INT2</span>
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10"></a><span class="w">    </span><span class="p">(</span><span class="o">*</span><span class="w"> </span><span class="n">body</span><span class="w"> </span><span class="n">of</span><span class="w"> </span><span class="n">subroutine</span><span class="w"> </span><span class="o">*</span><span class="p">)</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9"></a><span class="w">    </span><span class="kd">LOCAL_VAR</span><span class="w"> </span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">INT2</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10"></a><span class="w">    </span><span class="cm">(* body of subroutine *)</span>
 </span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <p>The scope of a local variable is restricted to the statement block in which it is declared. A local
@@ -22074,37 +22074,37 @@ variable is either static or non-static, depending on whether it is declared as
     <a href="../../../NetLinx-Keywords/STACK_VAR/">STACK_VAR</a> is assumed (default).</li>
 </ul>
 <p><em>Example:</em></p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
 <span class="normal"><a href="#__codelineno-1-2">2</a></span>
 <span class="normal"><a href="#__codelineno-1-3">3</a></span>
 <span class="normal"><a href="#__codelineno-1-4">4</a></span>
 <span class="normal"><a href="#__codelineno-1-5">5</a></span>
-<span class="normal"><a href="#__codelineno-1-6">6</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">IF</span><span class="w"> </span><span class="p">(</span><span class="n">X</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">10</span><span class="p">)</span>
+<span class="normal"><a href="#__codelineno-1-6">6</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="k">IF</span><span class="w"> </span><span class="p">(</span><span class="n">X</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">10</span><span class="p">)</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="p">{</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="w">    </span><span class="n">LOCAL_VAR</span><span class="w"> </span><span class="n">INTEGER</span><span class="w"> </span><span class="n">INT2</span><span class="w">  </span><span class="c1">// static (permanent)</span>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="w">    </span><span class="n">STACK_VAR</span><span class="w"> </span><span class="n">CHAR</span><span class="w"> </span><span class="n">ARRAY1</span><span class="p">[</span><span class="mi">10</span><span class="p">]</span><span class="w"> </span><span class="c1">// non-static (temporary)</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="w">    </span><span class="p">(</span><span class="o">*</span><span class="w"> </span><span class="n">statements</span><span class="w"> </span><span class="o">*</span><span class="p">)</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="w">    </span><span class="kd">LOCAL_VAR</span><span class="w"> </span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">INT2</span><span class="w">  </span><span class="c1">// static (permanent)</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="w">    </span><span class="kd">STACK_VAR</span><span class="w"> </span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">ARRAY1</span><span class="p">[</span><span class="mi">10</span><span class="p">]</span><span class="w"> </span><span class="c1">// non-static (temporary)</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="w">    </span><span class="cm">(* statements *)</span>
 </span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <p><a href="../../../NetLinx-Keywords/LOCAL_VAR/">LOCAL_VAR</a> and <a href="../../../NetLinx-Keywords/STACK_VAR/">STACK_VAR</a> can be used interchangeably in any statement
 block except for waits. Only <a href="../../../NetLinx-Keywords/LOCAL_VAR/">LOCAL_VAR</a> variables may be declared inside a wait
 block.</p>
 <p><em>Example:</em></p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span>
 <span class="normal"><a href="#__codelineno-2-2">2</a></span>
 <span class="normal"><a href="#__codelineno-2-3">3</a></span>
 <span class="normal"><a href="#__codelineno-2-4">4</a></span>
-<span class="normal"><a href="#__codelineno-2-5">5</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="n">WAIT</span><span class="w"> </span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="err">&#39;</span><span class="n">My</span><span class="w"> </span><span class="n">Wait</span><span class="w"> </span><span class="n">Name</span><span class="err">&#39;</span>
+<span class="normal"><a href="#__codelineno-2-5">5</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="k">WAIT</span><span class="w"> </span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;My Wait Name&#39;</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="p">{</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="w">    </span><span class="n">LOCAL_VAR</span><span class="w"> </span><span class="n">CHAR</span><span class="w"> </span><span class="n">TempBuf</span><span class="p">[</span><span class="mi">80</span><span class="p">]</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="w">    </span><span class="p">(</span><span class="o">*</span><span class="w"> </span><span class="n">statements</span><span class="w"> </span><span class="o">*</span><span class="p">)</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="w">    </span><span class="kd">LOCAL_VAR</span><span class="w"> </span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">TempBuf</span><span class="p">[</span><span class="mi">80</span><span class="p">]</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="w">    </span><span class="cm">(* statements *)</span>
 </span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <p>A name assigned to a local variable must be unique within the statement block in which it is
 declared and any statement block enclosing that block. Therefore, non-nested statement blocks can
 define the same local variable name without conflict.</p>
 <p><em>Example:</em></p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-3-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-3-3"> 3</a></span>
 <span class="normal"><a href="#__codelineno-3-4"> 4</a></span>
@@ -22130,13 +22130,13 @@ define the same local variable name without conflict.</p>
 <span class="normal"><a href="#__codelineno-3-24">24</a></span>
 <span class="normal"><a href="#__codelineno-3-25">25</a></span>
 <span class="normal"><a href="#__codelineno-3-26">26</a></span>
-<span class="normal"><a href="#__codelineno-3-27">27</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1"></a><span class="n">DEFINE_FUNCTION</span><span class="w"> </span><span class="n">integer</span><span class="w"> </span><span class="n">MyFunc</span><span class="p">(</span><span class="n">INTEGER</span><span class="w"> </span><span class="n">nFlag</span><span class="p">)</span>
+<span class="normal"><a href="#__codelineno-3-27">27</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1"></a><span class="kn">DEFINE_FUNCTION</span><span class="w"> </span><span class="kt">integer</span><span class="w"> </span><span class="nf">MyFunc</span><span class="p">(</span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">nFlag</span><span class="p">)</span>
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2"></a><span class="p">{</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3"></a><span class="w">    </span><span class="n">LOCAL_VAR</span><span class="w"> </span><span class="n">INTEGER</span><span class="w"> </span><span class="n">n</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3"></a><span class="w">    </span><span class="kd">LOCAL_VAR</span><span class="w"> </span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">n</span>
 </span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4"></a>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5"></a><span class="w">    </span><span class="n">IF</span><span class="w"> </span><span class="p">(</span><span class="n">nFlag</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5"></a><span class="w">    </span><span class="k">IF</span><span class="w"> </span><span class="p">(</span><span class="n">nFlag</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
 </span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6"></a><span class="w">    </span><span class="p">{</span>
-</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7"></a><span class="w">        </span><span class="n">LOCAL_VAR</span><span class="w"> </span><span class="n">INTEGER</span><span class="w"> </span><span class="n">n</span><span class="w">  </span><span class="c1">// illegal declaration</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7"></a><span class="w">        </span><span class="kd">LOCAL_VAR</span><span class="w"> </span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">n</span><span class="w">  </span><span class="c1">// illegal declaration</span>
 </span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8"></a><span class="w">        </span><span class="p">.</span>
 </span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9"></a><span class="w">        </span><span class="p">.</span>
 </span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10"></a><span class="w">    </span><span class="p">}</span>
@@ -22144,29 +22144,29 @@ define the same local variable name without conflict.</p>
 </span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12"></a><span class="w">    </span><span class="p">.</span>
 </span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13"></a><span class="p">}</span>
 </span><span id="__span-3-14"><a id="__codelineno-3-14" name="__codelineno-3-14"></a>
-</span><span id="__span-3-15"><a id="__codelineno-3-15" name="__codelineno-3-15"></a><span class="n">DEFINE_FUNCTION</span><span class="w"> </span><span class="n">integer</span><span class="w"> </span><span class="n">MyFunc</span><span class="p">(</span><span class="n">INTEGER</span><span class="w"> </span><span class="n">nFlag</span><span class="p">)</span>
+</span><span id="__span-3-15"><a id="__codelineno-3-15" name="__codelineno-3-15"></a><span class="kn">DEFINE_FUNCTION</span><span class="w"> </span><span class="kt">integer</span><span class="w"> </span><span class="nf">MyFunc</span><span class="p">(</span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">nFlag</span><span class="p">)</span>
 </span><span id="__span-3-16"><a id="__codelineno-3-16" name="__codelineno-3-16"></a><span class="p">{</span>
-</span><span id="__span-3-17"><a id="__codelineno-3-17" name="__codelineno-3-17"></a><span class="w">    </span><span class="n">IF</span><span class="w"> </span><span class="p">(</span><span class="n">nFlag</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
+</span><span id="__span-3-17"><a id="__codelineno-3-17" name="__codelineno-3-17"></a><span class="w">    </span><span class="k">IF</span><span class="w"> </span><span class="p">(</span><span class="n">nFlag</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
 </span><span id="__span-3-18"><a id="__codelineno-3-18" name="__codelineno-3-18"></a><span class="w">    </span><span class="p">{</span>
-</span><span id="__span-3-19"><a id="__codelineno-3-19" name="__codelineno-3-19"></a><span class="w">        </span><span class="n">LOCAL_VAR</span><span class="w"> </span><span class="n">INTEGER</span><span class="w"> </span><span class="n">n</span>
+</span><span id="__span-3-19"><a id="__codelineno-3-19" name="__codelineno-3-19"></a><span class="w">        </span><span class="kd">LOCAL_VAR</span><span class="w"> </span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">n</span>
 </span><span id="__span-3-20"><a id="__codelineno-3-20" name="__codelineno-3-20"></a><span class="w">        </span><span class="p">.</span>
 </span><span id="__span-3-21"><a id="__codelineno-3-21" name="__codelineno-3-21"></a><span class="w">        </span><span class="p">.</span>
 </span><span id="__span-3-22"><a id="__codelineno-3-22" name="__codelineno-3-22"></a><span class="w">    </span><span class="p">}</span>
 </span><span id="__span-3-23"><a id="__codelineno-3-23" name="__codelineno-3-23"></a><span class="w">    </span><span class="k">else</span>
 </span><span id="__span-3-24"><a id="__codelineno-3-24" name="__codelineno-3-24"></a><span class="w">    </span><span class="p">{</span>
-</span><span id="__span-3-25"><a id="__codelineno-3-25" name="__codelineno-3-25"></a><span class="w">        </span><span class="n">LOCAL_VAR</span><span class="w"> </span><span class="n">INTEGER</span><span class="w"> </span><span class="n">n</span><span class="w">  </span><span class="c1">// legal declaration</span>
+</span><span id="__span-3-25"><a id="__codelineno-3-25" name="__codelineno-3-25"></a><span class="w">        </span><span class="kd">LOCAL_VAR</span><span class="w"> </span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">n</span><span class="w">  </span><span class="c1">// legal declaration</span>
 </span><span id="__span-3-26"><a id="__codelineno-3-26" name="__codelineno-3-26"></a><span class="w">    </span><span class="p">}</span>
 </span><span id="__span-3-27"><a id="__codelineno-3-27" name="__codelineno-3-27"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <p>If a local variable shares the same name as a global variable, the local variable always takes
 precedence.</p>
 <p>The general form of a <em>static</em> local variable declaration is:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1">1</a></span>
-<span class="normal"><a href="#__codelineno-4-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1"></a><span class="p">[</span><span class="n">LOCAL_VAR</span><span class="p">]</span><span class="w"> </span><span class="p">[</span><span class="n">VOLATILE</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">PERSISTENT</span><span class="p">]</span><span class="w"> </span><span class="p">[</span><span class="n">CONSTANT</span><span class="p">]</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1">1</a></span>
+<span class="normal"><a href="#__codelineno-4-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1"></a><span class="p">[</span><span class="kd">LOCAL_VAR</span><span class="p">]</span><span class="w"> </span><span class="p">[</span><span class="kd">VOLATILE</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="kd">PERSISTENT</span><span class="p">]</span><span class="w"> </span><span class="p">[</span><span class="kd">CONSTANT</span><span class="p">]</span>
 </span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2"></a><span class="p">[</span><span class="o">&lt;</span><span class="n">type</span><span class="o">&gt;</span><span class="p">]</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="p">[</span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="n">value</span><span class="o">&gt;</span><span class="p">]</span>
 </span></code></pre></div></td></tr></table></div>
 <p>The general form of the <em>non-static</em> local variable declaration is:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-5-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1"></a><span class="p">[</span><span class="n">STACK_VAR</span><span class="p">]</span><span class="w"> </span><span class="p">[</span><span class="o">&lt;</span><span class="n">type</span><span class="o">&gt;</span><span class="p">]</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="p">[</span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="n">value</span><span class="o">&gt;</span><span class="p">]</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-5-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1"></a><span class="p">[</span><span class="kd">STACK_VAR</span><span class="p">]</span><span class="w"> </span><span class="p">[</span><span class="o">&lt;</span><span class="n">type</span><span class="o">&gt;</span><span class="p">]</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="p">[</span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="n">value</span><span class="o">&gt;</span><span class="p">]</span>
 </span></code></pre></div></td></tr></table></div>
 <p>Since non-static local variables are allocated on the program stack (a block of memory reserved for
 allocation of temporary variables), the keywords <a href="../../../NetLinx-Keywords/VOLATILE/">VOLATILE</a>,

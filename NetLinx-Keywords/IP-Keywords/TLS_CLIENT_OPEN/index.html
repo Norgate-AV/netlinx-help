@@ -21975,7 +21975,7 @@
 <h1 id="tls_client_open">TLS_CLIENT_OPEN</h1>
 <p>Opens a port for TLS communication with a remote device.</p>
 <p>Syntax:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>integer TLS_CLIENT_OPEN(LocalPort, hostname, port, mode)
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kt">integer</span><span class="w"> </span><span class="nv">TLS_CLIENT_OPEN</span><span class="p">(</span><span class="n">LocalPort</span><span class="p">,</span><span class="w"> </span><span class="n">hostname</span><span class="p">,</span><span class="w"> </span><span class="n">port</span><span class="p">,</span><span class="w"> </span><span class="n">mode</span><span class="p">)</span>
 </span></code></pre></div>
 <p>Parameters:</p>
 <ul>
@@ -22002,7 +22002,7 @@
 <p>This function returns 0 is all parameters are accepted, or a positive value
 indicating the offending parameter if there is an error.</p>
 <p>Example:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>TLS_CLIENT_OPEN(5000, &#39;192.168.0.1&#39;, 443, 0)
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nf">TLS_CLIENT_OPEN</span><span class="p">(</span><span class="mi">5000</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;192.168.0.1&#39;</span><span class="p">,</span><span class="w"> </span><span class="mi">443</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
 </span></code></pre></div>
 
 

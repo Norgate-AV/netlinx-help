@@ -21928,14 +21928,14 @@ represented internally as a <a href="../../../NetLinx-Keywords/DEVLEV/">DEVLEV</
 <p>This structure combines the fields of a <a href="../../../NetLinx-Keywords/DEV/">DEV</a> structure representing the device with a field
 representing the level number.</p>
 <h2 id="syntax">Syntax</h2>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
 <span class="normal"><a href="#__codelineno-0-2">2</a></span>
 <span class="normal"><a href="#__codelineno-0-3">3</a></span>
 <span class="normal"><a href="#__codelineno-0-4">4</a></span>
-<span class="normal"><a href="#__codelineno-0-5">5</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">STRUCTURE</span><span class="w"> </span><span class="n">DEVLEV</span>
+<span class="normal"><a href="#__codelineno-0-5">5</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="kd">STRUCTURE</span><span class="w"> </span><span class="nc">DEVLEV</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="p">{</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="w">    </span><span class="n">DEV</span><span class="w"> </span><span class="n">Device</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="w">    </span><span class="n">INTEGER</span><span class="w"> </span><span class="n">Level</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="w">    </span><span class="kt">DEV</span><span class="w"> </span><span class="nv">Device</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="w">    </span><span class="kt">INTEGER</span><span class="w"> </span><span class="nv">Level</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="p">}</span>
 </span></code></pre></div></td></tr></table></div>
 <p>The first component of a device-level pair (DevN) represents the device number, port, and system and
@@ -21950,12 +21950,12 @@ constant.</p>
 <li>
 <p>Declare a <a href="../../../NetLinx-Keywords/DEVLEV/">DEVLEV</a> array whose maximum length is determined by the number of elements
     in the initialization array on the right-hand side.</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">DEVLEV</span><span class="w"> </span><span class="n">DLName</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{{</span><span class="n">Dev1</span><span class="p">,</span><span class="n">Level1</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="n">Dev2</span><span class="p">,</span><span class="n">Level2</span><span class="p">},</span><span class="w"> </span><span class="p">.}</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="kt">DEVLEV</span><span class="w"> </span><span class="nv">DLName</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{{</span><span class="n">Dev1</span><span class="p">,</span><span class="n">Level1</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="n">Dev2</span><span class="p">,</span><span class="n">Level2</span><span class="p">},</span><span class="w"> </span><span class="p">.}</span>
 </span></code></pre></div></td></tr></table></div>
 </li>
 <li>
 <p>Use <code>MAXLEN</code> to specify the maximum length of the array.</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="n">DEVLEV</span><span class="w"> </span><span class="n">DLName</span><span class="p">[</span><span class="n">MAXLEN</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{{</span><span class="n">Dev1</span><span class="p">,</span><span class="n">Level1</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="n">Dev2</span><span class="p">,</span><span class="n">Level2</span><span class="p">},</span><span class="w"> </span><span class="p">...}</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="kt">DEVLEV</span><span class="w"> </span><span class="nv">DLName</span><span class="p">[</span><span class="n">MAXLEN</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{{</span><span class="n">Dev1</span><span class="p">,</span><span class="n">Level1</span><span class="p">},</span><span class="w"> </span><span class="p">{</span><span class="n">Dev2</span><span class="p">,</span><span class="n">Level2</span><span class="p">},</span><span class="w"> </span><span class="o">..</span><span class="p">.}</span>
 </span></code></pre></div></td></tr></table></div>
 </li>
 </ol>

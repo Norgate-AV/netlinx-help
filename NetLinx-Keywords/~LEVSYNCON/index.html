@@ -21996,15 +21996,15 @@ the level number.</p>
 <p>Using the "dueling levels" example above, the following send commands will turn
 on the synchronization algorithm for level #1 of Touch Panel 1, level #4 of
 touch panel #2, and level #2 of the volume control.</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
 <span class="normal"><a href="#__codelineno-0-2">2</a></span>
 <span class="normal"><a href="#__codelineno-0-3">3</a></span>
 <span class="normal"><a href="#__codelineno-0-4">4</a></span>
-<span class="normal"><a href="#__codelineno-0-5">5</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">SEND_COMMAND</span><span class="w"> </span><span class="n">dvTouchPanel1</span><span class="p">,</span><span class="err">&#39;</span><span class="o">~</span><span class="n">LEVSYNCON</span><span class="w"> </span><span class="mi">1</span><span class="err">&#39;</span>
+<span class="normal"><a href="#__codelineno-0-5">5</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="k">SEND_COMMAND</span><span class="w"> </span><span class="n">dvTouchPanel1</span><span class="p">,</span><span class="s1">&#39;~LEVSYNCON 1&#39;</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2"></a>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="n">SEND_COMMAND</span><span class="w"> </span><span class="n">dvTouchPanel2</span><span class="p">,</span><span class="err">&#39;</span><span class="o">~</span><span class="n">LEVSYNCON</span><span class="w"> </span><span class="mi">4</span><span class="err">&#39;</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="k">SEND_COMMAND</span><span class="w"> </span><span class="n">dvTouchPanel2</span><span class="p">,</span><span class="s1">&#39;~LEVSYNCON 4&#39;</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4"></a>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="n">SEND_COMMAND</span><span class="w"> </span><span class="n">dvVolume</span><span class="p">,</span><span class="err">&#39;</span><span class="o">~</span><span class="n">LEVSYNCON</span><span class="w"> </span><span class="mi">2</span><span class="err">&#39;</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="k">SEND_COMMAND</span><span class="w"> </span><span class="n">dvVolume</span><span class="p">,</span><span class="s1">&#39;~LEVSYNCON 2&#39;</span>
 </span></code></pre></div></td></tr></table></div>
 <p>Note that for some devices, turning the level synchronization algorithm on can
 cause undesired results. The undesired results will vary from device to device

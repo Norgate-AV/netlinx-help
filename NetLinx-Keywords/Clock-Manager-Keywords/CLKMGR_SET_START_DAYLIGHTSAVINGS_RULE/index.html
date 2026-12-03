@@ -21976,17 +21976,17 @@
 <p>Sets the START Daylight Savings rule to the specified string which must be in
 either the Fixed-Date format or the Occurence-Of-Day format.</p>
 <p>Syntax:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>CLKMGR_SET_START_DAYLIGHTSAVINGS_RULE (CONSTANT CHAR RECORD[])
+<div class="language-netlinx highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">CLKMGR_SET_START_DAYLIGHTSAVINGS_RULE</span><span class="w"> </span><span class="p">(</span><span class="kd">CONSTANT</span><span class="w"> </span><span class="kt">CHAR</span><span class="w"> </span><span class="nv">RECORD</span><span class="p">[])</span>
 </span></code></pre></div>
 <p>The function returns a negative <a href="../../SLONG/">SLONG</a> value if it encounters an
 error.</p>
 <p>The fixed-date rules have the form:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="s">&quot;fixed:DAY,MONTH,HH:MM:SS&quot;</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="s2">&quot;</span><span class="n">fixed</span><span class="p">:</span><span class="n">DAY</span><span class="p">,</span><span class="n">MONTH</span><span class="p">,</span><span class="n">HH</span><span class="p">:</span><span class="n">MM</span><span class="p">:</span><span class="n">SS</span><span class="s2">&quot;</span>
 </span></code></pre></div></td></tr></table></div>
 <p>with all fields as numeric except for the word "fixed" (e.g.:
 "fixed:21,3,02:00:00" ===&gt; March 21 @ 02:00:00AM).</p>
 <p>The occurrence-of-day rules have the form:</p>
-<div class="language-c highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="s">&quot;occurrence:OCCURRENCE,DAY-OF-WEEK,MONTH,HH:MM:SS&quot;</span>
+<div class="language-netlinx highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="s2">&quot;</span><span class="n">occurrence</span><span class="p">:</span><span class="n">OCCURRENCE</span><span class="p">,</span><span class="n">DAY</span><span class="o">-</span><span class="n">OF</span><span class="o">-</span><span class="n">WEEK</span><span class="p">,</span><span class="n">MONTH</span><span class="p">,</span><span class="n">HH</span><span class="p">:</span><span class="n">MM</span><span class="p">:</span><span class="n">SS</span><span class="s2">&quot;</span>
 </span></code></pre></div></td></tr></table></div>
 <p>with all fields as numeric except for the word "occurrence"</p>
 <p>DAY-OF-WEEK translates as:</p>
